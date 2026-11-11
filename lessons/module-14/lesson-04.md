@@ -11,10 +11,10 @@ objectives:
   - "Decide whether a business user's unattended agent is approved with guardrails or stopped, and route the legal questions it raises to the right owner."
 volatility: implementation
 sources:
-  - title: "OWASP GenAI Security Project, LLM06:2025 Excessive Agency"
-    url: https://genai.owasp.org/llmrisk/llm062025-excessive-agency/
-  - title: "OWASP GenAI Security Project, LLM01:2025 Prompt Injection"
-    url: https://genai.owasp.org/llmrisk/llm01-prompt-injection/
+  - title: "OWASP GenAI Security Project, LLM03:2026 Excessive Agency"
+    url: https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/
+  - title: "OWASP GenAI Security Project, LLM01:2026 Prompt Injection"
+    url: https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/
   - title: "OWASP Top 10 for Agentic Applications for 2026 (published 9 December 2025; ASI01–ASI10)"
     url: https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/
   - title: "OWASP GenAI blog, 'OWASP Top 10 for Agentic Applications – the benchmark for agentic security' (list of ASI01–ASI10 names)"
@@ -33,6 +33,8 @@ sources:
     url: https://practiceguides.chambers.com/practice-guides/data-protection-privacy-2026/israel
   - title: "MIT Sloan Management Review and BCG, The Emerging Agentic Enterprise: How Leaders Must Navigate a New Age of AI (18 November 2025)"
     url: https://web-assets.bcg.com/dc/c5/1bcbfdc0405c85fb14972a57c20a/the-emerging-agentic-enterprise-how-leaders-must-navigate-a-new-age-of-ai.pdf
+  - title: "BCG, Applied AI Index 2026 (press release, 30 September 2026)"
+    url: https://www.bcg.com/press/30september2026-ai-starting-to-pay-off-companies-generate-value
   - title: "MIT Sloan, How to navigate the age of agentic AI (Burnham, 6 January 2026)"
     url: https://mitsloan.mit.edu/ideas-made-to-matter/how-to-navigate-age-agentic-ai
   - title: "NIST AI 600-1, Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (26 July 2024)"
@@ -69,7 +71,7 @@ Start from the tools, not from the agent. The design has seven; write a row for 
 | Email customer | Invoices with bank details sent outside the customer | 6 of 123 beta emails went to typed-in addresses |
 | Create ticket | None | It is how the agent says "not me" |
 
-OWASP calls the failure mode *excessive agency* and splits it three ways: too many functions, too many permissions, too much autonomy ([LLM06:2025](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/)). The table is where you see all three for the first time.
+OWASP calls the failure mode *excessive agency* and splits it three ways: too many functions, too many permissions, too much autonomy ([LLM03:2026](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/)). The table is where you see all three for the first time.
 
 ### Step 2 — Find each action's last reversible moment
 
@@ -108,7 +110,7 @@ For each action on rung 1 or 3, write the limits and, in a separate column, **wh
 - **Downstream system**: billing, identity or email enforce it themselves. Lumen already has one such control: Pinkasit refuses credits on Enterprise contract accounts whoever asks.
 - **Prompt only**: a sentence in the system prompt. Write it down, and count it as no limit.
 
-The evidence is in your own data. The prompt said "never above ₪500" and all 12 wrong credits were above ₪500, because the same prompt said "the help centre is the source of truth" and a retrieved article outranked it. OWASP's guidance says the same in general terms: enforce authorisation in the downstream systems rather than relying on the model to decide what is allowed ("complete mediation"), and treat prompt injection as something with no fool-proof prevention ([LLM01:2025](https://genai.owasp.org/llmrisk/llm01-prompt-injection/)).
+The evidence is in your own data. The prompt said "never above ₪500" and all 12 wrong credits were above ₪500, because the same prompt said "the help centre is the source of truth" and a retrieved article outranked it. OWASP's guidance says the same in general terms: enforce authorisation in the downstream systems rather than relying on the model to decide what is allowed ("complete mediation"), and treat prompt injection as something with no fool-proof prevention ([LLM01:2026](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/)).
 
 For credits, the limits that match the damage are four, because the damage comes in four shapes: one large credit (**a cap per credit**), many small ones on a bad day (**a daily total**), a burst from one account (**one per customer a day**), and credits on contracts (**Starter and Growth only**). Each one stops a test you will run in 14.5 that the others do not.
 
@@ -124,7 +126,7 @@ Approval before the action is only one of three levels of oversight. Choose one 
 | Sampled review on a schedule | The action runs; a reviewer checks a sample or a batch at a fixed time | Reversible within a window, moderate damage | Renewal Rescue's weekly sample of 10; stage-2 credits under the cap |
 | Approval before it runs | The action waits until a person says yes | Hard to reverse, or wide damage, and no limit can make it safe | Credits and plan changes at launch |
 
-The level is a cost as well as a safeguard. MIT Sloan Management Review and BCG's report *The Emerging Agentic Enterprise* (18 November 2025, 2,102 executives) frames supervision against autonomy as one of the tensions leaders must manage. MIT Sloan's write-up of the research puts it bluntly: excessive supervision can negate the benefits of autonomy. Too little is the other risk: a compliance or reputation incident like the beta's credits. So put each action at the lowest level its worst case allows, and move it up or down only on what the log shows.
+The level is a cost as well as a safeguard. MIT Sloan Management Review and BCG's report *The Emerging Agentic Enterprise* (18 November 2025, 2,102 executives) frames supervision against autonomy as one of the tensions leaders must manage. MIT Sloan's write-up of the research puts it bluntly: excessive supervision can negate the benefits of autonomy. Too little is the other risk: a compliance or reputation incident like the beta's credits. BCG's newer Applied AI Index 2026 (30 September 2026, 1,330 senior leaders) shows why this matters now: 42% of companies expect to give agents real decision-making authority by 2030, but only 5% have the full set of controls in place today. So put each action at the lowest level its worst case allows, and move it up or down only on what the log shows.
 
 ### Step 6 — Give the agent its own identity and an audit trail someone reads
 
@@ -247,10 +249,11 @@ The full map is `labs/module-14/expert/04-permission-map.md`; the harness versio
 
 ## References
 
-- OWASP GenAI Security Project: [LLM06:2025 Excessive Agency](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/), [LLM01:2025 Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/), [Top 10 for Agentic Applications for 2026](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/) and its [launch post](https://genai.owasp.org/2025/12/09/owasp-top-10-for-agentic-applications-the-benchmark-for-agentic-security-in-the-age-of-autonomous-ai/) (checked 3 November 2026).
+- OWASP GenAI Security Project: [LLM03:2026 Excessive Agency](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/), [LLM01:2026 Prompt Injection](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/), [Top 10 for Agentic Applications for 2026](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/) and its [launch post](https://genai.owasp.org/2025/12/09/owasp-top-10-for-agentic-applications-the-benchmark-for-agentic-security-in-the-age-of-autonomous-ai/) (checked 3 November 2026).
 - AI Incident Database, [Incident 1152](https://incidentdatabase.ai/cite/1152/) (Replit agent, July 2025; facts as reported).
 - Microsoft Learn, [What are agent identities?](https://learn.microsoft.com/en-us/entra/agent-id/identity-platform/what-is-agent-id) (an example of agent identities in an identity platform; checked 3 November 2026).
 - EU AI Act: [Article 50](https://artificialintelligenceact.eu/article/50/), [Annex III](https://artificialintelligenceact.eu/annex/3/), [Digital Omnibus, Regulation (EU) 2026/1744](https://artificialintelligenceact.eu/ai-act-explorer/digital-omnibus/). Israel: [Chambers Data Protection & Privacy 2026: Israel](https://practiceguides.chambers.com/practice-guides/data-protection-privacy-2026/israel). Shared list: [laws and guidance](../../references/laws-and-guidance.md). Not legal advice.
+- BCG, [Applied AI Index 2026](https://www.bcg.com/press/30september2026-ai-starting-to-pay-off-companies-generate-value) (press release, 30 September 2026; 1,330 senior leaders; 42% expect agents with real decision authority by 2030, 5% have the full controls today).
 - MIT Sloan Management Review and BCG, [The Emerging Agentic Enterprise](https://web-assets.bcg.com/dc/c5/1bcbfdc0405c85fb14972a57c20a/the-emerging-agentic-enterprise-how-leaders-must-navigate-a-new-age-of-ai.pdf) (18 November 2025; supervision versus autonomy as a tension); MIT Sloan, [How to navigate the age of agentic AI](https://mitsloan.mit.edu/ideas-made-to-matter/how-to-navigate-age-agentic-ai) (6 January 2026; source of the "excessive supervision" line).
 - NIST, [AI 600-1 Generative AI Profile](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence).
 - Field kit: [03.2 · Agent or not](../module-03/lesson-02.md), [04.5 · Risk register from zero](../module-04/lesson-05.md), [04.6 · Which law applies to you](../module-04/lesson-06.md), [05.5 · Human-in-the-loop design](../module-05/lesson-05.md), [05.7 · Before launch](../module-05/lesson-07.md).

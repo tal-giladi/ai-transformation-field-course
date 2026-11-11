@@ -35,7 +35,7 @@ The laws, regulator guidance and standards this course relies on, Israel first, 
 | NIST AI Risk Management Framework (AI RMF 1.0) and the Generative AI Profile (NIST AI 600-1) | Voluntary US framework: Govern, Map, Measure, Manage; the profile lists generative-AI risks and actions. AI RMF 1.0 is being revised (checked 2026-11-02). |
 | ISO/IEC 42001:2023 | Certifiable AI management system standard (policy, roles, risk, controls, improvement). |
 | OECD AI Principles | The international principles Israel's AI policy builds on. |
-| OWASP Top 10 for LLM Applications (2025) | The common security risks of LLM applications: prompt injection, sensitive information disclosure, excessive agency and others. |
+| OWASP Top 10 for LLM Applications (2026 edition, August 2026) | The common security risks of LLM applications: prompt injection, sensitive information disclosure, excessive agency and others. |
 | US Federal Reserve model risk guidance (SR 11-7, replaced by SR 26-2 in April 2026) | The reference for model risk management in banks; used in module 15 as an international comparison. |
 
 ## Sources

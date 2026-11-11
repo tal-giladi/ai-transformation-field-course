@@ -15,8 +15,8 @@ sources:
     url: https://www.coursera.org/professional-certificates/ibm-lead-ai-transformation-strategy-governance-execution
   - title: "NIST AI 600-1, Generative AI Profile (26 July 2024)"
     url: https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence
-  - title: "OWASP GenAI Security Project — LLM01:2025 Prompt Injection (least privilege, human approval for privileged operations)"
-    url: https://genai.owasp.org/llmrisk/llm01-prompt-injection/
+  - title: "OWASP GenAI Security Project — LLM01:2026 Prompt Injection (least privilege, human approval for privileged operations)"
+    url: https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/
 last_verified: "2026-11-02"
 ---
 
@@ -164,6 +164,6 @@ The checklist does not move the date; it decides whether the date holds. If the 
 
 - IBM, [Lead AI Transformation certificate](https://www.coursera.org/professional-certificates/ibm-lead-ai-transformation-strategy-governance-execution), course 6 (pilot isn't scale, target operating envelope, gates) and course 4 (last reversible moment); named, not re-taught.
 - NIST, [AI 600-1 Generative AI Profile](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence) (deployment and monitoring actions for generative AI).
-- OWASP GenAI Security Project, [LLM01:2025 Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/) (least privilege; human approval for privileged operations).
+- OWASP GenAI Security Project, [LLM01:2026 Prompt Injection](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/) (least privilege; human approval for privileged operations).
 - Template: [production-readiness checklist](../../templates/production-readiness-checklist.md). Module 4: [DPIA for AI](../../templates/dpia-for-ai.md), [risk register](../../templates/risk-register.md).
 - Earlier: [03.8 · The roadmap](../module-03/lesson-08.md), [05.5 · Human-in-the-loop design](lesson-05.md). Next: [05.7 · Before launch](lesson-07.md). Later: the adoption dashboard (lesson 06.4) and the incident tabletop (07.5).

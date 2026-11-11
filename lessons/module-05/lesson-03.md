@@ -23,8 +23,8 @@ sources:
     url: https://platform.claude.com/docs/en/about-claude/models/overview
   - title: "Claude pricing (API prices per million tokens; batch processing discount; checked 2 Nov 2026)"
     url: https://claude.com/pricing
-  - title: "OWASP GenAI Security Project — LLM01:2025 Prompt Injection"
-    url: https://genai.owasp.org/llmrisk/llm01-prompt-injection/
+  - title: "OWASP GenAI Security Project — LLM01:2026 Prompt Injection"
+    url: https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/
 last_verified: "2026-11-02"
 ---
 
@@ -216,6 +216,6 @@ Track A: run `batches/test-batch-01.md` to `-16.md` and `negative-batch.md` the 
 ## References
 
 - Anthropic: [What are projects?](https://support.claude.com/en/articles/9517075-what-are-projects), [Commercial Terms](https://www.anthropic.com/legal/commercial-terms), [models overview](https://platform.claude.com/docs/en/about-claude/models/overview), [pricing](https://claude.com/pricing) (all checked 2 November 2026). Google: [Gems](https://support.google.com/gemini/answer/15146780?hl=en). Microsoft: [Copilot Studio overview](https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio). OpenAI's ChatGPT business-plan pages were not reachable for this check: confirm projects, custom GPTs and data terms on the vendor's site before you rely on them.
-- OWASP GenAI Security Project, [LLM01:2025 Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/).
+- OWASP GenAI Security Project, [LLM01:2026 Prompt Injection](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/).
 - Lab: `labs/module-05/system-prompt.md`, `categories.md`, `run_pilot.py` (module download); field kit [README](../../labs/common/README.md).
 - Earlier: [03.2 · Agent or not](../module-03/lesson-02.md) (facts from systems), [05.2 · Building the test set](lesson-02.md). Next: [05.4 · Evaluate](lesson-04.md).

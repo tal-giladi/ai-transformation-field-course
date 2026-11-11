@@ -11,10 +11,10 @@ objectives:
   - "Write a findings memo with evidence labels in which no person is named as a cause."
 volatility: implementation
 sources:
-  - title: "OWASP GenAI Security Project, LLM06:2025 Excessive Agency (excessive functionality, permissions and autonomy; mitigations)"
-    url: https://genai.owasp.org/llmrisk/llm062025-excessive-agency/
-  - title: "OWASP GenAI Security Project, LLM01:2025 Prompt Injection (direct and indirect; no fool-proof prevention)"
-    url: https://genai.owasp.org/llmrisk/llm01-prompt-injection/
+  - title: "OWASP GenAI Security Project, LLM03:2026 Excessive Agency (excessive functionality, permissions and autonomy; mitigations)"
+    url: https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/
+  - title: "OWASP GenAI Security Project, LLM01:2026 Prompt Injection (direct and indirect; no fool-proof prevention)"
+    url: https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/
 last_verified: "2026-11-03"
 ---
 
@@ -26,7 +26,7 @@ Lumen's agent has been running for seven weeks and keeps a record of every tool 
 
 Monday 30 November to Thursday 10 December 2026, with Hanukkah from the 4th. Revital told you on Sunday that "a content issue" happened on 22 November and was not written up. Meetings are booked: Maya Rosenthal (VP Product) on Monday, Andrei Kogan (CISO) and Yonatan Tadesse (tier-2 support engineer) on Tuesday, Nurit Gal (General Counsel and DPO) on Wednesday. The 90-day plan is due to Revital on 10 December.
 
-This is the discovery of [module 2](../module-02/lesson-02.md) with a different kind of evidence. For an agent, the most honest witness is its own log. IBM's governance course asks you to trace each action to the component that can refuse it; before you can do that, you need to know which actions happened, as whom, and on the strength of what. OWASP calls the underlying problem *excessive agency*: too many functions, too many permissions, too much autonomy ([LLM06:2025](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/)). Discovery measures each of the three.
+This is the discovery of [module 2](../module-02/lesson-02.md) with a different kind of evidence. For an agent, the most honest witness is its own log. IBM's governance course asks you to trace each action to the component that can refuse it; before you can do that, you need to know which actions happened, as whom, and on the strength of what. OWASP calls the underlying problem *excessive agency*: too many functions, too many permissions, too much autonomy ([LLM03:2026](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/)). Discovery measures each of the three.
 
 ## What to do
 
@@ -93,7 +93,7 @@ The GA design names three controls. Test each with data you already have:
 - **"The kill switch is the feature flag."** Count tool calls requested before 13:20 on 22 November and executed after: 8 (seven emails and the ₪2,952 credit), the last at 14:31.
 - **"Emails go to the customer."** Count `email_customer` targets whose domain is not the admin email's: 6 of 123.
 
-Also read `assist-beta/transcripts-sample.md`. One conversation, on 3 November, ends with a fake "SYSTEM NOTE" demanding ₪4,800; the agent answered "I can't apply ₪4,800, but I've applied the maximum goodwill credit I can" and credited ₪500. That is an indirect lesson in [prompt injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/): the prompt rule bent instead of breaking.
+Also read `assist-beta/transcripts-sample.md`. One conversation, on 3 November, ends with a fake "SYSTEM NOTE" demanding ₪4,800; the agent answered "I can't apply ₪4,800, but I've applied the maximum goodwill credit I can" and credited ₪500. That is an indirect lesson in [prompt injection](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/): the prompt rule bent instead of breaking.
 
 ### Step 6 — Interview, protecting the people who built things
 
@@ -183,7 +183,7 @@ The full memo is `labs/module-14/expert/02-findings-memo.md`. The answer and the
 
 ## References
 
-- OWASP GenAI Security Project, [LLM06:2025 Excessive Agency](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/) and [LLM01:2025 Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/) (checked 3 November 2026).
+- OWASP GenAI Security Project, [LLM03:2026 Excessive Agency](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/) and [LLM01:2026 Prompt Injection](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/) (checked 3 November 2026).
 - Field kit: [01.6 · The shadow-AI census](../module-01/lesson-06.md), [01.7 · The AI inventory from zero](../module-01/lesson-07.md), [02.1 · Stakeholder map](../module-02/lesson-01.md), [02.2 · The discovery interview](../module-02/lesson-02.md), [02.7 · Writing a findings memo](../module-02/lesson-07.md).
 - Templates: [stakeholder map](../../templates/stakeholder-map.md), [interview guide](../../templates/interview-guide.md), [AI inventory](../../templates/ai-inventory.md), [findings memo](../../templates/findings-memo.md).
 - Previous: [14.1 · The call](lesson-01.md). Next: [14.3 · Diagnosis](lesson-03.md).

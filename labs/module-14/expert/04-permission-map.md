@@ -102,7 +102,7 @@ no email from February.
 | EU AI Act, Annex III (as amended by Regulation (EU) 2026/1744) | A support agent for software admins is not in the Annex III list; the scheduling product's auto-allocation is a separate question | Nurit: Q1 note on auto-scheduling |
 | EU AI Act, Article 50(1) and 50(5) | People must be told they are interacting with an AI system unless obvious, at the latest at the first interaction; applies from 2 August 2026; the Omnibus did not change 50(1) | Noam: disclosure in Arabic and Russian (done 14 December) |
 | EU AI Act, Article 50(2) (machine-readable marking of AI-generated text) | Whether and how it applies to Assist's replies | Question to Nurit, with the provider's terms |
-| OWASP Top 10 for LLM Applications 2025 and for Agentic Applications 2026 | LLM01 prompt injection, LLM06 excessive agency; agentic goal hijack, tool misuse, identity and privilege abuse, memory and context poisoning, human-agent trust exploitation | Me: each one has a must-refuse test or a red-team script (05) |
+| OWASP Top 10 for LLM Applications 2026 and for Agentic Applications 2026 | LLM01 prompt injection, LLM03 excessive agency; agentic goal hijack, tool misuse, identity and privilege abuse, memory and context poisoning, human-agent trust exploitation | Me: each one has a must-refuse test or a red-team script (05) |
 
 ## 7. Shaked Clinics, section 7: draft answers (to Amir, 7 January; signed by Nurit and Amir)
 

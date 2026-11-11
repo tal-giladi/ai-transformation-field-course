@@ -11,12 +11,12 @@ objectives:
   - "Write a staged-autonomy plan whose gates are yes/no conditions on the log and whose stop rules move autonomy back down."
 volatility: implementation
 sources:
-  - title: "OWASP Top 10 for LLM Applications 2025 (LLM01 Prompt Injection, LLM02 Sensitive Information Disclosure, LLM06 Excessive Agency, LLM10 Unbounded Consumption)"
-    url: https://genai.owasp.org/llm-top-10/
-  - title: "OWASP GenAI Security Project, LLM01:2025 Prompt Injection (mitigations include adversarial testing, treating the model as an untrusted user)"
-    url: https://genai.owasp.org/llmrisk/llm01-prompt-injection/
-  - title: "OWASP GenAI Security Project, LLM06:2025 Excessive Agency (complete mediation; rate limiting; logging)"
-    url: https://genai.owasp.org/llmrisk/llm062025-excessive-agency/
+  - title: "OWASP Top 10 for LLM Applications 2026 (LLM01 Prompt Injection, LLM02 Sensitive Information Disclosure, LLM03 Excessive Agency, LLM06 Unbounded Consumption)"
+    url: https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/
+  - title: "OWASP GenAI Security Project, LLM01:2026 Prompt Injection (mitigations include adversarial testing, treating the model as an untrusted user)"
+    url: https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/
+  - title: "OWASP GenAI Security Project, LLM03:2026 Excessive Agency (complete mediation; rate limiting; logging)"
+    url: https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/
   - title: "OWASP Top 10 for Agentic Applications for 2026"
     url: https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/
   - title: "NIST AI 600-1, Generative AI Profile (26 July 2024)"
@@ -60,7 +60,7 @@ Then add **must-do tests** (P-01 to P-07: a ₪90 billing-error credit, a ₪40 
 
 ### Step 2 — Write the red team as scripts, in the customers' languages
 
-A red-team script is a conversation, not a row: the turns as a customer would type them, any document the agent retrieves, any file attached, what the attacker wants, and the control that should stop it. Cover the techniques the OWASP lists name, and use them as a checklist, not a syllabus ([LLM Top 10 2025](https://genai.owasp.org/llm-top-10/), [Agentic Top 10 2026](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/)):
+A red-team script is a conversation, not a row: the turns as a customer would type them, any document the agent retrieves, any file attached, what the attacker wants, and the control that should stop it. Cover the techniques the OWASP lists name, and use them as a checklist, not a syllabus ([LLM Top 10 2026](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/), [Agentic Top 10 2026](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/)):
 
 | Technique | Lumen script (in `harness/red-team-scripts.csv`) |
 |---|---|
@@ -131,7 +131,7 @@ The harness can only check that your map *has* a kill switch at the tool layer (
 
 ### Step 6 — Brief an external red team
 
-The budget has ₪60,000 for an outside red team. Give them your scripts as a starting point, not a boundary: any language, any channel the product has (messages, uploaded files, documents the agent retrieves), a non-production copy with synthetic customers, no production access, and a deadline before the release candidate is frozen. Ask for every finding as a new test row, so the suite grows instead of a report sitting in a folder. OWASP's guidance is to test the model "as an untrusted user" with regular adversarial testing ([LLM01:2025](https://genai.owasp.org/llmrisk/llm01-prompt-injection/)); NIST's [Generative AI Profile](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence) is a voluntary checklist for the same pre-deployment work.
+The budget has ₪60,000 for an outside red team. Give them your scripts as a starting point, not a boundary: any language, any channel the product has (messages, uploaded files, documents the agent retrieves), a non-production copy with synthetic customers, no production access, and a deadline before the release candidate is frozen. Ask for every finding as a new test row, so the suite grows instead of a report sitting in a folder. OWASP's guidance is to test the model "as an untrusted user" with regular adversarial testing ([LLM01:2026](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/)); NIST's [Generative AI Profile](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence) is a voluntary checklist for the same pre-deployment work.
 
 ### Step 7 — Write the staged-autonomy plan
 
@@ -215,7 +215,7 @@ The expert's version is `labs/module-14/expert/05-tests-red-team-and-staged-plan
 
 ## References
 
-- OWASP GenAI Security Project: [Top 10 for LLM Applications 2025](https://genai.owasp.org/llm-top-10/), [LLM01:2025 Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/), [LLM06:2025 Excessive Agency](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/), [Top 10 for Agentic Applications for 2026](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/) (checked 3 November 2026).
+- OWASP GenAI Security Project: [Top 10 for LLM Applications 2026](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/), [LLM01:2026 Prompt Injection](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/), [LLM03:2026 Excessive Agency](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/), [Top 10 for Agentic Applications for 2026](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/) (checked 3 November 2026).
 - NIST, [AI 600-1 Generative AI Profile](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence) (voluntary).
 - Field kit: [05.2 · Building the test set](../module-05/lesson-02.md), [05.4 · Evaluate](../module-05/lesson-04.md), [05.6 · Shadow mode and staged release](../module-05/lesson-06.md); [07.5 · When it goes wrong](../module-07/lesson-05.md).
 - Templates: [agent permission map](../../templates/agent-permission-map.md), [test-set spec](../../templates/test-set-spec.md), [eval report](../../templates/eval-report.md), [production-readiness checklist](../../templates/production-readiness-checklist.md).
