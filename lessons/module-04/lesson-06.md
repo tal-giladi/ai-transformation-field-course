@@ -35,11 +35,15 @@ sources:
     url: https://practiceguides.chambers.com/practice-guides/data-protection-privacy-2026/israel
   - title: "Ministry of Innovation, Science and Technology — Israel's Policy on Artificial Intelligence Regulation and Ethics (17 December 2023)"
     url: https://www.gov.il/en/pages/ai_2023
+  - title: "European Commission — AI literacy: questions and answers (updated 20 October 2026)"
+    url: https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+  - title: "Future of Privacy Forum — The AI Act implementation timeline: what changes under the AI Omnibus"
+    url: https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus/
   - title: "NIST — AI Risk Management Framework"
     url: https://www.nist.gov/itl/ai-risk-management-framework
   - title: "ISO — ISO/IEC 42001:2023"
     url: https://www.iso.org/standard/42001
-last_verified: "2026-11-02"
+last_verified: "2026-11-11"
 ---
 
 # 04.6 · Which law applies to you
@@ -108,14 +112,14 @@ Same method, on the official text (EUR-Lex, checked 2 November 2026):
 
 | Obligation | Actor | Harbor & Pine? | Applies from |
 |---|---|---|---|
-| Article 4 AI literacy: "take measures to support the development of AI literacy" of staff (as replaced by Regulation (EU) 2026/1744) | Providers and deployers | Yes, if in scope; met by the AUP and module 6's training, recorded | 2 February 2025 (Chapters I–II); the replaced text since 27 July 2026 |
+| Article 4 AI literacy: "take measures to support the development of AI literacy" of staff (as replaced by Regulation (EU) 2026/1744) | Providers and deployers | Yes, if in scope; met by the AUP and module 6's training, recorded. The replaced text sets no required level of literacy | 2 February 2025 (Chapters I–II); the replaced text since 27 July 2026; national market surveillance authorities supervise it from 2 August 2026 |
 | Article 5 prohibited practices; new points (ba)–(bb) on non-consensual intimate and child sexual abuse material | All | Not relevant to these uses | 2 February 2025; new points 2 December 2026 |
 | Article 50(1): tell people they are interacting with an AI system | **Provider** | No for P-01 (a person sends); for AI-19 it is ChatNest's duty — put it in the contract | 2 August 2026 |
-| Article 50(2): machine-readable marking of generated content | Provider | No (Harbor & Pine is not a provider); systems already on the market have until 2 December 2026 | 2 August 2026 / 2 December 2026 |
+| Article 50(2): machine-readable marking of generated content | Provider | No (Harbor & Pine is not a provider) | 2 August 2026; postponed to 2 December 2026 for certain cases (check the Omnibus text for which) |
 | Article 50(3)–(4): emotion recognition, deep fakes, text published to inform the public on matters of public interest | Deployer | Not triggered: private replies to customers are none of these | 2 August 2026 |
 | Article 26 deployer duties for high-risk systems (Annex III, e.g. point 4(a), recruitment and filtering of applications) | Deployer | AI-01 PeopleWise is that kind of system, but its output is used in Israel → out of scope | **2 December 2027** for Annex III systems (Article 113 as amended); 2 August 2028 for Annex I systems |
 
-The Digital Omnibus on AI, Regulation (EU) 2026/1744 of 8 July 2026, was published in the Official Journal on 24 July 2026 and entered into force on the third day after, 27 July 2026. It moved the Annex III high-risk obligations to 2 December 2027 and the Annex I ones to 2 August 2028, set 2 December 2026 for the new prohibitions and for Article 50(2) compliance by systems already on the market, and replaced Article 4. The general application date of the AI Act, 2 August 2026, is unchanged.
+The Digital Omnibus on AI, Regulation (EU) 2026/1744 of 8 July 2026, was published in the Official Journal on 24 July 2026 and entered into force on the third day after, 27 July 2026. It moved the Annex III high-risk obligations to 2 December 2027 and the Annex I ones to 2 August 2028, set 2 December 2026 for the new prohibitions, postponed Article 50(2) to 2 December 2026 for certain cases, and replaced Article 4. The general application date of the AI Act, 2 August 2026, is unchanged.
 
 **Conclusion to propose to Yoav:** no EU compliance project. Record the reasoning on the map; keep one cheap measure (an AI-literacy record, which module 6's training produces anyway); put the Article 50(1) duty and EU-contact handling in any chatbot contract; and write the **triggers that reopen the question**: selling or delivering to the EU; pricing in euros or a site in an EU language; an office or staff in the EU; a customer-facing bot reachable by EU contacts; any AI that evaluates people in the EU.
 
@@ -193,13 +197,13 @@ Close the map with what only counsel can answer and who holds the evidence for e
 
 **Answer to Yoav.** "No EU compliance project is needed. We sell and deliver only in Israel, in shekels, so the GDPR does not reach us directly, and the AI Act could touch us only through AI-drafted replies to the three hotel groups' managers in Cyprus and Greece — which would require only that our staff are trained on AI, which module 6 does anyway. Counsel is confirming both readings. The legal work that matters is Israeli: the privacy notice, the transfer route for Deskly and the DPO question. We reopen the EU question if we start selling to the EU, price in euros, open an office there, or put a chatbot where EU contacts can reach it."
 
-**Dates checked on EUR-Lex.** Omnibus: Regulation (EU) 2026/1744 of 8 July 2026, OJ 24 July 2026, in force 27 July 2026. Annex III high-risk: 2 December 2027. Annex I: 2 August 2028. New Article 5 points and Article 50(2) for systems already on the market: 2 December 2026. Articles 102–110: 27 July 2026. AI Act general application: 2 August 2026; Chapters I–II: 2 February 2025.
+**Dates checked on EUR-Lex.** Omnibus: Regulation (EU) 2026/1744 of 8 July 2026, OJ 24 July 2026, in force 27 July 2026. Annex III high-risk: 2 December 2027. Annex I: 2 August 2028. New Article 5 points, and Article 50(2) for certain cases: 2 December 2026. Articles 102–110: 27 July 2026. AI Act general application: 2 August 2026; Chapters I–II: 2 February 2025.
 
 </details>
 
 ## References
 
-- EUR-Lex: [Regulation (EU) 2024/1689](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401689) (AI Act) and [Regulation (EU) 2026/1744](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601744) (Digital Omnibus on AI), both opened 2 November 2026; [GDPR](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679) Article 3 and [Recital 23](https://gdpr-info.eu/recitals/no-23/).
+- EUR-Lex: [Regulation (EU) 2024/1689](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401689) (AI Act) and [Regulation (EU) 2026/1744](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601744) (Digital Omnibus on AI), both opened 2 November 2026; European Commission, [AI literacy questions and answers](https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers) (updated 20 October 2026); Future of Privacy Forum, [AI Act timeline under the AI Omnibus](https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus/) (checked 11 November 2026); [GDPR](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679) Article 3 and [Recital 23](https://gdpr-info.eu/recitals/no-23/).
 - European Parliament, [Legislative Observatory 2025/0360(COD)](https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)); European Commission, [adequacy decisions](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en).
 - Israel: Pearl Cohen on [Amendment 13](https://www.pearlcohen.com/major-amendment-to-israeli-privacy-law-set-to-take-effect/) and on the [2023 EEA regulations](https://www.pearlcohen.com/new-privacy-regulations-in-israel-govern-data-transfers-from-the-eea/); Barnea Jaffa Lande on the [final DPO position statement](https://barlaw.co.il/practice_areas/regulation/privacy-law/client_updates/position-statement-on-the-obligation-to-appoint-a-dpo-not-a-change-in-the-law-but-a-change-in-the-rules-of-the-game/); Digital Policy Alert on [Directive 1/2024](https://digitalpolicyalert.org/event/22531-published-privacy-protection-authority-directive-no-12024-outlining-the-responsibilities-of-the-board-of-directors); Chambers, [Data Protection & Privacy 2026: Israel](https://practiceguides.chambers.com/practice-guides/data-protection-privacy-2026/israel); [Israel's Policy on AI Regulation and Ethics](https://www.gov.il/en/pages/ai_2023) (December 2023).
 - NIST, [AI RMF](https://www.nist.gov/itl/ai-risk-management-framework); ISO, [ISO/IEC 42001](https://www.iso.org/standard/42001).

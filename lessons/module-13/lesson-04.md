@@ -27,7 +27,9 @@ sources:
     url: https://www.kolzchut.org.il/he/הגנות_מפיטורים_בהסכמים_קיבוציים
   - title: "Histadrut, AIG Israel workers' committee declare labour dispute over AI (13 August 2026)"
     url: https://global.histadrut.org.il/news/aig-israel-workers-committee-declare-labour-dispute-over-ai/
-last_verified: "2026-11-03"
+  - title: "McKinsey, Building the foundations for agentic AI at scale (2 April 2026)"
+    url: https://www.mckinsey.com/capabilities/mckinsey-technology/our-insights/building-the-foundations-for-agentic-ai-at-scale
+last_verified: "2026-11-11"
 ---
 
 # 13.4 · The hard part: not yet, and fund the foundation
@@ -115,6 +117,8 @@ Then meet Khalil (roleplay: [Khalil Mansour](../../labs/module-13/personas/khali
 
 You will deliver this to the CEO in 13.6. Prepare the sentence now: start from his question ("what will fix Arava?"), give the verdict with its date, and give him what he can do instead this quarter. "The data isn't ready" is an excuse; "here is the bar, here is the date, here is what we fund so we meet it, and here is what fixes Arava now" is a decision.
 
+If Amnon asks whether Kinneret is unusually behind, you can cite outside evidence. In McKinsey's "Building the foundations for agentic AI at scale" (2 April 2026), 80% of organisations name data limitations as a major barrier to scaling AI, and fewer than 10% have achieved meaningful impact at scale. Use it to show the problem is common, not to replace Kinneret's own evidence: the verdict still rests on the bar and the grading above.
+
 ## Watch out
 
 - **Writing the bar after the demo.** It will look fitted. Date it before.
@@ -177,6 +181,7 @@ The full paper is `labs/module-13/expert/04-readiness-verdict-and-foundation.md`
 - [Organisation of Labour Supervision (Provision of Information and Training to Workers) Regulations, 5759-1999](https://he.wikisource.org/wiki/תקנות_ארגון_הפיקוח_על_העבודה_(מסירת_מידע_והדרכת_עובדים)); [Safety Management Programme Regulations, 5773-2013](https://he.wikisource.org/wiki/תקנות_ארגון_הפיקוח_על_העבודה_(תכנית_לניהול_הבטיחות)); [Work Safety Ordinance [New Version], 5730-1970](https://he.wikisource.org/wiki/פקודת_הבטיחות_בעבודה). Hebrew Wikisource texts; the safety officer owns the reading.
 - Privacy Protection Authority guidance on workplace cameras, as reported by [Globes](https://www.globes.co.il/news/article.aspx?did=1001208219) (18 October 2017); [*Isakov Inbar*](https://www.law.co.il/en/articles/2011/04/25/monitoring-employees-email-severely-restricted/) (National Labour Court, 2011). Route questions on notice and lawful basis to counsel or the DPO.
 - Kol Zchut, [duty to consult workers' representatives](https://www.kolzchut.org.il/he/הגנות_מפיטורים_בהסכמים_קיבוציים); Histadrut, [AIG Israel labour dispute over AI](https://global.histadrut.org.il/news/aig-israel-workers-committee-declare-labour-dispute-over-ai/) (13 August 2026).
+- McKinsey, [Building the foundations for agentic AI at scale](https://www.mckinsey.com/capabilities/mckinsey-technology/our-insights/building-the-foundations-for-agentic-ai-at-scale) (2 April 2026): 80% name data limitations as a major barrier to scaling AI; fewer than 10% achieved meaningful impact at scale.
 - The EU AI Act does not reach these uses: Kinneret operates machines in Israel and sells parts, not AI systems, to EU customers. Revisit if a customer asks.
 - Field kit: [02.6 · The readiness assessment as a deliverable](../module-02/lesson-06.md), [04.6 · Which law applies to you](../module-04/lesson-06.md), [04.8 · Vendor and claim due diligence](../module-04/lesson-08.md), [06.5 · The comms pack](../module-06/lesson-05.md).
 - Templates: [readiness assessment](../../templates/readiness-assessment.md), [claim read-back](../../templates/claim-read-back.md), [regulatory map](../../templates/regulatory-map.md), [risk register](../../templates/risk-register.md), [comms plan](../../templates/comms-plan.md).

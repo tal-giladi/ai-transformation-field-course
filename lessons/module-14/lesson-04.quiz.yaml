@@ -34,22 +34,25 @@
     that can only reach the account's own address, a reset that needs a callback to the phone on file. A review
     finds harm after it happens; it does not prevent the irreversible case.
 
-- id: q3
+- id: q6
   question: >-
-    A wrong credit is "easy to reverse". In the beta, eight wrong credits were still paid out. Why?
+    At another client, three agent actions need oversight: reading an account, a capped credit that can be
+    reversed until the weekly invoice run, and an email that can go to any address the customer types and
+    cannot be recalled. What fits?
   options:
     - >-
-      Nobody reviewed the agent's actions before the invoice runs closed the window.
+      Log the reads, sample the credits on a schedule, and approve each free-address email first.
     - >-
-      Billing has no way to reverse a credit once the agent has issued it to a customer.
+      Approve all three before they run, since every action by an agent should have a person on it.
     - >-
-      The customers spent the credits immediately, so they could not be taken back.
+      Log all three and read the trace daily, since a daily review catches every mistake in time.
     - >-
-      The amounts were too small for billing's reconciliation to flag them.
+      Sample all three weekly, since one review rhythm is easier to staff than three different ones.
   correct: 0
   explanation: >-
-    Recoverability depends on detection. A credit can be reversed until the Thursday 22:00 run; with no daily
-    review of the agent's log, 11 days passed and eight credits went out on invoices.
+    The level follows reversibility and blast radius. A read harms little, a capped credit can be caught before
+    the invoice run, and an email to a typed-in address cannot be undone, so only it needs approval first.
+    Approving everything wastes reviewers' time and cancels the benefit of the agent.
 
 - id: q4
   question: >-

@@ -31,9 +31,13 @@ sources:
     url: https://artificialintelligenceact.eu/ai-act-explorer/digital-omnibus/
   - title: "Chambers Practice Guides, Data Protection & Privacy 2026: Israel (Amendment 13 in force 14 August 2025; security levels and incident reporting; holders; PPA AI guidance still a draft)"
     url: https://practiceguides.chambers.com/practice-guides/data-protection-privacy-2026/israel
+  - title: "MIT Sloan Management Review and BCG, The Emerging Agentic Enterprise: How Leaders Must Navigate a New Age of AI (18 November 2025)"
+    url: https://web-assets.bcg.com/dc/c5/1bcbfdc0405c85fb14972a57c20a/the-emerging-agentic-enterprise-how-leaders-must-navigate-a-new-age-of-ai.pdf
+  - title: "MIT Sloan, How to navigate the age of agentic AI (Burnham, 6 January 2026)"
+    url: https://mitsloan.mit.edu/ideas-made-to-matter/how-to-navigate-age-agentic-ai
   - title: "NIST AI 600-1, Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (26 July 2024)"
     url: https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence
-last_verified: "2026-11-03"
+last_verified: "2026-11-11"
 ---
 
 # 14.4 · The hard part: agent authority
@@ -111,6 +115,16 @@ For credits, the limits that match the damage are four, because the damage comes
 ### Step 5 — Spend approvals where they buy safety
 
 From 14.3: about 30 real approvals a day exist. Credits (about 11 a day at launch) and plan changes (about 6) on one approver cost about 34 minutes. That fits. Add 2FA resets and Enterprise and you pass 40: the approvals become rubber stamps, the failure you met in [05.5](../module-05/lesson-05.md). So approvals go on the two money-and-contract actions, and only for as long as the log needs to show the limits work. That is the bridge to the staged plan in 14.5.
+
+Approval before the action is only one of three levels of oversight. Choose one per action, by how reversible it is and how far the damage can spread (its blast radius):
+
+| Level | What happens | Fits | Lumen example |
+|---|---|---|---|
+| Log only | The action runs and is recorded; someone reads the log after the fact | Reversible, small blast radius | Read account, create ticket: in the 17:00 trace |
+| Sampled review on a schedule | The action runs; a reviewer checks a sample or a batch at a fixed time | Reversible within a window, moderate damage | Renewal Rescue's weekly sample of 10; stage-2 credits under the cap |
+| Approval before it runs | The action waits until a person says yes | Hard to reverse, or wide damage, and no limit can make it safe | Credits and plan changes at launch |
+
+The level is a cost as well as a safeguard. MIT Sloan Management Review and BCG's report *The Emerging Agentic Enterprise* (18 November 2025, 2,102 executives) frames supervision against autonomy as one of the tensions leaders must manage. MIT Sloan's write-up of the research puts it bluntly: excessive supervision can negate the benefits of autonomy. Too little is the other risk: a compliance or reputation incident like the beta's credits. So put each action at the lowest level its worst case allows, and move it up or down only on what the log shows.
 
 ### Step 6 — Give the agent its own identity and an audit trail someone reads
 
@@ -237,6 +251,7 @@ The full map is `labs/module-14/expert/04-permission-map.md`; the harness versio
 - AI Incident Database, [Incident 1152](https://incidentdatabase.ai/cite/1152/) (Replit agent, July 2025; facts as reported).
 - Microsoft Learn, [What are agent identities?](https://learn.microsoft.com/en-us/entra/agent-id/identity-platform/what-is-agent-id) (an example of agent identities in an identity platform; checked 3 November 2026).
 - EU AI Act: [Article 50](https://artificialintelligenceact.eu/article/50/), [Annex III](https://artificialintelligenceact.eu/annex/3/), [Digital Omnibus, Regulation (EU) 2026/1744](https://artificialintelligenceact.eu/ai-act-explorer/digital-omnibus/). Israel: [Chambers Data Protection & Privacy 2026: Israel](https://practiceguides.chambers.com/practice-guides/data-protection-privacy-2026/israel). Shared list: [laws and guidance](../../references/laws-and-guidance.md). Not legal advice.
+- MIT Sloan Management Review and BCG, [The Emerging Agentic Enterprise](https://web-assets.bcg.com/dc/c5/1bcbfdc0405c85fb14972a57c20a/the-emerging-agentic-enterprise-how-leaders-must-navigate-a-new-age-of-ai.pdf) (18 November 2025; supervision versus autonomy as a tension); MIT Sloan, [How to navigate the age of agentic AI](https://mitsloan.mit.edu/ideas-made-to-matter/how-to-navigate-age-agentic-ai) (6 January 2026; source of the "excessive supervision" line).
 - NIST, [AI 600-1 Generative AI Profile](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence).
 - Field kit: [03.2 · Agent or not](../module-03/lesson-02.md), [04.5 · Risk register from zero](../module-04/lesson-05.md), [04.6 · Which law applies to you](../module-04/lesson-06.md), [05.5 · Human-in-the-loop design](../module-05/lesson-05.md), [05.7 · Before launch](../module-05/lesson-07.md).
 - Templates: [agent permission map](../../templates/agent-permission-map.md), [risk register](../../templates/risk-register.md), [regulatory map](../../templates/regulatory-map.md), [AI intake register](../../templates/ai-intake-register.md).

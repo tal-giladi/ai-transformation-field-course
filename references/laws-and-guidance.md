@@ -26,7 +26,7 @@ The laws, regulator guidance and standards this course relies on, Israel first, 
 |---|---|---|
 | GDPR, Regulation (EU) 2016/679 | Applies to Israeli organizations that offer goods or services to people in the EU or monitor them. Israel holds an EU adequacy decision. | In force (2026-11-02) |
 | AI Act, Regulation (EU) 2024/1689 | Risk-based AI law for providers and deployers placing AI on the EU market or whose output is used in the EU. | In force; obligations apply in stages (2026-11-02) |
-| Digital Omnibus on AI, Regulation (EU) 2026/1744 of 8 July 2026 | Amends the AI Act: stand-alone (Annex III) high-risk obligations move to 2 December 2027, high-risk AI in regulated products (Annex I) to 2 August 2028; new prohibitions and a grace period to 2 December 2026 for Article 50(2) marking of AI-generated content by systems already on the market. Prohibitions, AI literacy, general-purpose AI rules and Article 50 keep their original dates. | Published OJ L 24 July 2026, in force 27 July 2026 (2026-11-02) |
+| Digital Omnibus on AI, Regulation (EU) 2026/1744 of 8 July 2026 | Amends the AI Act: stand-alone (Annex III) high-risk obligations move to 2 December 2027, high-risk AI in regulated products (Annex I) to 2 August 2028; new prohibitions from 2 December 2026, and Article 50(2) marking of AI-generated content postponed to 2 December 2026 for certain cases. Article 4 (AI literacy) is replaced by a softer duty to "take measures to support the development of AI literacy", with no required level. Prohibitions, general-purpose AI rules and the rest of Article 50 keep their original dates. | Published OJ L 24 July 2026, in force 27 July 2026 (2026-11-11) |
 
 ## Standards and frameworks
 
