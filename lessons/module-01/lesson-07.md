@@ -118,7 +118,19 @@ Merge them and each gets worse: the legal register fills with "unknown" rows cou
 
 ### Step 7 — Turn the inventory into three actions
 
-An inventory that changes nothing is a spreadsheet. End with the three actions that matter most this month, each with an owner and a date. At Harbor & Pine the first writes itself: PeopleWise.
+An inventory that changes nothing is a spreadsheet. End with the three actions that matter most this month, each with an owner and a date.
+
+In week two you have no budget, no programme and no policy yet, so these are not projects. They are small moves an owner can make this week without anyone's approval beyond the sponsor's. Almost every useful early action is one of five kinds:
+
+- **Preserve.** Capture what a system has already decided before anyone touches it: export the applicant list and scores, save the settings page, keep the log. Cheap, and impossible to do later.
+- **Check.** Turn an "unknown" into a fact: open the admin console, read the settings, ask the vendor or MSP one specific question. Most "to verify" rows close with a ten-minute look.
+- **Contain.** Limit exposure without banning anything: the interim AI rule (01.6), switching off a default-on feature *after* preserving, keeping a free tool away from customer data until an approved one exists.
+- **Route.** Put a question in front of the person who owns the answer: the labour lawyer, the DPO, the department head. You do not decide it; you make sure it is asked, by whom, by when.
+- **Assign.** Give an orphan row a named owner, or move ownership from IT to the department that actually uses the tool.
+
+Things that are *not* week-two actions: buying a platform, writing the full AI policy, launching training, building a use case. Those come in later modules, and they will stand on what these three actions find.
+
+To pick the three, rank the rows by **who is affected outside the company** (applicants, customers) first, then **how much personal data goes in**, then **how many rows one action closes**. At Harbor & Pine that gives: PeopleWise first (preserve, route, then contain), the interim rule and approved tool second (contain, covering six rows at once), and the unknown Workspace, Zoom and Monday.com features third (check).
 
 ## Watch out
 
