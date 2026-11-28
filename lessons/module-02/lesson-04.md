@@ -212,6 +212,74 @@ It prints all the tables above: volumes, the four first-response definitions, th
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+The KPI report says average first response is 2.0 hours. From the export you get a wall-clock median of 6.1 hours for all tickets. The CEO asks which number is right. What do you answer?
+
+- **A.** The 6.1 hours: the KPI report used the wrong data and should be withdrawn.
+- **B.** Both, each with its definition, and agree which one the program is judged on.
+- **C.** The 2.0 hours, because it is the figure the board has already seen and accepted.
+- **D.** Neither until a consultant audits the helpdesk configuration end to end.
+
+<details><summary>Answer</summary>
+
+**B.** Both reproduce from the same export under different definitions: working hours, email, business days, mean versus wall clock, all channels, median. A baseline is a number plus its rule; the program must be measured before and after by the same rule.
+
+</details>
+
+### Question 2
+
+You need the share of "where is my order?" contacts. The category field gives 23%, the order-status macro tag 31%, the phone menu 41% and the WhatsApp tally 44%. What do you report?
+
+- **A.** 23%, because the category field is the official classification in the helpdesk.
+- **B.** 44%, because the WhatsApp tally is the most recent measurement you have.
+- **C.** A range of about a third to a half, with why each signal is high or low.
+- **D.** The average of the four signals, 35%, as a single neutral compromise figure.
+
+<details><summary>Answer</summary>
+
+**C.** No field records the share directly; each signal is biased in a known direction (the category was redefined in July, the macro is a lower bound, the menu and tally are customer- or agent-chosen). A triangulated range with reasons is honest and usable; averaging biased signals is not.
+
+</details>
+
+### Question 3
+
+To estimate a share by reading messages you code a sample. Which sample gives a usable estimate?
+
+- **A.** 100 messages chosen at random across all months, with a 95% interval of about ±9 points.
+- **B.** The first 100 rows of the export, since the export is already sorted by ticket number.
+- **C.** The 30 longest messages, because they contain the most information per message.
+- **D.** All messages from one busy week, because they reflect the real workload best.
+
+<details><summary>Answer</summary>
+
+**A.** A random sample across the period is representative; its error is about 1.96 × sqrt(p(1−p)/n), roughly ±9 points for n = 100. The first rows, the longest messages or one week are all biased toward one period or one kind of message.
+
+</details>
+
+### Question 4
+
+The agents' WhatsApp tally shows 630 conversations in one October week, with minutes estimated in multiples of five. Ronit wants to use it as the WhatsApp baseline in the business case. What do you do?
+
+- **A.** Use it as is: it is the only data available, so it is the best data available.
+- **B.** Drop it: a hand tally is anecdotal and cannot appear in a finance document.
+- **C.** Multiply the week by 52 and present the annual figure as measured volume.
+- **D.** Use it with its limits stated, and design a proper two-week measurement with timestamps.
+
+<details><summary>Answer</summary>
+
+**D.** A tally is a sample with estimation bias: one manager-chosen week, rounded minutes, no timestamps. It is evidence that the channel is large, labelled as such, and the reason to measure it properly before anyone builds a business case on it.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - NIST/SEMATECH, [Confidence intervals for proportions](https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm) — the normal approximation and the Wilson interval for small counts.

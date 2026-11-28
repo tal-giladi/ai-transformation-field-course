@@ -172,6 +172,89 @@ The full memo is `labs/module-13/expert/02-findings-memo.md` (module download). 
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+The KPI deck says the second plant repairs 1.6 times faster. Its figure runs from the call to "ready"; the first plant's runs from stop to production restart. What is your first move?
+
+- **A.** Ask the second plant's manager what has happened on the machine when someone writes "ready".
+- **B.** Recommend copying the second plant's repair process to the first plant.
+- **C.** Remove the slide from next month's deck until the plants agree on a definition.
+- **D.** Ask the vendor which definition its platform uses and adopt that one for both.
+
+<details><summary>Answer</summary>
+
+**A.** The same-word test comes first: find out what event the word marks at each site, then measure both on one definition. Copying a process or deleting the slide acts before you know what the numbers mean, and the vendor's definition is irrelevant to the comparison.
+
+</details>
+
+### Question 2
+
+You want to know whether the work orders could train a failure-prediction model. Which profile result matters most for that use?
+
+- **A.** That most work orders were written in Hebrew rather than in English.
+- **B.** That the failure code is blank or "other" on most breakdown work orders.
+- **C.** That the problem text is short, usually under ten words per work order.
+- **D.** That preventive work orders outnumber corrective ones in the export.
+
+<details><summary>Answer</summary>
+
+**B.** A prediction model needs an outcome label: what failed. With the code blank or "other" on most breakdowns there is no label to learn from. Language and text length can be handled; the mix of work-order types is not the issue.
+
+</details>
+
+### Question 3
+
+You join the second plant's SCADA alarms to production stops. Read as local time, almost none match; read as UTC, nearly all do. What do you record?
+
+- **A.** That the alarm system is unreliable and should be excluded from the analysis.
+- **B.** Nothing: you have found the right conversion, so the issue is solved.
+- **C.** The export's convention (month-first, UTC) as a finding, and the conversion rule.
+- **D.** That the production records at the second plant must be the ones in the wrong zone.
+
+<details><summary>Answer</summary>
+
+**C.** A clock convention is part of the data's readiness: anyone who joins the files later will make the same mistake unless it is written down. The alarms are not unreliable, and the evidence says the production records are the consistent ones.
+
+</details>
+
+### Question 4
+
+At 02:00 a technician mentions he follows the Arabic lockout procedure from the shared drive. You later see it is an older revision without the accumulator step. When do you act?
+
+- **A.** In the findings memo next week, with the other documentation issues.
+- **B.** After checking with the technician's manager whether it is really in use.
+- **C.** When the assistant pilot's knowledge pack is built, so translations are fixed once.
+- **D.** Today: tell the safety officer what you saw; the memo later reports what he did.
+
+<details><summary>Answer</summary>
+
+**D.** A missing lockout step is a safety item and goes to its owner the same day. The memo records the action. Waiting for the memo, a manager's confirmation or the pilot leaves the old procedure in use.
+
+</details>
+
+### Question 5
+
+Night technicians photograph manual pages and ask a free chatbot on their phones; one answer burnt a heater. How does this go into your findings memo?
+
+- **A.** As a fact about missing support at night, without names, with the incident as evidence.
+- **B.** As a policy breach, with the technicians' ids so HR can follow up.
+- **C.** Left out, because the technicians told you in confidence during the night shift.
+- **D.** As proof that AI is unsafe on the floor and should not be piloted at all.
+
+<details><summary>Answer</summary>
+
+**A.** Shadow AI tells you what the work needs that the organization does not provide. Naming people breaks the trust you need; leaving it out hides a real risk; and one bad answer from an untested tool is not evidence against a tested one.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - [Work Safety Ordinance [New Version], 5730-1970](https://he.wikisource.org/wiki/פקודת_הבטיחות_בעבודה), s. 81: lifting machines examined by a qualified examiner at least every fourteen months. Hebrew Wikisource; the safety officer owns the reading.

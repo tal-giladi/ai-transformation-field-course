@@ -160,6 +160,89 @@ The checklist does not move the date; it decides whether the date holds. If the 
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+WhatsApp joins the helpdesk on the same day the pilot goes live. The offline test used only email and web-form messages. How do you bring WhatsApp into the pilot?
+
+- **A.** Treat it like email: the model and prompt are the same, so the email results carry over.
+- **B.** Keep WhatsApp out of the pilot until the next budget cycle, and say so in the report.
+- **C.** Run WhatsApp in shadow mode with daily rated samples and a yes/no exit before agents see drafts.
+- **D.** Release WhatsApp drafts to the best agents first and let them report problems informally.
+
+<details><summary>Answer</summary>
+
+**C.** A new channel brings new message shapes, photos, voice notes and a different order number. Shadow mode measures the pilot on the real stream with nothing changing for customers, and a written exit condition decides when it moves on.
+
+</details>
+
+### Question 2
+
+After gate 1, the team proposes that drafts for "where is my order?" appear in the reply box automatically, instead of on request. A person still sends every reply. How do you treat it?
+
+- **A.** As a new stage with its own entry condition and a watch on the discard rate, because it eases stamping.
+- **B.** As a usability change only, since a person still reads and sends every single reply.
+- **C.** As a change that needs a new charter and a new eval, since it is a different product.
+- **D.** As acceptable for every category at once, since gate 1 measured the pilot as a whole.
+
+<details><summary>Answer</summary>
+
+**A.** Pre-filling raises autonomy without removing the person: a draft that is already in the box is easier to send unread. It earns its own stage, limited to categories with high acceptance, and the discard rate shows whether reviewers keep reading.
+
+</details>
+
+### Question 3
+
+The integrator says rollback is covered: drafts can be switched off in under a minute. What is missing from that answer?
+
+- **A.** A way to restore the drafts quickly once the problem has been fixed by the team.
+- **B.** What happens to replies already sent: a correction by a person, under the incident runbook.
+- **C.** A second switch held by the vendor, in case the company's own switch fails.
+- **D.** An automatic switch-off when the model's confidence falls below a set threshold.
+
+<details><summary>Answer</summary>
+
+**B.** Switching off stops the next draft; it does not unsend the last reply. The last reversible moment is the agent's send button, so the plan must say who corrects a wrong reply that reached a customer, how fast, and when the DPO is told.
+
+</details>
+
+### Question 4
+
+On 29 January, the readiness checklist shows the load rule is not built and the logging is not live. Go-live is 1 February and the CEO has told the board it starts then. What do you do?
+
+- **A.** Go live as planned for everyone and finish the open lines in the first week of February.
+- **B.** Postpone the whole pilot by a month so that nothing starts before every line is closed.
+- **C.** Go live for everyone but ask agents to keep their own log of drafts until logging works.
+- **D.** Start for the trained agents only, or a week later, as written next to the open lines.
+
+<details><summary>Answer</summary>
+
+**D.** The checklist decides whether the date holds, and the consequence of each open line was written in advance. Starting narrower keeps the commitment honest without running unlogged drafts at full load; a manual log is not a substitute for the logging the monitoring depends on.
+
+</details>
+
+### Question 5
+
+WhatsApp customers quote the web store's order number, which the ERP does not recognise. What does that mean for the WhatsApp release?
+
+- **A.** A readiness line: without a web-store lookup, WISMO drafts there stay off, whatever shadow shows.
+- **B.** A prompt fix: tell the model to convert the web store's number into the ERP's format.
+- **C.** Nothing: the draft can ask the customer for the order number, which solves it.
+- **D.** A training point: agents can look the number up by hand, so drafts can be released.
+
+<details><summary>Answer</summary>
+
+**A.** The mapping exists only in the web store, so no prompt can produce it, and asking customers for a number they already gave frustrates them. It is a data precondition for that part of the release, owned and dated on the checklist.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - IBM, [Lead AI Transformation certificate](https://www.coursera.org/professional-certificates/ibm-lead-ai-transformation-strategy-governance-execution), course 6 (pilot isn't scale, target operating envelope, gates) and course 4 (last reversible moment); named, not re-taught.

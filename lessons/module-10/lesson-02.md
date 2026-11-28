@@ -197,6 +197,89 @@ The full memo is `labs/module-10/expert/02-findings-memo.md` in the module downl
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+The KPI report says 77% of visits are in Hebrew. The appointment system says 30% of the same patients prefer Hebrew. What is the right next step?
+
+- **A.** Average the two figures and use about 54% Hebrew as the planning number.
+- **B.** Check how each field is filled; the Notara field defaults to Hebrew and is rarely changed.
+- **C.** Use the KPI figure, because it is the one management already reviews every quarter.
+- **D.** Drop language from the analysis, since the two systems cannot be reconciled.
+
+<details><summary>Answer</summary>
+
+**B.** Two sources disagree, so you profile both: where each value comes from and how it is entered. A field that defaults to Hebrew records the default, not the visit. Averaging or picking the familiar figure hides the very finding that changes the vendor requirement.
+
+</details>
+
+### Question 2
+
+Doctors say in the survey that notes take about two hours a day. Notara's audit log gives a median of 112 minutes per doctor-day. How do you use the two?
+
+- **A.** Use the survey figure, because doctors know their own day better than a log does.
+- **B.** Use the log alone and leave the survey out, since self-report is unreliable.
+- **C.** Report the higher figure, since the burden is clearly real and the case needs it.
+- **D.** Use the log as the measured baseline and the survey, labelled reported, for evenings and concerns.
+
+<details><summary>Answer</summary>
+
+**D.** The audit log measures minutes the same way for everyone and becomes the pilot's baseline; the survey tells you how it feels, about evenings and about concerns. Both belong in the memo with their labels. Here they are close, which makes the finding stronger, and both are below "saves two hours".
+
+</details>
+
+### Question 3
+
+A doctor shows you, after you promised not to name anyone, that she records visits on a consumer app. How does the finding appear in your memo?
+
+- **A.** As a system finding from several sources, naming no doctor and no clinic team.
+- **B.** As her case, with her permission, because a named example is more convincing to the CEO.
+- **C.** Not at all, because reporting it would break the promise you made to her.
+- **D.** As a compliance breach for the CMO to investigate clinic by clinic.
+
+<details><summary>Answer</summary>
+
+**A.** The finding matters (patient audio is already leaving Galil), and it is supported by sources that name nobody. Naming her breaks the promise and silences the floor; leaving it out hides a real risk; framing it as a breach for investigation is a decision for the CMO and counsel, not the memo.
+
+</details>
+
+### Question 4
+
+In visits where the doctor does not speak the patient's language, notes take 43% longer and a third need after-hours work. What does that change for the selection?
+
+- **A.** Nothing yet, because the scribe is meant for all visits equally.
+- **B.** It argues for hiring more interpreters instead of buying a scribe.
+- **C.** Arabic and Russian with relatives become requirements, not nice-to-haves.
+- **D.** It means the scribe should be bought only for the mixed-language clinics.
+
+<details><summary>Answer</summary>
+
+**C.** The burden concentrates where languages and relatives make notes hard. A vendor that only works well in Hebrew helps the visits that need it least, so language performance with relatives becomes a requirement to test. Interpreters and where to start are separate questions for later.
+
+</details>
+
+### Question 5
+
+The CIO did not mention a 2025 dictation trial, but its usage export is in the data room. What do you take from it into the memo?
+
+- **A.** Nothing, since dictation is a different product from an ambient scribe.
+- **B.** The usage curve and its two incidents, as evidence of how a tool here fails.
+- **C.** A note that the CIO withheld information, for the steering group to consider.
+- **D.** Only the incidents, since usage data from a different product is irrelevant.
+
+<details><summary>Answer</summary>
+
+**B.** Nine users fell to two by week seven, and the near misses were about what relatives said: those are the two failure modes to test for this time (adoption and omissions). The point is the system's history, not blame.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - [Patient's Rights Law, 5756-1996](https://he.wikisource.org/wiki/חוק_זכויות_החולה), sections 17, 19 and 20 (the record, confidentiality, disclosure): why personal-device recording is counsel's question, not yours.

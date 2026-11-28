@@ -169,6 +169,89 @@ The full version is `labs/module-17/expert/03-baseline-and-case.md` (module down
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+The vendor's dashboard reports ₪2.56M a year of route savings: kilometres of a naive stop sequence minus the plan's kilometres, times ₪4.10, scaled to all licensed regions. What do you put in the case instead?
+
+- **A.** The dashboard's figure scaled down to the one region that uses the tool.
+- **B.** The dashboard's figure, labelled as claimed, with a note on its method.
+- **C.** The change in telematics km per stop against the same months a year earlier.
+- **D.** The kilometres in the vendor's plans compared with the dispatched plans.
+
+<details><summary>Answer</summary>
+
+**C.** The naive sequence is not what trucks ever drove, so scaling the dashboard keeps the wrong baseline. Telematics compared with a year earlier uses kilometres actually driven; label it directional, since no region served as a control.
+
+</details>
+
+### Question 2
+
+The budget books ₪1.6M of customs savings as "8 FTE freed". The payroll still has 31 agents and output per agent did not change. How do you restate the line?
+
+- **A.** No cash; at most capacity that kept two posts frozen.
+- **B.** ₪1.6M of capacity, to be turned into cash in 2028.
+- **C.** Half the claim, since the target was raised by a third.
+- **D.** The full claim, since the tool makes the work faster.
+
+<details><summary>Answer</summary>
+
+**A.** Nobody moved and output stayed the same, so no cash was saved. The raised target took time from the review rather than freeing it; at most it explains two frozen posts, which is capacity, not a saving.
+
+</details>
+
+### Question 3
+
+Which comparison makes the warehouse forecast's effect on overtime a measured number?
+
+- **A.** Modi'in's overtime this year against the forecast's own back-test error.
+- **B.** Modi'in's overtime against the target in the 2027 budget.
+- **C.** The supervisor's estimate of how much overtime the forecast avoided.
+- **D.** Modi'in against Ashdod, which kept planning by spreadsheet, before and after.
+
+<details><summary>Answer</summary>
+
+**D.** A difference in differences against a site that kept the old method removes the seasonal and volume movements both sites share. A budget target, a back-test error or an estimate are not a counterfactual for overtime.
+
+</details>
+
+### Question 4
+
+The CEO asks you to show "what the North could do across all regions" in the case. What do you answer?
+
+- **A.** Show it as an upside scenario, clearly labelled as an assumption.
+- **B.** Fix the feed and roads, re-measure the North in September, then decide.
+- **C.** Decline, since the other regions have already rejected the tool.
+- **D.** Ask the vendor to model the other regions on its own data.
+
+<details><summary>Answer</summary>
+
+**B.** Three regions don't use the tool, so annualising the North is a claim about a scope that doesn't exist. A dated re-measurement after the fixes gives the CEO a real path and a number the board can test; a vendor model would repeat the dashboard's mistake.
+
+</details>
+
+### Question 5
+
+You must name the binding constraint for the board. Which is best supported by Vantage's evidence?
+
+- **A.** The vendor's platform, because the incident came from its release.
+- **B.** The budget, because the programme ran 44% over.
+- **C.** No system had an owner who measured it, so claims stood in for results.
+- **D.** The operations teams, because three regions stopped using the tool.
+
+<details><summary>Answer</summary>
+
+**C.** Every failure traces to a claim nobody owned or checked: savings computed by the vendor, a review assumed, regions reported from licences, a feed nobody watched. Replacing the vendor or cutting money leaves that gap; the regions stopped for reasons the data supports.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - IBM, [Lead AI Transformation certificate](https://www.coursera.org/professional-certificates/ibm-lead-ai-transformation-strategy-governance-execution): net the claim, capacity vs cash, credible counterfactual, conservative case first (named, not re-taught).

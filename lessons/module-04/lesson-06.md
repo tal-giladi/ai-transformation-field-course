@@ -201,6 +201,89 @@ Close the map with what only counsel can answer and who holds the evidence for e
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+The CEO heard that "the EU AI Act applies to everyone who uses AI". The company sells and delivers only in Israel, but three hotel-group customers have procurement managers in Cyprus and Greece. What do you check first?
+
+- **A.** Whether any AI output is used in the EU, since non-EU deployers are in scope only then.
+- **B.** Whether the company's AI tools come from EU vendors, since that decides the scope.
+- **C.** Whether the company has more than 250 employees, since smaller firms are exempt.
+- **D.** Whether any system is high-risk, since only high-risk systems are covered at all.
+
+<details><summary>Answer</summary>
+
+**A.** Article 2(1)(c) brings in providers and deployers outside the EU only where the system's output is used in the Union. Here that is at most AI-drafted replies to the EU contacts; other rows stay outside.
+
+</details>
+
+### Question 2
+
+A colleague's map says "AI Act high-risk rules apply from 2 August 2026". What do you correct, after checking EUR-Lex?
+
+- **A.** Nothing: 2 August 2026 is the AI Act's general date and covers high-risk systems too.
+- **B.** The date to 2 August 2027, the original date for all high-risk obligations.
+- **C.** The date to 2 December 2027 for Annex III systems and 2 August 2028 for Annex I systems.
+- **D.** The status: the Digital Omnibus repealed the high-risk obligations entirely in 2026.
+
+<details><summary>Answer</summary>
+
+**C.** Regulation (EU) 2026/1744, in force since 27 July 2026, amended Article 113: Chapter III Sections 1–3 apply from 2 December 2027 for Annex III systems and 2 August 2028 for Annex I systems.
+
+</details>
+
+### Question 3
+
+Which instrument is most likely to impose concrete duties on an Israeli company for personal data that an EU hotel group sends it about its own staff?
+
+- **A.** The GDPR, because any data about EU residents is covered wherever it is processed.
+- **B.** Israel's 2023 regulations on data transferred to Israel from the EEA.
+- **C.** The EU AI Act, because the data may later be processed with an AI tool.
+- **D.** None, because Israel's EU adequacy decision removes all duties on such data.
+
+<details><summary>Answer</summary>
+
+**B.** The 2023 Israeli regulations apply to personal data received from the EEA that was not sent directly by the person (deletion, minimisation, accuracy, notice). The GDPR does not follow data everywhere, and adequacy is what makes the transfer easy, not what removes duties.
+
+</details>
+
+### Question 4
+
+How should the regulatory map record the Privacy Protection Authority's April 2025 guidance on AI?
+
+- **A.** Leave it off, because only binding law belongs on a regulatory map.
+- **B.** As binding law, since the regulator says it will enforce its positions.
+- **C.** As replaced by Amendment 13, which absorbed the guidance into the statute.
+- **D.** As a draft, with what it expects of the company, labelled separately from law.
+
+<details><summary>Answer</summary>
+
+**D.** The map separates status: in force, not yet applying, draft, proposal, voluntary. The draft shows what the regulator expects and is worth following, but it must not be presented as law.
+
+</details>
+
+### Question 5
+
+Your reasoning says the GDPR most likely does not apply and the AI Act reaches the company only through drafts to EU contacts. What do you do with that conclusion?
+
+- **A.** Send it to counsel as a proposed reading with facts, plus reopening triggers.
+- **B.** Publish it to the board as the company's settled legal position on EU law.
+- **C.** Hold it back until counsel writes an independent opinion from scratch.
+- **D.** Start an EU compliance programme anyway, because the reasoning might be wrong.
+
+<details><summary>Answer</summary>
+
+**A.** You narrow the question with facts so counsel can confirm it efficiently, and you record what would change the answer. Asserting it as the legal position, or over-reacting, both skip that step.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - EUR-Lex: [Regulation (EU) 2024/1689](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401689) (AI Act) and [Regulation (EU) 2026/1744](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601744) (Digital Omnibus on AI), both opened 2 November 2026; European Commission, [AI literacy questions and answers](https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers) (updated 20 October 2026); Future of Privacy Forum, [AI Act timeline under the AI Omnibus](https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus/) (checked 11 November 2026); [GDPR](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679) Article 3 and [Recital 23](https://gdpr-info.eu/recitals/no-23/).

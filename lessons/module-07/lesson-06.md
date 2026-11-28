@@ -186,6 +186,89 @@ When one is met, the steering committee decides, and the retirement runs the dec
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+The draft service is live. The CEO proposes that "the AI review group owns it", since all the relevant people sit there. What is the problem?
+
+- **A.** The review group meets monthly, which is too often for a single service.
+- **B.** Nobody in particular holds the switch or answers for it on an ordinary Tuesday.
+- **C.** The review group cannot legally own a system that processes personal data.
+- **D.** The CFO sits on the group and would gain a veto over day-to-day changes.
+
+<details><summary>Answer</summary>
+
+**B.** A committee cannot be accountable for a running service. One named owner, with the authority to switch it off and the duty to chair its review, is what keeps it watched; the committee governs above that owner.
+
+</details>
+
+### Question 2
+
+Your operating calendar costs about 27 internal hours a month. The business case counted about 100 hours a year for checks. What do you do?
+
+- **A.** Cut the rhythm to fit the case, starting with the monthly eval re-run.
+- **B.** Leave the case as it is, because internal hours are not cash.
+- **C.** Tell finance now and net the extra hours from the capacity benefit.
+- **D.** Ask the champions to absorb the extra work within their protected hours.
+
+<details><summary>Answer</summary>
+
+**C.** Hours are not cash, but they come out of the capacity the case promised, and an uncosted rhythm is the first thing cut at the next peak. Tracing the rhythm to the case and telling finance early keeps both honest.
+
+</details>
+
+### Question 3
+
+A colleague says the monthly service review is enough monitoring: "we look at every signal once a month". Why is that not enough?
+
+- **A.** Because a broken segment runs for weeks unseen; triggers act at the threshold.
+- **B.** Because regulators require weekly reviews of any AI system that touches customer data.
+- **C.** Because monthly reviews are too short to cover every signal in 45 minutes.
+- **D.** Because the vendor's dashboard already gives real-time views that make reviews redundant.
+
+<details><summary>Answer</summary>
+
+**A.** A cadence is when you look; a trigger is what makes someone act, whenever it happens. Without triggers that name who may act and how fast, the review finds a failure up to a month late.
+
+</details>
+
+### Question 4
+
+When is the best time to write the conditions under which the service will be retired?
+
+- **A.** When the first serious incident happens, since the risks are clearest then.
+- **B.** At the yearly review, when a full year of data is available.
+- **C.** When the vendor announces the retirement of the model it runs on.
+- **D.** On the day it goes live, as checkable conditions, before anyone is attached to it.
+
+<details><summary>Answer</summary>
+
+**D.** Retirement criteria written before anyone is attached make the decision a check instead of a fight. Written after an incident or a vendor notice, they look like a reaction, and the service's defenders will argue each one.
+
+</details>
+
+### Question 5
+
+Reviewing the RACI, you see one senior agent is responsible on six recurring lines (audit, escalations, flag clearing, labelling, champions, a test set). What does it tell you?
+
+- **A.** That she should be made accountable for the service instead of her manager.
+- **B.** That the rhythm depends on one person and will stop when she is away; spread the lines.
+- **C.** That the RACI is correct, since she is the most capable person for each task.
+- **D.** That the lines should be merged into one activity to simplify the table.
+
+<details><summary>Answer</summary>
+
+**B.** A rhythm that rests on one person stops on her first week of leave or at the peak. Spreading the lines (another reviewer per language, a deputy per task) is part of making the service survive the people who built it.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - IBM, [Lead AI Transformation certificate](https://www.coursera.org/professional-certificates/ibm-lead-ai-transformation-strategy-governance-execution), course 6, module 4 (nobody is watching; accountable owner; proportionate monitoring; escalation trigger vs review cadence; continue to retire). Named, not re-taught.

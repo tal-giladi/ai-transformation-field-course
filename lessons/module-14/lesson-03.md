@@ -160,6 +160,89 @@ The expert's version is `labs/module-14/expert/03-baselines-and-shortlist.md`. T
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+The dashboard says 63% resolved; your 7-day measure says 35.5%. The VP Product says yours is "too harsh". What do you do first?
+
+- **A.** Report the average of the two, so that neither side has to concede in the meeting.
+- **B.** Agree the definition with her and with support, then report the number it gives.
+- **C.** Report the dashboard figure, since it is the one the board has already seen.
+- **D.** Drop the measure and report CSAT instead, since customers' views settle the question.
+
+<details><summary>Answer</summary>
+
+**B.** Both numbers are correct under their own definitions. The argument is about what "resolved" means; once the definition is agreed, the number follows and becomes the gate measure.
+
+</details>
+
+### Question 2
+
+Downgrade questions show the highest 7-day resolution in the beta, 81%. What does this tell you?
+
+- **A.** That downgrades are the best candidate for full autonomy at launch.
+- **B.** That the 7-day definition is wrong and should be replaced with CSAT.
+- **C.** That resolution needs a quality check: wrongly credited customers stopped asking.
+- **D.** That the help article on downgrades is the best one in the help centre.
+
+<details><summary>Answer</summary>
+
+**C.** Customers who received a credit they should not have had no reason to come back. A resolution rate measures whether people stopped asking, so it must be paired with a sample read against policy.
+
+</details>
+
+### Question 3
+
+Your design puts credits, plan changes and 2FA resets on approval for all plans, about 40 a day. The two shift leads have about 60 minutes a day for approvals. What is the problem?
+
+- **A.** None, since two minutes an approval fits 40 approvals into about an hour.
+- **B.** Approvals should be done by the VP Support, who has more authority than shift leads.
+- **C.** The agent will be too slow for customers, so approvals should be removed entirely.
+- **D.** Approvals beyond about 30 a day become rubber stamps; spend them where they buy safety.
+
+<details><summary>Answer</summary>
+
+**D.** At two minutes each, 60 minutes buys about 30 real approvals. Past that, approvers stop reading. Put approvals on money and plan changes for a limited time, and use limits and verification for the rest.
+
+</details>
+
+### Question 4
+
+Which restatement of "50% of support contacts resolved without a person by end of Q2" can a gate check?
+
+- **A.** 7-day resolution from 35.5% to 45% by 30 June, with no rise in sampled wrong actions.
+- **B.** Half of all support contacts handled by Lumen Assist by the end of Q2, as promised to the board.
+- **C.** A steady rise in the dashboard's resolution rate each month until the end of Q2 2027.
+- **D.** Support headcount kept flat while customers grow, measured at the end of the year.
+
+<details><summary>Answer</summary>
+
+**A.** A checkable target has a definition, a baseline, a date and a quality guard. The other versions either lack a definition, use the flawed dashboard measure, or measure something the agent does not control.
+
+</details>
+
+### Question 5
+
+The shortlist for Lumen includes "a fleet register and one identity per agent". It has no AI in it. Why is it on the shortlist at all?
+
+- **A.** Because every engagement should include at least one governance item for balance.
+- **B.** Because the CISO asked for it, and his support is needed for the launch.
+- **C.** Because the agent's launch depends on it: limits and stops need an identity to act on.
+- **D.** Because the board asked for an inventory of AI systems in its October meeting.
+
+<details><summary>Answer</summary>
+
+**C.** The real bottleneck is authority and visibility. Without one identity per agent, limits cannot be enforced per agent, the audit trail cannot attribute actions, and a stop cannot target one system.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - IBM, [Enterprise AI Transformation and Consulting certificate](https://www.coursera.org/professional-certificates/ibm-enterprise-ai-transformation-and-consulting) and [Lead AI Transformation certificate](https://www.coursera.org/professional-certificates/ibm-lead-ai-transformation-strategy-governance-execution) (value measures, decision-ready case): named, not re-taught.

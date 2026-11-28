@@ -170,6 +170,89 @@ Then the politics. Yoav paid for this roadmap and showed its direction to the bo
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+You are asked to review a roadmap a consultancy wrote for the CEO. Where do you start?
+
+- **A.** With its structure and formatting, since a clear plan is easier to test later.
+- **B.** By assuming it has already failed and writing how, then tracing each story to evidence.
+- **C.** By rating each initiative's risk from 1 to 5 against a standard risk list.
+- **D.** By asking its authors which assumptions they consider the weakest.
+
+<details><summary>Answer</summary>
+
+**B.** A pre-failure reading starts from "it failed" and works back, which surfaces doubts a normal review keeps quiet. Rating categories or asking the authors finds what everyone already believes.
+
+</details>
+
+### Question 2
+
+The roadmap says the company handles "about 9,000 contacts a year". The exports show more than 40,000 once WhatsApp is counted. How do you classify and treat it?
+
+- **A.** Fragile: monitor the volume monthly and adjust the plan if it keeps rising.
+- **B.** Fragile: add a fallback in case the contact volume turns out higher.
+- **C.** Wrong: correct the number and recompute everything that rests on it.
+- **D.** Wrong: remove the volume from the plan so the authors are not embarrassed.
+
+<details><summary>Answer</summary>
+
+**C.** A number that is false today is a wrong assumption: correct it and redo what depends on it. Watching or hedging a wrong number does not make it right; removing it hides the problem.
+
+</details>
+
+### Question 3
+
+The vendor's discount ends on 30 November and its price may change after. The plan's first step is "sign before the discount ends". Which disposition fits?
+
+- **A.** Take the deadline out of the decision; re-screen after evidence.
+- **B.** Correct the price in the plan to the post-discount figure.
+- **C.** Sign now to lock the discount, and add a review clause for later.
+- **D.** Ignore it: commercial terms are outside a roadmap pressure test.
+
+<details><summary>Answer</summary>
+
+**A.** The discount is true today and will change: a fragile dependency. The cure is to stop the decision depending on it, here by taking the deadline out and re-screening after a proof of concept on own data.
+
+</details>
+
+### Question 4
+
+The plan's only control is "a monthly steering meeting chaired by the CEO; the vendor provides performance reports", for seven initiatives. How do you test it?
+
+- **A.** Check that the CEO has chaired similar committees before.
+- **B.** Ask the vendor for a sample of the performance reports it sends to other clients.
+- **C.** Accept it, since a CEO-chaired meeting gives the programme the most authority.
+- **D.** Do the arithmetic: about eight minutes per initiative, graded by the vendor itself.
+
+<details><summary>Answer</summary>
+
+**D.** A control is load-tested with numbers: time, volume and independence. Eight minutes a month per initiative, with the vendor grading its own work, cannot catch a failing item.
+
+</details>
+
+### Question 5
+
+Your log is ready. The CEO commissioned the roadmap and showed its direction to the board. What do you do with the log?
+
+- **A.** Send it to the CEO and the board members, so the evidence reaches everyone at once.
+- **B.** Give it to your sponsor first, keep what survives, and ask for one decision with a date.
+- **C.** Send it to the consultancy for comment before anyone at the company sees it.
+- **D.** Hold it until your own roadmap is ready, then present both side by side.
+
+<details><summary>Answer</summary>
+
+**B.** Challenging a plan the CEO already showed the board is political. The sponsor decides how it is used; keeping what survives shows it is not a rival pitch; one decision with a date (do not sign by the 30th) turns findings into action.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - Gary Klein, ["Performing a Project Premortem"](https://hbr.org/2007/09/performing-a-project-premortem), Harvard Business Review, September 2007.

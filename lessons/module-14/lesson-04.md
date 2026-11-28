@@ -247,6 +247,89 @@ The full map is `labs/module-14/expert/04-permission-map.md`; the harness versio
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+The VP Product says the ₪500 credit limit is "in the system prompt, and the model follows it". What does the permission map record for that limit?
+
+- **A.** Enforced in the prompt, which is acceptable for a low-risk action like credits.
+- **B.** Enforced in the prompt, with a note to test it after every model upgrade.
+- **C.** Not enforced: a limit lives in the tool layer or billing, or it counts as none.
+- **D.** Enforced by the approver, since a person reviews credits before the invoice run.
+
+<details><summary>Answer</summary>
+
+**C.** In the beta all 12 wrong credits were above ₪500, because a retrieved article outranked the prompt. A limit the model can be talked past is not a limit; the map puts it in code the model cannot override.
+
+</details>
+
+### Question 2
+
+Which actions may sit on rung 3 (executes alone) even though they cannot be undone?
+
+- **A.** Any action, provided the full trace is reviewed every day at 17:00.
+- **B.** Email to the address on file and 2FA reset after verification on file.
+- **C.** Deletion through the console, because it keeps data for 14 days first.
+- **D.** Plan changes for Starter, because they are self-serve in the product.
+
+<details><summary>Answer</summary>
+
+**B.** An irreversible action can execute alone only when a limit makes the irreversible case impossible: an email that can only reach the account's own address, a reset that needs a callback to the phone on file. A review finds harm after it happens; it does not prevent the irreversible case.
+
+</details>
+
+### Question 3
+
+At another client, three agent actions need oversight: reading an account, a capped credit that can be reversed until the weekly invoice run, and an email that can go to any address the customer types and cannot be recalled. What fits?
+
+- **A.** Log the reads, sample the credits on a schedule, and approve each free-address email first.
+- **B.** Approve all three before they run, since every action by an agent should have a person on it.
+- **C.** Log all three and read the trace daily, since a daily review catches every mistake in time.
+- **D.** Sample all three weekly, since one review rhythm is easier to staff than three different ones.
+
+<details><summary>Answer</summary>
+
+**A.** The level follows reversibility and blast radius. A read harms little, a capped credit can be caught before the invoice run, and an email to a typed-in address cannot be undone, so only it needs approval first. Approving everything wastes reviewers' time and cancels the benefit of the agent.
+
+</details>
+
+### Question 4
+
+A customer-success manager's nightly automation credits at-risk accounts with no cap, under a shared token, and has emailed three Enterprise admins. Renewals of flagged accounts look better since it started. What do you decide?
+
+- **A.** Stop it today, since it broke the registration rule and touched Enterprise customers.
+- **B.** Leave it as it is, since the renewal numbers show it is working and CS supports it.
+- **C.** Hand it to R&D to rebuild properly, with the builder no longer involved in it.
+- **D.** Approve it with its own identity, Growth by plan, a credit cap, a stop and a register entry.
+
+<details><summary>Answer</summary>
+
+**D.** Stopping a working tool pushes the next one out of sight, and leaving it keeps the shared token and the uncapped credits. Guardrails keep the value, make it attributable and stoppable, and keep the builder an ally.
+
+</details>
+
+### Question 5
+
+Lumen sells in the EU and its agent talks to customers' admins. Which statement belongs in your routing table for counsel?
+
+- **A.** The agent is high-risk under Annex III, so conformity work must start before launch.
+- **B.** Article 50 transparency applies only from December 2027, after the Omnibus.
+- **C.** Article 50(1) disclosure applies from 2 August 2026; two languages lack it.
+- **D.** The AI Act does not reach Lumen, because the company is based in Israel.
+
+<details><summary>Answer</summary>
+
+**C.** Article 50 applies from 2 August 2026 and the Omnibus moved high-risk dates, not 50(1). A support agent is not among Annex III's listed uses. The fact for counsel is the missing disclosure in two languages; the reading is hers.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - OWASP GenAI Security Project: [LLM03:2026 Excessive Agency](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/), [LLM01:2026 Prompt Injection](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/), [Top 10 for Agentic Applications for 2026](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/) and its [launch post](https://genai.owasp.org/2025/12/09/owasp-top-10-for-agentic-applications-the-benchmark-for-agentic-security-in-the-age-of-autonomous-ai/) (checked 3 November 2026).

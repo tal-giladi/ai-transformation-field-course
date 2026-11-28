@@ -6,7 +6,7 @@ Ten scenario questions on getting an AI pilot used well at Harbor & Pine and org
 
 ## Questions
 
-Answer all ten on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
 
 ### Question 1
 

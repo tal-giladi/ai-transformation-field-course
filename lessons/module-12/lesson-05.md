@@ -224,6 +224,89 @@ From [05.5](../module-05/lesson-05.md), the [human-review design](../../template
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+Over the uncurated corpus, every question about a reversed point had the old ruling or a memo built on it in the top three results. What is the right fix to test first?
+
+- **A.** A larger model, which will recognise that the old ruling is outdated.
+- **B.** Removing the superseded documents from what the tool searches, then re-running.
+- **C.** A longer system prompt telling the model to prefer recent documents.
+- **D.** Showing more results so the current ruling also appears on screen.
+
+<details><summary>Answer</summary>
+
+**B.** The stale answers come from the documents, not the model: once the curated corpus excluded superseded documents, none appeared in the top three. Prompts and bigger models may help at the margin, but they search the same stale material.
+
+</details>
+
+### Question 2
+
+Your citation rules catch 2 of 14 stale citations with the knowledge bank's status, and 14 of 14 with the curated status. What does this tell the partners?
+
+- **A.** That the rule for "current" needs a better algorithm before the pilot starts.
+- **B.** That stale citations are rare enough to accept in a supervised pilot.
+- **C.** That the bank's status field must be fixed by IT before anything else.
+- **D.** That the check is only as good as the curation behind it.
+
+<details><summary>Answer</summary>
+
+**D.** The rule was the same both times; only the status data changed. The citation gate depends on someone owning and reviewing the knowledge, which is why curation sits in the recommendation.
+
+</details>
+
+### Question 3
+
+A keyword-overlap "support" check catches 20 of 22 misstated citations but flags 48 of 90 good ones. What do you conclude?
+
+- **A.** Support needs a reader; keyword overlap gives an illusion of checking.
+- **B.** The check is good enough, because catching misstatements matters most.
+- **C.** Lower the threshold until false alarms fall below ten percent.
+- **D.** Drop check 5, because rules already catch most bad citations.
+
+<details><summary>Answer</summary>
+
+**A.** Flagging half the good citations means reviewers will learn to ignore the flag. Whether a paragraph says what a sentence claims is judgement: a person, helped by a model, must do it.
+
+</details>
+
+### Question 4
+
+Offline, checking a citation took 1.4 minutes with the gate against 9.5 by hand. How do you use the number in the revised business case?
+
+- **A.** As measured savings, converted to shekels at the average associate rate.
+- **B.** As directional only, to be timed again in the supervised pilot under real conditions.
+- **C.** As the basis for cutting the number of associates in the pilot groups.
+- **D.** Not at all, since timing studies are never reliable in law firms.
+
+<details><summary>Answer</summary>
+
+**B.** A rater at a desk is not an associate before a filing at night. Label it directional, keep the freed time in hours, and measure it again where it matters.
+
+</details>
+
+### Question 5
+
+The assistant costs about ₪0.04 per research question in tokens. A partner concludes that AI is "basically free". What is the better reading?
+
+- **A.** Correct: token cost is the only variable cost and it is negligible.
+- **B.** Wrong: token prices will rise sharply, so the cost will soon be significant.
+- **C.** Tokens are cheap; curation, checking and lost hourly fees are not.
+- **D.** Wrong: licences for legal platforms always cost more than the tokens.
+
+<details><summary>Answer</summary>
+
+**C.** The pilot shows the money is not in the model: it is in keeping the knowledge current, in the time a reader needs, and in what faster hourly work does to fees.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - Anthropic, [Claude pricing](https://claude.com/pricing) (API list prices and Team plan, checked 2 November 2026); Bank of Israel, [representative rate](https://boi.org.il/PublicApi/GetExchangeRate?key=USD) (₪3.136, 2 November 2026). Use your own provider's page and date it.

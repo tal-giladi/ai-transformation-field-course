@@ -172,6 +172,89 @@ The expert's version is in the module download, `labs/module-16/expert/01-charte
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+You are a volunteer with 40 hours and no fee. Ronit says a charter is "too formal for a favour". What do you do?
+
+- **A.** Skip it and keep notes privately, since nobody is paying for the scope to be defended.
+- **B.** Write one page by email anyway: objective, done, out of scope with owners, the urgent-finding rule.
+- **C.** Use the full engagement charter template so the board sees the work is professional.
+- **D.** Ask Mahut to write the scope, since the matching programme is the party to the agreement.
+
+<details><summary>Answer</summary>
+
+**B.** Unpaid work without a written scope grows until someone quits, and the urgent-finding rule must exist before you find anything. One page fits the organization; a full template does not get read, and Mahut does not know Open Hands' work.
+
+</details>
+
+### Question 2
+
+On day one you find that children's care sheets have been open to "anyone with the link" for two years. Your hour budget puts the access work in week 2. What do you do?
+
+- **A.** Note it for the findings memo, so it is presented with the evidence and the other findings.
+- **B.** Close the link yourself through your guest account, then tell Ronit what you changed.
+- **C.** Wait until you have interviewed Yossi, so you do not embarrass him in front of Ronit.
+- **D.** Tell Ronit the same day, and agree with her and Yossi how to close it without stopping a weekend.
+
+<details><summary>Answer</summary>
+
+**D.** The urgent-finding rule exists for exactly this. You have no authority to change settings yourself, and closing the link blindly could leave this weekend's volunteers without medication information; the person with authority decides, the same day.
+
+</details>
+
+### Question 3
+
+Which line belongs in a volunteer's charter that would not be in a paid consultant's?
+
+- **A.** "Nothing is built that the person who does IT one day a week cannot run without me."
+- **B.** "Exit points after each phase, with a deliverable and a decider at each."
+- **C.** "Changes in scope or dates by written change request signed by the sponsor."
+- **D.** "Invoices are issued at the end of each phase and paid from the sponsor's budget."
+
+<details><summary>Answer</summary>
+
+**A.** A volunteer leaves on a date and the organization has no one but Yossi to maintain anything; that is a design constraint. Exits, change requests and invoices belong to a paid engagement with phases to protect.
+
+</details>
+
+### Question 4
+
+The board minute says "we have no budget". The card statement shows about ₪9,190 of software from January to October, including a Microsoft charge nobody approved. How do you sort the claim?
+
+- **A.** Verified, because no budget line for AI exists in the approved 2026 budget.
+- **B.** Unverifiable, because the card statement is not the audited accounts.
+- **C.** Contradicted as stated: money is being spent, some of it on tools nobody uses.
+- **D.** Claim to test, because the treasurer may count software differently from the board.
+
+<details><summary>Answer</summary>
+
+**C.** "No budget for new AI" is true; "no money" is not. The statement shows recurring software spend, some unapproved and unused, which becomes the source of any small budget later. Sorting it as contradicted keeps the finding precise.
+
+</details>
+
+### Question 5
+
+With 40 hours, which step do you keep at full size while shrinking the rest?
+
+- **A.** The readiness assessment, because the board needs a complete picture before any decision.
+- **B.** Interviews with staff, a volunteer and a family, and the time with Yossi in Drive.
+- **C.** The ROI model, because the treasurer will only approve something with a net present value.
+- **D.** The scoring workshop, because it builds ownership of the portfolio among the staff.
+
+<details><summary>Answer</summary>
+
+**B.** Documents shrink; contact with the people and the data does not. A full readiness assessment, ROI model or workshop would eat the hours that find where family information actually goes.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - IBM, [Enterprise AI Transformation and Consulting certificate](https://www.coursera.org/professional-certificates/ibm-enterprise-ai-transformation-and-consulting): the advisor's framing and scoping (named, not re-taught).

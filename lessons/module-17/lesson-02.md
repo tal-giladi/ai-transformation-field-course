@@ -163,6 +163,89 @@ The full memo is `labs/module-17/expert/02-findings-memo.md` (module download). 
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+On Tuesday of week one the logs show seven mismatched declarations after the vendor's fix and customers opening other customers' documents after the portal feature was switched off. Your findings memo is due next Thursday. What do you do today?
+
+- **A.** Add it to the memo so the principals see it with full context next week.
+- **B.** Send both principals a status note and give the general counsel the facts.
+- **C.** Reopen the incident yourself and tell the affected customers directly.
+- **D.** Ask the vendor to confirm the numbers before telling anyone at Vantage.
+
+<details><summary>Answer</summary>
+
+**B.** Harm may still be happening and reporting questions are counsel's, so the facts go to both principals and counsel the same week. You recommend reopening and customer contact; the incident lead, the CEO and counsel decide, and the vendor's confirmation is not a reason to wait.
+
+</details>
+
+### Question 2
+
+The vendor reports 99.2% accuracy for customs pre-fills. Agents spend a median 19 seconds on the approval screen. Which number should the findings memo use for the error rate?
+
+- **A.** 99.2%, labelled as the vendor's figure, because it is the only one reported.
+- **B.** The share of declarations with a field edited, from the approval log.
+- **C.** The number of customs queries divided by declarations submitted.
+- **D.** The share of declarations with a material error in the team's re-checked sample.
+
+<details><summary>Answer</summary>
+
+**D.** Fields nobody edited, in a 19-second review, measures the reviewer, not the model; edit rates share the same flaw. Customs queries catch only what customs notices. A sample re-checked against the documents, with its interval, is the error rate.
+
+</details>
+
+### Question 3
+
+The register lists eight AI systems. Which of these belongs in the inventory as an AI system in its own right?
+
+- **A.** A tariff-suggestion feature switched on by default in a customs-software release.
+- **B.** The vendor's value dashboard that reports the route tool's savings.
+- **C.** The telematics system that records kilometres and fuel for every truck.
+- **D.** The spreadsheet supervisors use to plan warehouse shifts.
+
+<details><summary>Answer</summary>
+
+**A.** AI that arrives inside a vendor release is still AI in use and needs an owner. The dashboard is a report computed by the vendor, telematics is a data source, and the spreadsheet is not AI; listing them as AI systems inflates the inventory and hides what matters.
+
+</details>
+
+### Question 4
+
+The South's manager pulled the route tool back in February. Head office calls it a failure to adopt. What does the data you should check first tell you?
+
+- **A.** Whether the South's drivers completed the vendor's training before go-live.
+- **B.** How many seats the South still has assigned in the vendor console.
+- **C.** Late stops before, during and after the tool, and why dispatchers overrode it.
+- **D.** How the South's fuel cost compares with the North's in the same months.
+
+<details><summary>Answer</summary>
+
+**C.** Late stops doubled with the tool and recovered without it, and overrides cite closed roads: the pull-back protected customers. Training records and assigned seats describe adoption effort, not outcome, and a fuel comparison across regions with different routes says little.
+
+</details>
+
+### Question 5
+
+You get one phone call with the former head of AI. Which question is the best use of it?
+
+- **A.** Why he decided to resign nine days after the incident.
+- **B.** What he warned about before the incident, to whom, and on what date.
+- **C.** Whether he thinks the vendor platform was the right choice.
+- **D.** Which of his former colleagues you should trust the most.
+
+<details><summary>Answer</summary>
+
+**B.** A dated, person-specific question gets a fact you can then retrieve from the company's records. His reasons for leaving and his opinions of the vendor or of colleagues are the questions he will deflect, and they leave the warning hidden.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - IAPP, [The new Israeli data security regulations: a tutorial](https://iapp.org/news/a/the-new-israeli-data-security-regulations-a-tutorial): a database owner reports a serious security incident immediately; notifying data subjects is at the regulator's request. Amendment 13 has changed the law since: counsel works from the current text.

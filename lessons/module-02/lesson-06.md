@@ -181,6 +181,74 @@ The simulation gives you 18 dated evidence items to sort into verified, reported
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+The IT manager told you in an interview that "nobody here puts customer data into ChatGPT". The proxy log you analysed shows chatbot traffic from support machines, and six sent replies carry chatbot phrasing. How do you mark the IT manager's statement in the readiness assessment?
+
+- **A.** Verified, since the IT manager is responsible for the systems and knows them best.
+- **B.** Reported, since you have not watched anyone paste customer data yourself.
+- **C.** Contradicted, with the proxy log and the replies as the evidence that contradicts it.
+- **D.** Leave it out, to avoid embarrassing the IT manager in front of the steering group.
+
+<details><summary>Answer</summary>
+
+**C.** Data you hold says otherwise, so the statement is contradicted, with the evidence named. Leaving it out hides a finding; marking it verified on the speaker's authority is the over-claim that destroys trust in every other label.
+
+</details>
+
+### Question 2
+
+Your evidence supports a no-AI delay notice now, a draft-reply pilot only after conditions are met, and no chatbot yet. The CEO wants one word for the board: ready or not. What do you write?
+
+- **A.** A verdict per use case — proceed, phase, not yet — each with what would change it.
+- **B.** "Not ready", because two of the three ideas cannot start this quarter.
+- **C.** "Ready", because at least one use case can go ahead immediately.
+- **D.** A readiness score of 60%, averaged across the seven dimensions.
+
+<details><summary>Answer</summary>
+
+**A.** Readiness is for a use, so verdicts differ by use case. One company-wide word either blocks the use that is ready or approves the one that is not; an averaged score hides the single gate that fails.
+
+</details>
+
+### Question 3
+
+You found that the claim outcome is blank for 32% of damage claims. Which sentence belongs in the findings log?
+
+- **A.** "Claims data quality is poor across the board and the claims team should improve it soon."
+- **B.** "Outcome blank on 48 of 149 claims (19 Nov): no label for a decision aid; Samir to record from 1 Dec."
+- **C.** "Rina does not record her decisions consistently and needs additional training on the log."
+- **D.** "Claims are probably decided correctly, but the evidence we have is not complete enough to say."
+
+<details><summary>Answer</summary>
+
+**B.** A finding is an observation with its number, source and date, plus the consequence for the decision and an owner with an action. Vague quality statements give no action; naming an individual turns a process gap into blame.
+
+</details>
+
+### Question 4
+
+You give the chatbot idea a "not yet". The sponsor worries the CEO will hear it as "never" and go around you to the vendor. What makes the verdict usable?
+
+- **A.** Softening it to "proceed with caution" so the CEO does not feel blocked.
+- **B.** Removing the chatbot from the assessment, since the CEO asked for it, not discovery.
+- **C.** Adding more findings against the chatbot so the verdict looks overwhelming.
+- **D.** Stating what would change it: the delay fix measured and the vendor tested on your own data.
+
+<details><summary>Answer</summary>
+
+**D.** "Not yet" with the evidence that would move it up is a plan the CEO can work toward; "not yet" alone reads as a refusal. Softening it misstates the evidence, and piling on findings argues instead of informing.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - NIST, [AI RMF 1.0 Core](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/) — MANAGE 1.1 (determine whether development or deployment should proceed), MAP 2.3 (data collection and selection), MAP 4.1 (legal risks of components, including third-party data).

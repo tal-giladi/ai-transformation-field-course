@@ -181,6 +181,89 @@ The full set is `labs/module-15/expert/06-steering-readout.md` (module download)
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+Your readout recommends against the board's central design and against the CFO's biggest cut. What must also be on the front page so the CEO can carry it?
+
+- **A.** A full comparison of all three operating-model archetypes with their scores.
+- **B.** The list of the ten pilots that were stopped, so the board sees discipline.
+- **C.** A sentence he can say to the board on 30 March, with a number he can report every quarter.
+- **D.** The simulation's results for every design, as proof that yours is best.
+
+<details><summary>Answer</summary>
+
+**C.** A recommend-against without something to say instead leaves the CEO repeating the old promise. Give him a sentence and a measure he owns; the comparisons and the stop list belong in the appendix.
+
+</details>
+
+### Question 2
+
+The hardest finding includes that the bank's answer to its supervisor about an AI inventory is not accurate. How do you deliver that part to the CEO in private?
+
+- **A.** As the CCO's plan to correct it through regulatory liaison once the catalogue is complete.
+- **B.** As a compliance failure by the people who wrote the answer, with their names.
+- **C.** Leave it out of the private meeting and raise it at the committee, where it is minuted.
+- **D.** As a risk the supervisor will probably not notice, so it can wait for next year's survey.
+
+<details><summary>Answer</summary>
+
+**A.** The answer was written from the list the bank had; blame is both unfair and untrue. Framing it as the owner's plan with a date gives the CEO a decision to support; hiding it or guessing what the supervisor will notice leaves it to be found by someone else.
+
+</details>
+
+### Question 3
+
+Your integration check finds the call summaries in the low tier in the operating-model paper and in the medium tier in the triage. What do you do before the pre-read goes out?
+
+- **A.** Leave both; the committee can decide which tier is right in the meeting.
+- **B.** Keep low in the paper, since it was agreed with the CRO before the triage.
+- **C.** Move it to high to be safe, since the tier was disputed.
+- **D.** Apply the tier rule to the evidence and make every document say the same.
+
+<details><summary>Answer</summary>
+
+**D.** The tier comes from the rule applied to the facts: a macro writes summaries into customer records unread, which is medium. Moving it to high "to be safe" wastes a validation slot; leaving a contradiction in the pre-read invites the committee to doubt every number.
+
+</details>
+
+### Question 4
+
+Which element makes the decision record re-decidable instead of permanent?
+
+- **A.** A list of everyone who attended the meeting and how each one voted.
+- **B.** A stop rule: under 5 in production by 30 September means re-decide.
+- **C.** A statement that the decision will be reviewed "as needed" by the committee.
+- **D.** The full text of the operating-model paper attached to the record.
+
+<details><summary>Answer</summary>
+
+**B.** A checkable condition with a date tells everyone when the design is tested and what triggers a new decision. "As needed" is never; attendance and attachments record the meeting, not what would change its outcome.
+
+</details>
+
+### Question 5
+
+In the future where the bank kept the central team and cut the assistant, five builds were in production after a year. What decided that outcome most?
+
+- **A.** Hiring was slower than planned, so the central team started late.
+- **B.** The units refused to hand their pilots over to the central team.
+- **C.** Decision rights did not follow risk, so builds still waited at one gate.
+- **D.** The CFO's cut left too little money for the central team to build.
+
+<details><summary>Answer</summary>
+
+**C.** Builders were added upstream of a gate that still validated everything in full, so the queue, not the build capacity, set the pace. Hiring speed, handovers and money matter less while every go-live waits for the same slots.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - Bank of Israel, [Directive 369](https://www.boi.org.il/media/ggpbdtqp/369_en.pdf): responsibility of the board and senior management for model risk; internal audit's assessment of model risk management (§27).

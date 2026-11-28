@@ -187,6 +187,89 @@ Send the draft to the sponsor first, with the two things that changed since 03.9
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+Your front page from last week says "80% of drafts accepted". The offline eval has just come back: 82% on 261 rated test drafts, Arabic 72% with an interval down to 58%. How do you show it in the steering pack?
+
+- **A.** Replace 80% with 82% and keep the label "measured", since the target was beaten.
+- **B.** Show 82% with each language, label it measured on the test set and directional for production.
+- **C.** Leave the number out until production data arrives, so nobody anchors on a test figure.
+- **D.** Report only the languages above 80%, and put Arabic in the annex as work in progress.
+
+<details><summary>Answer</summary>
+
+**B.** An offline test is measured about the test set and directional about production. Showing every language, with the weak one and its interval on the front page, lets the committee attach a condition to it instead of discovering it at the gate.
+
+</details>
+
+### Question 2
+
+A committee member asks why the pack has a box called "what a no means". The sponsor thinks it sounds defensive. What is the strongest reason to keep it?
+
+- **A.** It makes a "no" or "approved in principle" a costed decision instead of a free default.
+- **B.** It warns members that rejecting the proposal would embarrass the sponsor in front of the board.
+- **C.** It is a legal requirement for any decision that commits more than the board threshold.
+- **D.** It replaces the cost-of-waiting table, which committees find too detailed to read.
+
+<details><summary>Answer</summary>
+
+**A.** Committees treat "no" and "in principle" as cost-free. Writing what happens on Monday after each answer (temps hired again, agents without a tool) lets them choose knowingly; it is not a threat and not a legal formality.
+
+</details>
+
+### Question 3
+
+While checking the pack you find that the roadmap starts Russian and Arabic drafts four weeks after Hebrew, while the charter, eval and training plan assume all four languages on day one. The meeting is in three days. What do you do?
+
+- **A.** Change the roadmap to match the charter and send the pack; the charter is the newer document.
+- **B.** Keep both versions and explain the difference if anyone asks in the meeting.
+- **C.** Tell the sponsor now and put the language order to the committee as its own decision line.
+- **D.** Remove the language plan from the pack and settle it with the pilot team after approval.
+
+<details><summary>Answer</summary>
+
+**C.** The contradiction changes what is being approved, so a quiet fix takes the decision away from its owners. Disclose it to the sponsor before the meeting and give the committee a separate line it can approve or refuse (here, roadmap v1.1).
+
+</details>
+
+### Question 4
+
+The pack makes a condition of approval that a native speaker spot-checks Arabic drafts twice a week. The integration check asks you to trace it. What are you checking?
+
+- **A.** That the condition uses the same wording in the charter and in the board pre-read.
+- **B.** That the eval report's Arabic sample was large enough to justify the condition.
+- **C.** That the vendor's documentation supports spot checks in its admin console.
+- **D.** That a named person does it and the hours sit in a cost line of the ROI model.
+
+<details><summary>Answer</summary>
+
+**D.** A human control is real only if someone has the time and the time is paid for. Tracing each control to a person and a cost line is what stops a pack from promising a check nobody staffs.
+
+</details>
+
+### Question 5
+
+The evidence so far covers one seasonal temp, not the two the expected case assumes. The sponsor wants that sentence in the annex "so the front page has energy". What do you do?
+
+- **A.** Move it to the annex but mention it orally when presenting the gate table.
+- **B.** Keep it on the front page, below the expected case, labelled as the weak line.
+- **C.** Drop the expected case and present only the low scenario to avoid any overclaim.
+- **D.** Ask the CFO to decide where it goes, since it concerns the financial model.
+
+<details><summary>Answer</summary>
+
+**B.** The weak line is the one the committee most needs and the one most likely to be heard first at the gate if it is buried. Keeping it on the front page, placed after the expected case and labelled, respects the sponsor's concern without hiding the finding.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - IBM, [Enterprise AI Transformation and Consulting certificate](https://www.coursera.org/professional-certificates/ibm-enterprise-ai-transformation-and-consulting), course 5 (decision-ready case, evidence labels) and course 6 (integration, cross-document contradiction, disclose the tension to the sponsor); named, not re-taught.

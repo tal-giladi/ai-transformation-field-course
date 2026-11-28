@@ -191,6 +191,89 @@ Three differences: the consultant must agree acceptance criteria up front and ca
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+You are a consultant asked to "run the AI transformation" at a company whose data room you have not seen. The sponsor wants one fixed price for the whole year. What do you propose?
+
+- **A.** A single annual fixed fee with a generous contingency, so the client has budget certainty.
+- **B.** Time and materials for the whole year with no cap, since nobody can know the scope yet.
+- **C.** A priced diagnostic phase with defined deliverables and an exit, then later phases quoted on its findings.
+- **D.** A success fee tied to the savings target the CEO has already announced to the board.
+
+<details><summary>Answer</summary>
+
+**C.** Phases you can exit limit the client's risk and yours: the diagnostic has known deliverables, so it can be fixed-price, and the later phases are priced once the data and the real problem are known. A success fee on someone else's announced number rewards the wrong behaviour.
+
+</details>
+
+### Question 2
+
+Harbor & Pine's rules: up to ₪50,000 the department head and CFO approve, ₪50,000–150,000 the CEO, above ₪150,000 over three years the board. Your honest estimate for a diagnostic is ₪160,000. What do you do?
+
+- **A.** Split it into two ₪80,000 phases so that each one can be approved by the CEO without the board.
+- **B.** Cut phases where real decisions happen, show the total, and take the approval route it needs.
+- **C.** Cut the price to ₪149,000 and absorb the difference, because board approval would take too long.
+- **D.** Quote it before VAT and leave the threshold question for the CFO to discover later.
+
+<details><summary>Answer</summary>
+
+**B.** Approval thresholds are part of the client's control system. Phases should be cut where a real decision happens, and the CFO will see through a split designed to dodge the board. Ask finance whether thresholds are before or after VAT instead of guessing.
+
+</details>
+
+### Question 3
+
+On your second day a support agent asks: "Can I paste customer emails into ChatGPT if I delete the name first?" What is the best response?
+
+- **A.** Yes, as long as the name is removed, because what remains is no longer personal data.
+- **B.** No, and report every agent who has already done it to their manager today.
+- **C.** Say it depends on the plan the agent uses and leave the decision to their judgement for now.
+- **D.** Not yet: route it to counsel with a date; meanwhile, no customer details in any AI tool.
+
+<details><summary>Answer</summary>
+
+**D.** Whether an email minus the name is still personal data is a legal question, so you route it with a deadline. You do not leave a gap meanwhile: an interim rule protects customers, and you do not hunt people before the organization has even told them what the rule is.
+
+</details>
+
+### Question 4
+
+You were told to "also handle AI" on top of your job as operations manager. Nothing is written down. What should your first document be?
+
+- **A.** A one-page mandate request: hours a week, what you drop, who settles disputes, a review date.
+- **B.** An AI strategy for the company, so that leadership sees you are taking the role seriously.
+- **C.** A survey of every employee's AI ideas, to build momentum before asking for resources.
+- **D.** A vendor shortlist, because the quickest way to show progress is a working tool.
+
+<details><summary>Answer</summary>
+
+**A.** The accidental owner's problem is missing authority and time, not missing ideas. Until the time, the trade-offs and the decision rights are written down, every later step competes with the day job and can be quietly dropped.
+
+</details>
+
+### Question 5
+
+You are Harbor & Pine's internal Head of AI. Nobody has asked you for a statement of work. Why write the same headings anyway?
+
+- **A.** Because internal staff are legally required to have a statement of work for any project.
+- **B.** Because finance cannot pay your salary without a document listing your deliverables.
+- **C.** Because without written deliverables and acceptance criteria you become the inbox for every AI request.
+- **D.** Because a consultant may be hired later and will need your document to price their work.
+
+<details><summary>Answer</summary>
+
+**C.** The SOW headings (objective, scope, deliverables with acceptance, client responsibilities, exit) protect an internal lead as much as a consultant: they define what done means and what is not your job, which is what keeps the role from absorbing every idea in the company.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - Privacy Protection Authority's draft AI guidance and Amendment 13: see the course's [laws and guidance list](../../references/laws-and-guidance.md).

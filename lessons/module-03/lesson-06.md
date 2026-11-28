@@ -155,6 +155,89 @@ Goals (leaders' words): fewer angry customers; a support cost that doesn't keep 
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+You have 90 minutes with the CEO, COO, CFO and support manager to agree the AI bets. How do you open the session?
+
+- **A.** Present the three candidates from the workshop and ask which one each leader prefers.
+- **B.** Show a short overview of what AI can do in retail, so everyone shares a starting point.
+- **C.** Ask each leader for the business outcomes that matter, and read them back as two to four goals.
+- **D.** Present the business case numbers first, so the discussion stays grounded in money.
+
+<details><summary>Answer</summary>
+
+**C.** Starting from the leaders' goals turns the candidates into answers to their questions. Opening with projects or with AI capabilities invites a debate about technology instead of a decision about what the company needs.
+
+</details>
+
+### Question 2
+
+For the support-productivity KPI you have one week of hand tallies and time sheets that log WhatsApp as email. The CFO asks what baseline will go in the board paper. What do you write?
+
+- **A.** "To be confirmed", with how and when it will be measured once WhatsApp is in the helpdesk.
+- **B.** Your best estimate from the tally, marked as approximate, so the board has a number.
+- **C.** The KPI report's figure, since it is the official number the board already knows.
+- **D.** No baseline at all, and measure success by user satisfaction with the drafts instead.
+
+<details><summary>Answer</summary>
+
+**A.** A guessed baseline becomes the target the pilot is judged against. Writing "to be confirmed" with the method and date is honest, and it is what a CFO who checks numbers will accept.
+
+</details>
+
+### Question 3
+
+The CEO, who chose the date fix privately last week, says in the session: "Put the chatbot in the plan for Q2." What do you do?
+
+- **A.** Put it in Q2 as asked, since he is the CEO and the board expects a bot.
+- **B.** Repeat the evidence against the chatbot until the others in the room agree with you.
+- **C.** Leave it off the page entirely so the board is not distracted by it.
+- **D.** Park it with its reason and a dated reopening condition based on evidence.
+
+<details><summary>Answer</summary>
+
+**D.** A parked item with a reason and a dated, evidence-based condition is neither deleted nor promised. It gives the CEO wording he can live with and gives the board an answer to "why not a chatbot?".
+
+</details>
+
+### Question 4
+
+A bet's KPI is "written contacts handled per agent-hour". Which guardrail metric pairs best with it?
+
+- **A.** The number of agents who used the drafting tool at least once each week.
+- **B.** Wrong replies reaching customers in a weekly sample, and the repeat-contact rate.
+- **C.** Average handling time per contact, measured from the helpdesk timestamps.
+- **D.** The token cost per drafted reply, reported monthly by the vendor.
+
+<details><summary>Answer</summary>
+
+**B.** A guardrail moves the wrong way if the efficiency gain is fake: faster but wrong replies show up as wrong replies and repeat contacts. Usage, handling time and token cost do not reveal a quality problem.
+
+</details>
+
+### Question 5
+
+Near the end, the support manager mentions he hires two temporary agents every winter. Why is this worth a follow-up question?
+
+- **A.** It shows the team is under-resourced, which strengthens the case for a chatbot.
+- **B.** It is a staffing detail for HR, outside the scope of an alignment session.
+- **C.** It is a budget that already exists for the work, and a route from freed hours to cash.
+- **D.** It means the pilot must start before the peak, while the temps can test it.
+
+<details><summary>Answer</summary>
+
+**C.** Freed capacity is not cash until a named budget line changes. A recurring temp budget, decided by a known person, is exactly such a line: if the pilot frees enough hours, the next peak could run without it.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - IBM, [Lead AI Transformation certificate](https://www.coursera.org/professional-certificates/ibm-lead-ai-transformation-strategy-governance-execution), course 2 "Build Your AI Leadership Strategy" (north star, bet vs experiment, the one-page leadership session; named, not re-taught).

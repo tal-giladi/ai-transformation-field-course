@@ -197,6 +197,89 @@ The full set is `labs/module-15/expert/05-triage-and-scale-plan.md` (module down
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+You are about to triage 43 rows from 14 units, and every unit head expects their build to be kept. What do you do before you open the list?
+
+- **A.** Ask each unit head to rank their own pilots, so the triage starts from their priorities.
+- **B.** Write and date the stop, merge and route rules, and read them to the CRO and the sponsor.
+- **C.** Hold a workshop where the unit heads vote on which pilots continue.
+- **D.** Look at the evals first, so the rules can be calibrated to what the data shows.
+
+<details><summary>Answer</summary>
+
+**B.** Rules written after you see the list look fitted to the answer, and every stop becomes a political fight. Dated rules agreed with the people who will defend them make each decision checkable; votes and self-rankings measure influence, not evidence.
+
+</details>
+
+### Question 2
+
+Retail's complaint-summary build has 14 users and a vendor's 90% on its own benchmark; Cards' has 26 users and 0.91 on 300 of the bank's own complaints. Retail is the larger unit. How do you merge?
+
+- **A.** Keep Retail's build, because it serves more customers and the unit is larger.
+- **B.** Keep both and let them compete for a year, then keep the better one.
+- **C.** Keep Cards' build with one owner, and write down what Retail keeps and a side-by-side.
+- **D.** Give the merged build joint ownership, so both units have a say in it.
+
+<details><summary>Answer</summary>
+
+**C.** The evidence picks the owner: a passed evaluation on the bank's own data beats a vendor's figure. Directive 369 asks for one owner per model, so joint ownership is not a merge; protecting what Retail needs (its channels, its themes report, a parallel run) is how the decision survives.
+
+</details>
+
+### Question 3
+
+The CFO wants to cancel the bank-wide assistant, the biggest single line. The register's dependency column is empty. What is your first move?
+
+- **A.** Find what is built on it (architecture notes, the tenant) and fill the dependencies.
+- **B.** Accept the cut, since the register shows that nothing at all depends on the assistant.
+- **C.** Refuse the cut, since general assistants are a strategic capability for every bank.
+- **D.** Offer to cut half of the seats now and review the other half in a year's time.
+
+<details><summary>Answer</summary>
+
+**A.** An empty dependency column means unknown, not none. Two of the best-evidenced pilots run inside the assistant and would be deleted with it; you find that out before you argue about the line, and then decide on usage with the right denominator.
+
+</details>
+
+### Question 4
+
+Which of these is a gate in a 12-month scale plan rather than a wish?
+
+- **A.** The procedure assistant goes live in Q3 2027, as planned.
+- **B.** Ten pilots in production by December, as promised to the board.
+- **C.** Low-risk builds go live as soon as each unit says it is ready.
+- **D.** No low-tier go-live without a catalogue entry and a passed kit.
+
+<details><summary>Answer</summary>
+
+**D.** A gate is a yes/no condition someone can check. Dates and targets say when you hope something happens; "as soon as ready" leaves the condition undefined. The plan can still carry dates, but each go-live is released by its gate.
+
+</details>
+
+### Question 5
+
+The simulation's expert run has 26 pilots in production after four quarters. Your plan, with the same design, commits to 14 by March 2028. A director asks why. What do you answer?
+
+- **A.** The simulation is right, so the plan should be raised to 26.
+- **B.** The model has no procurement, DPIA or consultation time; the plan does.
+- **C.** The plan is kept low so that the CoE can beat it at year end.
+- **D.** Simulation numbers are random and can't be compared with a plan.
+
+<details><summary>Answer</summary>
+
+**B.** The simulation ranks designs; it is not a forecast. Its runs are deterministic, not random, but they leave out the time a bank really spends on contracts, data protection and consultation. Say which assumptions differ and keep the number you can defend.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - Bank of Israel, [Directive 369](https://www.boi.org.il/media/ggpbdtqp/369_en.pdf): one owner per model (§24), the inventory (§30–32), periodic review (§67).

@@ -198,6 +198,89 @@ Requests get signed when they arrive pre-filled, small and with the sponsor's su
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+The quarterly KPI report says "Average first response time 2.0 hours ✅". Its footnote says: business hours only, email tickets received on business days, average. How do you record it in your first read?
+
+- **A.** Verified, because it comes from the support manager together with the finance BI team.
+- **B.** Contradicted, because a footnote that narrows the definition means the figure is wrong.
+- **C.** Claim to test: true by its own definition, to be re-measured from the ticket export.
+- **D.** Unverifiable, because the helpdesk timestamps cannot show business hours precisely.
+
+<details><summary>Answer</summary>
+
+**C.** A narrative number is a claim until an export confirms it by the same definition. The footnote shows the definition excludes the web form, weekends and the median, so you test it against the ticket export rather than call it right or wrong.
+
+</details>
+
+### Question 2
+
+You need the web store's order data to compare promised and actual delivery dates. The web store belongs to another department. Which request is most likely to be signed quickly?
+
+- **A.** An admin login to the web store, so you can explore what is available yourself.
+- **B.** A full export of all orders and customers, to avoid having to ask twice later.
+- **C.** A verbal request to the e-commerce manager, to keep the process informal and fast.
+- **D.** A one-page request for named order fields, no customer details, read-only, deletion date set.
+
+<details><summary>Answer</summary>
+
+**D.** Owners sign requests that are small, specific and already answer their questions: purpose, fields, form, storage and deletion. Logins and "everything" create risk the owner has to carry.
+
+</details>
+
+### Question 3
+
+The company profile says the company receives "roughly 2 containers a week". The freight forwarder's export lists 112 containers departing over about 38 weeks. How do you record this?
+
+- **A.** Contradicted: the export shows about 3 a week; note it plainly without blaming anyone.
+- **B.** Verified: the difference is small and the profile is an official company document.
+- **C.** Unverifiable: departures and arrivals may differ, so neither number can be trusted.
+- **D.** Remove it from the register, since container volume is not part of an AI programme.
+
+<details><summary>Answer</summary>
+
+**A.** A primary export gives a different number, so the claim is contradicted. Writing it down stops the next person quoting the old sentence; it is a stale description, not an accusation.
+
+</details>
+
+### Question 4
+
+You are a consultant. To speed up your analysis you want to upload the client's ticket export, with customer names and phone numbers, to your own AI assistant account. What is right?
+
+- **A.** Fine, if your personal plan's settings say conversations are not used for training.
+- **B.** Not without the client's approval: an outside provider handling its data needs agreed safeguards.
+- **C.** Fine, if you delete the conversation as soon as the analysis is complete.
+- **D.** Not allowed under any circumstances, so all analysis must be done by hand in a spreadsheet.
+
+<details><summary>Answer</summary>
+
+**B.** The data belongs to the client, and an outside party's access to its databases needs agreed safeguards (in Israel, Regulation 15 of the Data Security Regulations and the PPA's outsourcing guidance); storage abroad adds transfer rules. Approved tools or minimised data make the analysis possible.
+
+</details>
+
+### Question 5
+
+The data room includes the logistics manager's hand-kept ETA spreadsheet, with mixed date formats and two containers entered twice. The freight forwarder's export covers the same containers. What do you do with the spreadsheet?
+
+- **A.** Ignore it: the system export is cleaner and covers the same containers.
+- **B.** Replace the export with it, since the manager knows the containers best.
+- **C.** Keep it as working truth to compare with the export, and note its gaps and duplicates.
+- **D.** Ask the manager to clean it before you will look at it in any detail.
+
+<details><summary>Answer</summary>
+
+**C.** Hand-kept files show how people actually work and often hold what systems miss. You record their provenance and flaws and compare them with the export instead of trusting or discarding either.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - Pearl Cohen, [Israel: New Draft Guidelines on the Application of Privacy Law to AI](https://www.pearlcohen.com/israel-new-draft-guidelines-on-the-application-of-privacy-law-to-ai/) — legal basis, privacy by design, DPIAs (draft).

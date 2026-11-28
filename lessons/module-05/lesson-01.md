@@ -188,6 +188,89 @@ The plan answers Ronit's question before she asks it: how will you know in April
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+The business case's gate 1 says "at least 80% of drafts accepted, at least 70% in each language". The pilot team proposes "75% acceptance overall" as the charter's success threshold because it feels more achievable. What do you do?
+
+- **A.** Accept 75% for the charter and keep 80% for the board, since the two documents serve different readers.
+- **B.** Use the gate-1 conditions word for word in the charter, or change both documents together.
+- **C.** Use 75% overall and drop the per-language condition, since the languages will average out.
+- **D.** Leave the threshold open until the offline evaluation shows what the model can reach.
+
+<details><summary>Answer</summary>
+
+**B.** Two different thresholds let each reader pick the one that suits them when the result arrives. The charter and the business case must test the same numbers on the same date; if one changes, both change, openly.
+
+</details>
+
+### Question 2
+
+Which rule of use is complete enough to run?
+
+- **A.** "A human reviews every AI output before it is sent, and the team lead monitors quality each week."
+- **B.** "The AI drafts replies and categories; agents use their judgment and escalate when unsure."
+- **C.** "The AI may send routine replies; agents check anything the model marks as low confidence."
+- **D.** "AI decides nothing alone; any agent overrides; two named people clear flags; overrides logged."
+
+<details><summary>Answer</summary>
+
+**D.** A rule of use answers three questions: what the output may decide, who may override what, and how the override is recorded. "A human reviews" answers none of them precisely, and sending on model confidence gives the output a decision it has not earned.
+
+</details>
+
+### Question 3
+
+The date fix goes live in January and is expected to cut "where is my order?" volume. In April you must show Ronit how many agent hours the drafts saved. Which measurement design holds up?
+
+- **A.** Compare minutes per contact on drafted tickets with a random 10% holdout that got no draft.
+- **B.** Compare total support hours in March with total support hours in November.
+- **C.** Ask agents in a survey how much time the drafts save them on an average day.
+- **D.** Compare the pilot team's hours with those of the showroom team over the same weeks.
+
+<details><summary>Answer</summary>
+
+**A.** Totals mix the date fix, the end of the peak and the new channel. A random holdout keeps the same agents, weeks and message mix, so the difference in minutes per contact is the drafts' effect; self-report and an unlike team are not comparable instruments.
+
+</details>
+
+### Question 4
+
+Average handling time on drafted tickets fell by a third in the first month. Which number do you need next to it before you report it as a saving?
+
+- **A.** The number of drafts generated, to show the tool was used at scale.
+- **B.** The agents' satisfaction score with the drafting tool after the first month.
+- **C.** The repeat-contact rate and the share of wrong replies reaching customers.
+- **D.** The token cost per draft, to show the saving was not eaten by the model bill.
+
+<details><summary>Answer</summary>
+
+**C.** An efficiency gain needs its paired quality metric: if agents send drafts without reading them, handling time falls while repeat contacts and wrong replies rise. Usage and token cost matter, but they cannot tell a real saving from a cost moved to next week.
+
+</details>
+
+### Question 5
+
+In March, two weekly samples in a row show more wrong replies reaching customers than today's rate, all in Arabic. The charter has stop rules. What happens?
+
+- **A.** The pilot pauses entirely until the steering committee meets and decides on all languages.
+- **B.** Arabic drafts are switched off by the named owner until fixed and re-tested; the rest continues.
+- **C.** The team adds a second reviewer for Arabic and keeps the drafts running while they investigate.
+- **D.** Nothing yet: the gate is on 1 April, and the full sample will show whether Arabic recovers.
+
+<details><summary>Answer</summary>
+
+**B.** A stop rule written in advance names the trigger, the action and the person, so the decision is not reopened under pressure. Here it switches off only the segment that failed; waiting for the gate lets more wrong replies reach customers.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - IBM, [Enterprise AI Transformation and Consulting certificate](https://www.coursera.org/professional-certificates/ibm-enterprise-ai-transformation-and-consulting), course 1 (rule of use as a foundation) and course 5 (value metrics, paired quality metric, adoption gate); IBM, [Lead AI Transformation certificate](https://www.coursera.org/professional-certificates/ibm-lead-ai-transformation-strategy-governance-execution), course 6 (credible counterfactual, pilot isn't scale). Named, not re-taught.

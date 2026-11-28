@@ -168,6 +168,89 @@ The full expert version is in the module download, `labs/module-12/expert/01-eng
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+A managing partner asks you to "tell the partners whether to buy the legal-AI platform". How do you write this in the charter?
+
+- **A.** As the objective, since it is exactly what the client is paying for.
+- **B.** As out of scope, because tool selection belongs to IT and procurement.
+- **C.** As the question the work answers, under his broader objective read back.
+- **D.** As a deliverable due at the first readout, to settle the debate early.
+
+<details><summary>Answer</summary>
+
+**C.** The purchase is a question the engagement answers; the objective is how the firm should use AI. Written as the objective, the product decision would crowd out what you find about current use, knowledge and pricing. Ruling it out of scope or forcing it early ignores what the client asked.
+
+</details>
+
+### Question 2
+
+In your first week you discover what looks like a client document uploaded to a consumer AI site. You are not a lawyer. What do you write in your notes?
+
+- **A.** The fact and its source, routed to the ethics partner, with no legal conclusion.
+- **B.** That the upload breached privilege, so the partners grasp the seriousness.
+- **C.** Nothing yet, since raising it in week 1 would damage trust with associates.
+- **D.** A recommendation to notify the client within 48 hours under its guidelines.
+
+<details><summary>Answer</summary>
+
+**A.** Your advisory boundary sends confidentiality and privilege questions to the firm's ethics partner. Stating a breach or a notification duty is a legal conclusion you are not qualified to give; staying silent hides a fact the owner needs.
+
+</details>
+
+### Question 3
+
+The partners' straw poll split 11-9 with 4 abstaining. Which first-week plan best protects the engagement?
+
+- **A.** Meet the proposing partner first and the opponent after the data is analysed.
+- **B.** Meet only the managing partner and finance until the findings are ready.
+- **C.** Send a survey to all partners and skip interviews to stay neutral.
+- **D.** Meet both the proposer and the opponent early, one to one, before any paper.
+
+<details><summary>Answer</summary>
+
+**D.** In a partnership, whom you meet first signals whose side you are on. Early one-to-one time with both camps lets each be heard and prevents either from meeting your findings in a room for the first time. A survey does not replace a conversation.
+
+</details>
+
+### Question 4
+
+The vendor's discount expires on 31 December; the vote is on 14 January. What does the charter say about the date?
+
+- **A.** That the engagement will finish by 20 December so the discount can be taken.
+- **B.** That the 17 December paper advises on it; the date decides nothing.
+- **C.** That the managing partner should ask the vendor to extend the discount.
+- **D.** Nothing, since vendor pricing is a negotiation matter and out of scope.
+
+<details><summary>Answer</summary>
+
+**B.** A vendor's deadline is a negotiating position. Naming when you will advise on it keeps it from silently setting the timetable, without compressing the work to fit it or ignoring it.
+
+</details>
+
+### Question 5
+
+Which headline number from the first read is "contradicted in form" rather than simply untested?
+
+- **A.** Fees of ₪151.1M in 2025, which the matters file adds up to.
+- **B.** "Associates use ChatGPT anyway", stated by a partner in the meeting.
+- **C.** ₪23.3M of capacity from multiplying saved hours by the billing rate.
+- **D.** "Zero hallucinations", shown on the vendor's demo slide.
+
+<details><summary>Answer</summary>
+
+**C.** Multiplying hours by a billing rate treats capacity as money; with associates under target there is no one to sell the hours to, so the form of the claim is wrong before any number is tested. The fees are verified; the other two are claims to test.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - IBM, [Enterprise AI Transformation and Consulting certificate](https://www.coursera.org/professional-certificates/ibm-enterprise-ai-transformation-and-consulting): engagement form, advisory boundary, first-day read (named, not re-taught).

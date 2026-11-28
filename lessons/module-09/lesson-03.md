@@ -259,6 +259,74 @@ documents. Your 'automate intake' is in the plan, as a pilot the committee can a
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+You have three cycle times: the dashboard's 10.5 days (file complete to decision), Kalanit's 41 days (registered to closed) and 32 days (reported to last payment). The objective is "claimants paid sooner". Which do you use as the baseline, and what happens to the others?
+
+- **A.** The 41 days, because it is the longest and so leaves the most room for measurable improvement.
+- **B.** The 32 days, agreed with the actuary; keep the 10.5 as the regulatory clock under an honest name.
+- **C.** The 10.5 days, because it is the official figure the board has already seen and approved.
+- **D.** An average of the three, so that no department feels its number has been ignored.
+
+<details><summary>Answer</summary>
+
+**B.** The objective decides the baseline: the claimant's wait. The dashboard's number measures the 30-day clock that runs from a complete file, which is worth keeping for compliance. Closure is administration nobody waits for, and averaging different definitions produces a meaningless number.
+
+</details>
+
+### Question 2
+
+Intake takes a median 2.5 days and the document chase 12.8 of the claimant's 32. Forty-five percent of documents asked for in later rounds were on the standard day-one list. What is the first thing to fund?
+
+- **A.** Smart Intake in all centres, since faster typing frees clerks to send the lists sooner.
+- **B.** A fraud check at intake, since claims with missing documents are more likely to be suspicious.
+- **C.** Sending the complete list on day one, with portal fields and checklists, which needs no AI.
+- **D.** An LLM that writes friendlier document-request letters in the claimant's language.
+
+<details><summary>Answer</summary>
+
+**C.** The data names the cause: documents that belonged on the first list are asked for later. Fixing the list attacks the largest segment and needs no model. Faster typing shortens the smallest segment, and the letters' tone is not the cause of the rounds.
+
+</details>
+
+### Question 3
+
+The SIU reports ₪6.77M of "fraud prevented" this year. Split by outcome, ₪2.34M is confirmed fraud, ₪2.90M no finding and ₪1.54M claimants who withdrew. What goes into the business case?
+
+- **A.** The ₪6.77M, because it is the SIU's official monthly figure and the CEO has seen it.
+- **B.** ₪4.88M, confirmed fraud plus withdrawals, since a withdrawn claim is usually a fraudulent one.
+- **C.** ₪2.34M a year as the benefit of the fraud score, since that is what was actually confirmed.
+- **D.** No fraud benefit from the score, since nothing shows it caused any of the confirmed fraud.
+
+<details><summary>Answer</summary>
+
+**D.** Confirmed fraud existed before the score and was found by handlers' referrals. A benefit is the change a system causes, and none has been shown. Withdrawals include people who gave up after long waits, and "no finding" includes ordinary deductibles.
+
+</details>
+
+### Question 4
+
+Your case recommends against the COO's winter pilot. When and how does she first hear it?
+
+- **A.** In person before the paper circulates, answer first, with what her proposal still gets in the plan.
+- **B.** In the committee pre-read, so the recommendation is seen to be independent of the sponsor.
+- **C.** Through the CRO, since your dotted line to him exists for exactly this kind of finding.
+- **D.** In a short email with the numbers attached, so she can read the evidence before reacting.
+
+<details><summary>Answer</summary>
+
+**A.** You agreed in the charter that she hears bad news first and never in front of others. Telling her in person, with the alternative that still serves her goal, keeps the sponsor; independence comes from the evidence and the line to the CRO, not from surprising her.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - IBM, [Enterprise AI Transformation and Consulting certificate](https://www.coursera.org/professional-certificates/ibm-enterprise-ai-transformation-and-consulting), course 5 (net the claim; measured, directional, assumed; named, not re-taught).

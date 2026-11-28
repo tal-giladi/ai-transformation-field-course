@@ -212,6 +212,89 @@ The record ends with the money, in the ROI model's terms. Cash already banked: �
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+At gate 1 the pilot shows 73% acceptance overall against an 80% bar. Email drafts are at 82%, WhatsApp drafts at 58%, and WhatsApp is about 70% of the tickets. The CEO says "73% is close, let's scale". What do you recommend?
+
+- **A.** Scale everything, because the overall figure is within ten points of the bar.
+- **B.** Stop the pilot, because the overall figure misses the bar the board approved.
+- **C.** Scale email and web form, fix WhatsApp with a dated re-gate, and record why.
+- **D.** Extend the measurement period by a month for all channels, then decide again.
+
+<details><summary>Answer</summary>
+
+**C.** The average mixes a segment that passes every condition with one that fails for named reasons. A verdict per segment scales what is proven and gives the failing part a fix with yes/no conditions and a date.
+
+</details>
+
+### Question 2
+
+Gate 1 required "all yes" before the second ₪72,000 is released. Two conditions failed, but the committee wants to release ₪30,000 to fix WhatsApp. How should the decision record handle it?
+
+- **A.** State that the gate was not met and that the committee departs from the rule, for what and why.
+- **B.** Record the release as stage 2 money, since the amount is below the full ₪72,000.
+- **C.** Re-word the gate conditions so that the current readings count as a pass.
+- **D.** Release the money from the contingency line so the gate rule does not need mentioning.
+
+<details><summary>Answer</summary>
+
+**A.** Money flowing past a failed gate without a written departure teaches everyone that gates are decoration. Saying the gate failed, what the money buys and what is held keeps the gate meaningful.
+
+</details>
+
+### Question 3
+
+During the incident follow-up you find a shared project in the approved chat tool, built by two account managers, drafting B2B replies from an old returns policy and uploaded customer email threads. What is the right first move?
+
+- **A.** Shut the project down today and remind the account managers of the acceptable-use policy.
+- **B.** Leave it as it is and add it to the agenda of next cycle's intake review.
+- **C.** Move it into the pilot as a new category, funded from the money held at the gate.
+- **D.** Remove the stale policy and personal data, point it at the one policy library, and register it.
+
+<details><summary>Answer</summary>
+
+**D.** Merge what can be merged now (one source library under change control, the data boundary restored, an owner in the register) and leave the build-level merge to the next cycle. Shutting it down sends users to personal accounts; leaving it keeps a stale source live.
+
+</details>
+
+### Question 4
+
+The committee decided to retire the translation service's seats for Customer Service. Ronit asks when the saving can be counted as banked. What is your answer?
+
+- **A.** Today, because the committee's minute is the decision that creates the saving.
+- **B.** When the invoice shows only the remaining plan and a 30-day check finds no use left.
+- **C.** When the vendor confirms the cancellation request by email.
+- **D.** At the end of the financial year, when finance closes the licence accounts.
+
+<details><summary>Answer</summary>
+
+**B.** A retire is done when access, data, contract and records are closed and a check after 30 days finds the old path gone (no proxy traffic, no personal subscriptions). Only then has the budget line actually changed.
+
+</details>
+
+### Question 5
+
+Three requests arrive at a gate that was only partly met: Instagram reply drafts, B2B quote drafts and a vendor proof of concept. ₪42,000 is being held until the re-gate. What does "fund nothing new this cycle" mean here?
+
+- **A.** Fund the cheapest request from the held money, so the team keeps its momentum.
+- **B.** Decline all three permanently, so the team can focus on the fix.
+- **C.** Fund none now, keep the held money for the fix, answer each with a reason and date.
+- **D.** Ask each requester to fund their idea from their own department budget instead.
+
+<details><summary>Answer</summary>
+
+**C.** The held amount is not a pot, and new builds compete with the fix for the same people. Each request still gets a written answer with a reason and a re-screen date, so nobody builds it on a personal card in the meantime.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - IBM, [Lead AI Transformation certificate](https://www.coursera.org/professional-certificates/ibm-lead-ai-transformation-strategy-governance-execution), course 6 (pilot isn't scale; non-compensable gates and readiness factors; scale / sustain / retire); IBM, [Enterprise AI Transformation and Consulting certificate](https://www.coursera.org/professional-certificates/ibm-enterprise-ai-transformation-and-consulting), courses 4 and 5 (staged money against gates). Named, not re-taught.

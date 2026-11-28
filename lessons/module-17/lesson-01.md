@@ -186,6 +186,89 @@ The full expert version is in the module download, `labs/module-17/expert/01-pro
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+The board engaged you for 30 days, reporting to the audit committee chair and to the CEO. It is your first morning and you have found nothing yet. What do you put in writing first?
+
+- **A.** The list of documents you need, so discovery can start before lunch.
+- **B.** A note to the board that you will report to the chair alone, to stay independent.
+- **C.** How findings travel: about management to the CEO first, to the chair the same day.
+- **D.** A promise to the CEO that nothing reaches the board without his approval.
+
+<details><summary>Answer</summary>
+
+**C.** With two principals, the first finding about the CEO decides whether you are a fixer or an investigator. A protocol agreed before any finding exists protects the CEO from an ambush and the chair from a filtered account; reporting to one side only, or giving the CEO a veto, breaks it.
+
+</details>
+
+### Question 2
+
+The CEO says his goal for the 30 days is "a plan to get the ₪6.2M of savings back on track". How do you record it in the mandate?
+
+- **A.** As a claim the work tests, next to the March deck's other headlines.
+- **B.** As the objective, since he is one of your two principals.
+- **C.** As out of scope, because savings belong to the finance team.
+- **D.** As a stretch target, with a lower number agreed as the floor.
+
+<details><summary>Answer</summary>
+
+**A.** Written as a goal, an unmeasured number becomes your target before you know whether it ever existed. Recording it as a claim keeps it in scope and lets the evidence decide; dropping it or negotiating a floor both skip the question of how it was computed.
+
+</details>
+
+### Question 3
+
+The incident record says "contained" and "personal data: none (per vendor)", and "Legal: n/a". What belongs in your first week?
+
+- **A.** Accept the record and focus on the programme, since the vendor fixed it.
+- **B.** Draft the privacy report yourself so legal has a head start.
+- **C.** Wait for the vendor's full logs before speaking to anyone about it.
+- **D.** Check the logs with IT and brief the general counsel with what is known.
+
+<details><summary>Answer</summary>
+
+**D.** Both statements came from the vendor and nobody independent has checked them. Look at the logs early and give counsel the facts the same week; whether and what to report is counsel's decision, so you neither draft it nor wait for the vendor to set the pace.
+
+</details>
+
+### Question 4
+
+The vendor agreement lets Vantage reduce regions at each anniversary on 90 days' notice. The anniversary is 1 October and the board meets on 5 July. Where does this go on day one?
+
+- **A.** In discovery, to be looked at once the whole audit is finished.
+- **B.** In the plan as a date, with a decision ready for the CEO.
+- **C.** In the board brief, so that the board itself can decide on 5 July.
+- **D.** Nowhere yet: notices are procurement's business, not the AI lead's.
+
+<details><summary>Answer</summary>
+
+**B.** Ninety days before 1 October falls on 3 July, before the board meets, so waiting for the board means paying for unused regions for another year. You don't sign the notice, but you make sure the person who signs has a decision record in time.
+
+</details>
+
+### Question 5
+
+The former lead's handover note mentions "my 14/4 note to Ofer on Docs review". The former lead offers to send you his personal copy. What do you do?
+
+- **A.** Accept it, because it is the fastest way to see what the CEO was told.
+- **B.** Ignore the line, since it concerns the CEO and is outside your mandate.
+- **C.** Ask the board secretary to retrieve it from the company's own mail system.
+- **D.** Ask the CEO to confirm in writing that the note does not exist.
+
+<details><summary>Answer</summary>
+
+**C.** Anything the board may rely on must come from the company's own records, not from a departed employee's copy. The note is relevant to the questions the board asked, so it is in scope; asking the CEO to deny it presumes an answer.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - IAPP, [Amendment 13 to Israel's Privacy Protection Law](https://iapp.org/news/a/israel-marks-a-new-era-in-privacy-law-amendment-13-ushers-in-sweeping-reform): in force 14 August 2025. What it requires of Vantage is counsel's to say.

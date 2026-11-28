@@ -164,6 +164,89 @@ The full case is `labs/module-11/expert/03-baselines-and-case.md` in the module 
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+Your baseline sheet has a row for "permits-family repeat contacts: 35%". The director-general asks what will happen to the number after you go back to running the website. What should the row already say?
+
+- **A.** The source file and the date of the export, so anyone can find it again.
+- **B.** The confidence interval, so later changes can be tested for significance.
+- **C.** The vendor's comparable figure from other cities, as a benchmark to aim for.
+- **D.** The definition and the person who will report it monthly from February.
+
+<details><summary>Answer</summary>
+
+**D.** In a public service the baseline is the start of a reporting habit. Without a written definition and a named owner, the measure disappears when the project ends. Source and date matter too, but they do not keep the number alive; a vendor's figure is a claim, not a baseline.
+
+</details>
+
+### Question 2
+
+Your agent-assistant estimate comes out at about 58 net hours a month, roughly ₪1,400 after fixed costs, and negative at 0.6 review minutes. How do you present this to the forum?
+
+- **A.** As directional capacity, not the reason; the case is correct answers.
+- **B.** As a ₪1,400 monthly saving to be taken from the 106 overtime line from March.
+- **C.** As a reason to drop the assistant, since the time saved is too small to justify the work.
+- **D.** As a projected 10% reduction in 106 staff needs by the end of 2027.
+
+<details><summary>Answer</summary>
+
+**A.** The hours are fragile and are capacity, not cash; presenting them as savings or staff cuts is both wrong and a promise the works committee will hold you to. Small hours are not a reason to stop either: the assistant's value is giving the same correct answer in every language.
+
+</details>
+
+### Question 3
+
+A public chatbot on the current website is on your opportunity map. Most permits pages in Arabic are out of date and no division owns its content. What does the screen give it?
+
+- **A.** Go with a condition, provided the vendor adds a disclaimer that answers are not legal advice.
+- **B.** Stop for now, naming what would reverse it: content fixed, test passed, a route.
+- **C.** Go, since the mayor's office asked for it and the forum will weigh the risks itself.
+- **D.** Stop permanently, because public chatbots have failed in other cities.
+
+<details><summary>Answer</summary>
+
+**B.** It fails the data gate: it would repeat the wrong pages, worst in Arabic. A disclaimer does not make a wrong answer right. A stop with the reversing conditions keeps the door open honestly; "stop permanently" ignores that the conditions can be met.
+
+</details>
+
+### Question 4
+
+The draft budget has a ₪600,000 "smart municipal chatbot" line the mayor's office added. The council votes in five days. What do you recommend the forum do?
+
+- **A.** Ask the council to delete the line, since no chatbot will be bought in 2027.
+- **B.** Keep the line as it is, so the money is available if the test succeeds.
+- **C.** Ask the finance committee to re-label it for resident information and languages.
+- **D.** Ask the treasurer to transfer the line to Digital Services so you can manage it.
+
+<details><summary>Answer</summary>
+
+**C.** A line named "chatbot" pre-decides the purchase; deleting it loses money the data says is needed (Arabic-speaking agents, content). Re-labelling keeps the money for what the evidence supports and leaves the decision with the forum. Asking for it yourself confuses evidence with ownership.
+
+</details>
+
+### Question 5
+
+Your one-page case recommends content, letters and callback measures first and an internal test of an assistant. Which item, if missing, makes the chief of staff most likely to go to the vendor directly?
+
+- **A.** The cost of each item in editor and IT hours.
+- **B.** A true sentence the mayor can say on 4 February.
+- **C.** The list of pages that are out of date, by language.
+- **D.** The baseline sheet with labels and owners.
+
+<details><summary>Answer</summary>
+
+**B.** The chief of staff's need is an announcement on the night. A case with only evidence and costs gives him nothing to say, so he looks for someone who will give him a demo. The sentence makes the honest path usable for him.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - Anthropic, [Claude pricing](https://claude.com/pricing) (list prices, checked 2 November 2026); Bank of Israel, [representative rate](https://boi.org.il/PublicApi/GetExchangeRate?key=USD) (₪3.136, 2 November 2026). Check your own provider and date the price.

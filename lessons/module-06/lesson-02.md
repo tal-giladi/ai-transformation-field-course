@@ -168,6 +168,74 @@ Write in advance which number at which level would make you change the session, 
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+The vendor offers a free one-hour webinar on the panel's features for the whole team. You have budget for one hour per person before the real session. How do you use it?
+
+- **A.** Accept the webinar; it covers the features, so your own session can focus on policy.
+- **B.** Run your own hands-on hour on real messages in the team's languages instead.
+- **C.** Accept it and add a short quiz at the end so completion can be reported.
+- **D.** Split it: thirty minutes of webinar and thirty minutes of questions with the vendor.
+
+<details><summary>Answer</summary>
+
+**B.** A features tour moves completion, not behaviour. The hour transfers when people practise the checking skill on their own work, in their own languages.
+
+</details>
+
+### Question 2
+
+You are writing exercises. Which one is most likely to change what agents do in week 2?
+
+- **A.** A real Russian message whose draft repeats a passed date because the ETA field was blank.
+- **B.** An invented English message that shows off what the model can write in many styles.
+- **C.** A slide comparing three language models on accuracy, speed and token price.
+- **D.** A demo of a prompt that makes the model write in the company's tone of voice.
+
+<details><summary>Answer</summary>
+
+**A.** The exercise should hide one error that one check catches, on the team's own data. The blank ETA is exactly what the agent will meet on the live queue.
+
+</details>
+
+### Question 3
+
+Two seasonal temps worked until 31 January. Training is 7–11 February. Samir asks whether they should be invited back for the session. What do you decide?
+
+- **A.** Invite them, so the whole team that worked the peak learns the new way.
+- **B.** Invite them only to session 2, where they can practise on the live queue.
+- **C.** Do not train them now; make session 1 and the job aid the onboarding for any future temp.
+- **D.** Do not train them, and leave them out of the plan since they no longer work there.
+
+<details><summary>Answer</summary>
+
+**C.** Their contracts have ended, so training them now is cost without use. But the plan must say what happens if temps are hired next winter, and that cost belongs in the temps decision at gate 2.
+
+</details>
+
+### Question 4
+
+The exit check shows 7 of 12 agents missed a promise in a damage draft. Samir asks for the names to "have a word with them". What do you do?
+
+- **A.** Give him the names; managers need to know who is not ready to use the tool.
+- **B.** Give him the names but ask him not to mention the exit check in the conversation.
+- **C.** Refuse and stop recording exit check results, so the question cannot come up again.
+- **D.** Keep results with trainer and champion; change session 2 to repeat the promise cards.
+
+<details><summary>Answer</summary>
+
+**D.** If the check feeds the manager, people practise passing it rather than checking drafts. Seven of twelve is a design signal about the session: change the session, as the plan's rule says.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - IBM, [Lead AI Transformation certificate](https://www.coursera.org/professional-certificates/ibm-lead-ai-transformation-strategy-governance-execution), course 5 (train → transfer → sustain; untrainable moments; Kirkpatrick levels; risk-informed delivery). Named, not re-taught.

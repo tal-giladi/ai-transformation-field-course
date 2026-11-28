@@ -201,6 +201,74 @@ The redesign is signed by Samir (owner) and Michal (sponsor) and walked through 
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+Samir wants to keep the old "order status" macro in Deskly "just for emergencies" after the drafts go live, since agents know it well. What do you recommend?
+
+- **A.** Keep it but rename it so agents know the draft is preferred.
+- **B.** Keep it for a month and remove it if usage stays low.
+- **C.** Delete it on go-live day, with Samir named as the owner of the change.
+- **D.** Keep it only in the Russian and Arabic views, where drafts are newest.
+
+<details><summary>Answer</summary>
+
+**C.** An old path that stays one click away wins at the end of a busy day, and this one repeats a date that has passed. A removal needs a date and an owner; anything softer keeps it as the default.
+
+</details>
+
+### Question 2
+
+Your redesign says agents stop emailing logistics@ and rely on the ETA shown beside the draft. What must be in place before that line is safe?
+
+- **A.** A logistics owner who updates the ETA field daily, written into that team's routine.
+- **B.** A note in the handbook telling agents to trust the ETA field from now on.
+- **C.** A weekly report to the COO on how many chaser emails logistics still receives.
+- **D.** A prompt instruction telling the model to say the ETA may change at any time.
+
+<details><summary>Answer</summary>
+
+**A.** The pilot turns logistics into a receiving team: the drafts are only as right as the field they quote. The duty must be owned and absorbed by that team, or the drafts quote stale dates.
+
+</details>
+
+### Question 3
+
+The business case counts about 109 freed agent-hours a month. Two weeks before go-live nobody has said what those hours are for. What is the risk, and what do you do?
+
+- **A.** None yet; hours are measured at gate 1 and can be allocated then.
+- **B.** They refill unseen; write a destination, an owner and an indicator for them now.
+- **C.** They will be claimed by finance; ask the CFO to book them as savings now.
+- **D.** They will reduce overtime automatically; tell the team overtime ends in February.
+
+<details><summary>Answer</summary>
+
+**B.** Saved hours refill by default. Naming where they go, who decides and which number will show it makes the capacity visible and protects the one cash line (no temps at the next peak).
+
+</details>
+
+### Question 4
+
+The drafts will be switched on for WhatsApp too. The test set has no WhatsApp messages. What do you write into the redesign?
+
+- **A.** Nothing special; a reply is a reply, whichever channel it arrives on.
+- **B.** Switch WhatsApp drafts on with email so the team learns one way of working.
+- **C.** Keep WhatsApp on the shared phones until the next pilot phase.
+- **D.** A short WhatsApp draft style, checked on real WhatsApp messages before switching on.
+
+<details><summary>Answer</summary>
+
+**D.** Chat replies are short and informal; a letter-style draft is slower to fix than typing. The redesign makes the channel difference explicit and gates it on evidence from that channel.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - IBM, [Enterprise AI Transformation and Consulting certificate](https://www.coursera.org/professional-certificates/ibm-enterprise-ai-transformation-and-consulting), course 3 (organizational readiness; saved hours refill by default); IBM, [Lead AI Transformation certificate](https://www.coursera.org/professional-certificates/ibm-lead-ai-transformation-strategy-governance-execution), course 5 (go-live is not the goal). Named, not re-taught.

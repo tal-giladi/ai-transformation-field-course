@@ -145,6 +145,74 @@ End every conversation with what each of you will do and by when, and send a thr
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+The support manager opens with "Everyone is on it, the panel is open on every screen." The data shows the WhatsApp agents insert no drafts. What is your best next move?
+
+- **A.** Show him the per-person table so he can see for himself who stopped.
+- **B.** Accept his account for now and raise the WhatsApp numbers at the steering meeting.
+- **C.** Explain the panel opens by itself, then ask how a WhatsApp reply gets written now.
+- **D.** Tell him the dashboard is objective and his impression cannot outweigh the export.
+
+<details><summary>Answer</summary>
+
+**C.** Correct the misreading with how the data is produced, then ask about the work. He corrects himself and tells you what you need; names or a debate about who is right end the conversation.
+
+</details>
+
+### Question 2
+
+You learn that the senior agent, a champion and your best user, changed the Russian instructions in the tool's settings herself two weeks ago. The drafts improved. What do you do?
+
+- **A.** Thank her, log it as a change, test it, and make her owner of Russian changes.
+- **B.** Revert the change at once and report it to the manager as a breach of the playbook.
+- **C.** Leave it in place quietly, since the results are better and she is a key ally.
+- **D.** Give her admin rights officially so future fixes are no longer outside the rules.
+
+<details><summary>Answer</summary>
+
+**A.** Her fix may be good, but untested changes make results unattributable and may break other languages or flags. Bring it into change control without blame, and close the gap that allowed it.
+
+</details>
+
+### Question 3
+
+HR tells you agents believe "the AI person has a list of three names". It started when the manager said "some of you stopped using the drafts; I know who". What do you agree?
+
+- **A.** Nothing; there is no list, so the rumour will die once the gate results are out.
+- **B.** A dated correction from the manager and the who-sees-what in writing again.
+- **C.** A private word with each of the three agents to reassure them individually.
+- **D.** Stop all per-person data collection and announce that monitoring has ended.
+
+<details><summary>Answer</summary>
+
+**B.** In a small team, team-level findings point at people, and a careless remark made it worse. A quick correction from the source, the written promise again and the right framing restore trust.
+
+</details>
+
+### Question 4
+
+At the end of the conversation with HR you asked "anything else?" and she said no. What would a stronger interviewer have done?
+
+- **A.** Thanked her and closed the meeting, since she knows the team best.
+- **B.** Sent a survey to the whole team to check whether she had missed anything.
+- **C.** Asked her to share the names of anyone else who seemed worried.
+- **D.** Asked about specific groups, such as people on leave or the newest agents.
+
+<details><summary>Answer</summary>
+
+**D.** A general question gets a general answer. Asking about particular groups surfaces worries she would not volunteer, without asking for names.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - IBM, [Lead AI Transformation certificate](https://www.coursera.org/professional-certificates/ibm-lead-ai-transformation-strategy-governance-execution), course 5 (resistance as information, six domains, stall loop); IBM, [Enterprise AI Transformation and Consulting certificate](https://www.coursera.org/professional-certificates/ibm-enterprise-ai-transformation-and-consulting), course 3 (resistance in the middle; the altitude problem). Named, not re-taught.

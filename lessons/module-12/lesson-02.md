@@ -170,6 +170,89 @@ The full memo is `labs/module-12/expert/02-findings-memo.md`. Its spine:
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+The firm's survey says 89% of lawyers never put client information into AI tools. The proxy log shows 27 lawyers uploading files to AI sites in two months. How do you report AI use?
+
+- **A.** Use the survey, since it covers more lawyers and asks about client data directly.
+- **B.** Report both, labelled as reported and measured, and say the proxy count is a floor.
+- **C.** Use the proxy log only, since surveys of lawyers are unreliable by nature.
+- **D.** Average the two sources into one estimate of client-data exposure.
+
+<details><summary>Answer</summary>
+
+**B.** The survey is what people chose to say; the log is behaviour, but it misses phones and home networks. Showing both, with labels and limits, is more honest than picking one or averaging two different kinds of evidence.
+
+</details>
+
+### Question 2
+
+Research codes cover 6% of associates' hours, but narratives mention research on 25%. What explains the gap best, and how do you confirm it?
+
+- **A.** Associates exaggerate in narratives; confirm by sampling partner-approved bills.
+- **B.** The code list is outdated; confirm by asking IT when the codes were last changed.
+- **C.** Research lines get cut at billing, so it is coded as drafting; check write-offs.
+- **D.** Most research is done by partners; confirm by recomputing the share for partners only.
+
+<details><summary>Answer</summary>
+
+**C.** Research lines are written off far more often than other lines, and associates told you why they code research as drafting. The data and the interview together turn a suspicion into a finding.
+
+</details>
+
+### Question 3
+
+An associate tells you, without names, that a memo with an invented case nearly went to a client. A partner asks you who drafted it. What do you do?
+
+- **A.** Decline to name anyone, and report it as a failure of the checking step.
+- **B.** Give the name privately, since the partner is responsible for quality.
+- **C.** Leave the incident out of the memo to protect your source completely.
+- **D.** Ask the associate for permission to share the name with that partner.
+
+<details><summary>Answer</summary>
+
+**A.** The finding is about the system: an unverified citation passed a busy reviewer. Naming the author ends your access to the truth and changes nothing in the system; omitting the incident hides the most important fact you have.
+
+</details>
+
+### Question 4
+
+A memo cites FCR-2020-460 ¶3, which exists and says what the memo claims. Why might the citation still fail your check?
+
+- **A.** Paragraph 3 is a question, not a holding, so it cannot be cited.
+- **B.** A later ruling in the corpus reverses it on this point.
+- **C.** Rulings older than five years cannot be cited in a client memo.
+- **D.** The citation lacks the court's name, so it is incomplete.
+
+<details><summary>Answer</summary>
+
+**B.** A citation can exist and be quoted accurately yet be stale: FCR-2022-390 reverses it. Checking existence and wording is not enough; the check must ask whether the source is still current.
+
+</details>
+
+### Question 5
+
+The knowledge-bank index marks almost every document "current". What is the right reading?
+
+- **A.** The bank is in good shape, since only a few documents are marked superseded.
+- **B.** The field is unreliable only for documents uploaded before 2015.
+- **C.** The status needs no attention until a tool is bought and indexes it.
+- **D.** "Current" is a default on upload, not a review; most documents were never reviewed.
+
+<details><summary>Answer</summary>
+
+**D.** The field defaults to "current" and 71% of documents have no review date. Treating it as a review result would make any research tool confidently wrong; the finding belongs in this memo, before a tool is chosen.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - IAPP, [Amendment 13 to Israel's Privacy Protection Law](https://iapp.org/news/a/israel-marks-a-new-era-in-privacy-law-amendment-13-ushers-in-sweeping-reform) (in force 14 August 2025): why pre-August 2025 privacy precedents need review. The content of that review is counsel's.

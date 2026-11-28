@@ -178,6 +178,89 @@ The full set is `labs/module-08/expert/03-baselines-and-shortlist.md` in the mod
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+The helpdesk category says 33% of agent contacts are returns, the tag says 38%, and the 2,000 labelled written tickets say 54%. What goes on the baseline sheet?
+
+- **A.** 54%, because the labelled tickets are the most careful reading available.
+- **B.** 33%, because it comes from the company's own system and the board will recognise it.
+- **C.** The average of the three readings, so no single source dominates the estimate.
+- **D.** A range of about 38–54% with a working figure, and why each reading differs.
+
+<details><summary>Answer</summary>
+
+**D.** The category under-counts (19% "General" or blank), the tag is used inconsistently, and the labelled tickets are written channels only. A range with reasons is honest and still usable; an average of three biased readings hides which way each one leans.
+
+</details>
+
+### Question 2
+
+October's chatbot bill is US$9,900 for 6,000 "resolutions". 64% of logged-in resolved chats were followed by an agent contact within a week. An agent chat costs about ₪13. What is the strongest way to put this to the CFO?
+
+- **A.** The bot costs about ₪5 a chat, so it is far cheaper than agents and should be extended.
+- **B.** About ₪14 per truly resolved chat against ₪13 for an agent, directional because logged-in only.
+- **C.** The bot is useless, since nearly two thirds of its resolutions are false.
+- **D.** The bill cannot be judged until the vendor reports its own recontact figures.
+
+<details><summary>Answer</summary>
+
+**B.** Dividing the bill by billed resolutions ignores the customers who came back; dividing by the truly resolved ones, with the limit stated, gives a comparable cost. "Useless" over-reads a directional figure, and the vendor cannot see contacts outside its own chat.
+
+</details>
+
+### Question 3
+
+Your policy-first package frees about 1,000 agent-hours a month. The CFO's rule is that "capacity freed is not a saving". How do you show it in the case?
+
+- **A.** As ₪89,000 a month of capacity, naming the decision that would make it cash.
+- **B.** As ₪1.07M a year of savings, since six agents' time is clearly freed.
+- **C.** Leave it out, because the CFO will not accept any number that is not cash flow.
+- **D.** As a reduction of six agents in the 2027 budget, to replace the CEO's number.
+
+<details><summary>Answer</summary>
+
+**A.** Capacity is real value, but it becomes cash only through a decision (hiring fewer people as others leave, for example). Labelling it as capacity and naming that decision respects the CFO's rule without throwing away the evidence or inventing a headcount plan nobody agreed.
+
+</details>
+
+### Question 4
+
+Fixing the returns policy would give up handling fees above the 5% / ₪100 cap and part of the credit-note breakage, several million shekels a year. Where does that go in your case?
+
+- **A.** In an appendix, so the front page stays focused on the contacts avoided.
+- **B.** Nowhere: income from a practice that conflicts with the terms should not be counted.
+- **C.** On the front page, as the cost of the fix, with counsel's view on the fees to follow.
+- **D.** Only in a private note to the CFO, since he already knows about breakage.
+
+<details><summary>Answer</summary>
+
+**C.** The steering group will decide on the policy; if it learns about the lost income from the CFO in the room, the case collapses. Putting it on the front page, labelled, and leaving the legal reading to counsel is what makes the recommendation survive finance.
+
+</details>
+
+### Question 5
+
+The CEO's stated ask fails your screen. Which addition makes your one-page case most likely to be taken by him rather than fought?
+
+- **A.** A list of public chatbot failures, so that he sees the risk he is taking on.
+- **B.** A sentence for the board that replaces "half by Q2", with a measure and a gate.
+- **C.** A statement that AI is not suitable for Northwind's customer service at this time.
+- **D.** An offer to extend the bot to returns later, once the policy is fixed, as a compromise.
+
+<details><summary>Answer</summary>
+
+**B.** A CEO who has promised a number needs a credible story to replace it; a measure and a gate give him one. Public failures and a blanket "no AI" invite a fight, and promising the stopped option later commits you to something the evidence has not supported.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - Bank of Israel, [representative exchange rate](https://boi.org.il/PublicApi/GetExchangeRate?key=USD), ₪3.136 per US$ on 2 November 2026; Anthropic, [Claude pricing](https://claude.com/pricing) (checked 2 November 2026).

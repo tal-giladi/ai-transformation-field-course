@@ -172,6 +172,89 @@ The full set is `labs/module-14/expert/06-exec-readout-and-decision.md`. The par
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+The executive staff meets on 27 January. How do you frame the decision you ask for?
+
+- **A.** As one question, "approve Lumen Assist for Lumen Live: yes or no", to keep the meeting short.
+- **B.** As three options with pros and cons, so that the executives choose the level of risk.
+- **C.** As a briefing only, since the VP Product owns the agent and will decide after the meeting.
+- **D.** As one recommendation in parts decided separately, with the recommend-against on the front page.
+
+<details><summary>Answer</summary>
+
+**D.** "Approve the agent" hides the per-action choices, and a menu hands the decision back unprepared. Separate parts (scope, Enterprise, fleet rules, the citizen agent, the measure) can each be decided, owned and dated.
+
+</details>
+
+### Question 2
+
+Writing up the 22 November incident, what goes under "causes"?
+
+- **A.** The marketing editor who published the draft and the VP Support who delayed the pause.
+- **B.** Unapproved sources, a prompt-only limit, a stop that did not stop, no daily review.
+- **C.** The model's tendency to follow retrieved documents over its system prompt.
+- **D.** The customer who asked about downgrades, since the request triggered the credits.
+
+<details><summary>Answer</summary>
+
+**B.** Causes are written in the system, where fixes can be owned: who may publish, what the agent may read, where the limit lives, what the stop stops, who reviews the log. A name in the causes makes the next incident hide.
+
+</details>
+
+### Question 3
+
+The hardest finding is that the VP Product's design lets the beta's failure happen at scale. How do you open the private rehearsal with her?
+
+- **A.** With her goal, a launch she can show on stage, then the test results, then the incident.
+- **B.** With the incident and the ₪19,368, so that the seriousness is clear from the start.
+- **C.** With the CISO's position, so that the objection comes from security rather than from you.
+- **D.** With the CEO's request for an authority model, so that she knows the decision is already taken.
+
+<details><summary>Answer</summary>
+
+**A.** Opening with the incident makes the owner defend the design. Starting from what she wants, then evidence that the map still delivers it, turns the incident into the reason for the map rather than an accusation.
+
+</details>
+
+### Question 4
+
+Your integration check finds the daily 17:00 review of the agent's trace has no owner on Fridays. Why does this matter enough to fix before launch?
+
+- **A.** Because the CEO will ask about it, and the readout should have an answer to every question.
+- **B.** Because the review is what keeps wrong credits inside their last reversible moment.
+- **C.** Because the agent is not allowed to run on Fridays without a person on duty.
+- **D.** Because support is closed on Fridays, so the agent should be switched off then.
+
+<details><summary>Answer</summary>
+
+**B.** A credit is easy to reverse only until the Thursday 22:00 invoice run, and only if someone sees it. A daily review with a gap is how the beta's 11-day delay happens again.
+
+</details>
+
+### Question 5
+
+In the debrief, which single difference most separates the future where the launch went well from the one where it was shipped as designed?
+
+- **A.** Whether a stronger, more expensive model was chosen for general availability.
+- **B.** Whether the launch date was moved by a month to allow more testing.
+- **C.** Whether the incident and fleet reached the executives and they decided per action.
+- **D.** Whether the CISO was given a veto over every change to the agent.
+
+<details><summary>Answer</summary>
+
+**C.** The model was never the problem, and a later date with the same design would have failed the same way. What changed the outcome was the evidence reaching the decision, and a decision taken per action with controls outside the model.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - IBM, [Enterprise AI Transformation and Consulting certificate](https://www.coursera.org/professional-certificates/ibm-enterprise-ai-transformation-and-consulting) (executive communication, recommending against) and [Lead AI Transformation certificate](https://www.coursera.org/professional-certificates/ibm-lead-ai-transformation-strategy-governance-execution) (governing agentic autonomy): named, not re-taught.

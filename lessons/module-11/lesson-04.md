@@ -201,6 +201,89 @@ The full paper is `labs/module-11/expert/04-public-sector-constraints.md` in the
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+The chief of staff suggests adding a disclaimer — "answers are not legal advice" — so the chatbot can launch on the current website. What does the MyCity case suggest instead?
+
+- **A.** A stronger disclaimer shown before each answer, plus a link to the official page.
+- **B.** Launching as a "beta" for three months so residents understand it may be wrong.
+- **C.** Answers only from owned, dated content, tested refusals for risky questions, agents first.
+- **D.** Limiting the chatbot to Hebrew until the Arabic pages are updated by the vendor.
+
+<details><summary>Answer</summary>
+
+**C.** New York added a disclaimer and called it a pilot, and the bot kept giving answers contrary to city law until it was shut down. What reduces wrong advice is design: the source, refusals for exempt-works, individual and legal questions, and a test before residents see it. Hebrew-only would fail the language constraint.
+
+</details>
+
+### Question 2
+
+A vendor offers a free 90-day pilot, then ₪14,500 a month for 36 months, and says it is "in the framework, so no tender". The catalogue lists it under digital forms and payments. What do you do first?
+
+- **A.** Accept the free period only, and decide about the paid term when it ends.
+- **B.** Say in writing that nothing is agreed, and give the legal adviser the proposal and the emails.
+- **C.** Ask the vendor for a cheaper paid term so it falls below the limited-tender ceiling.
+- **D.** Ask the treasurer to sign a purchase order for the free period so it is properly recorded.
+
+<details><summary>Answer</summary>
+
+**B.** Only the mayor and the treasurer can commit the city, and a free pilot with city data before a tender raises equal-treatment questions; the framework does not cover chatbots. Splitting or shrinking the contract to dodge a threshold is exactly what procurement rules forbid.
+
+</details>
+
+### Question 3
+
+You want the legal adviser's help before the vendor meeting. Which request will get you the most useful answer?
+
+- **A.** Five written questions framed as decisions, sent a few days before the meeting.
+- **B.** "Is the chatbot legal?", with the vendor's proposal attached for his review.
+- **C.** A request to approve the project, since the director-general already agreed.
+- **D.** A request for a full legal opinion on AI in local government before you go further.
+
+<details><summary>Answer</summary>
+
+**A.** Counsel can answer specific questions (is this purchase a tender matter, what binds us, can we publish this) and say what is open. "Is it legal?" and "approve it" cannot be answered, and a general opinion on AI takes months and does not decide your design.
+
+</details>
+
+### Question 4
+
+The legal adviser says he will not sign off a service "in every language" that serves Arabic speakers worse than Hebrew speakers. How does this become a design rule for the assistant?
+
+- **A.** Machine-translate every Hebrew answer into Arabic so the two are always identical.
+- **B.** Launch in Hebrew first and add Arabic when the translation vendor has updated the pages.
+- **C.** Add an Arabic disclaimer that answers may be less accurate than in Hebrew.
+- **D.** A language gate in the eval: Arabic results measured and held to the Hebrew standard.
+
+<details><summary>Answer</summary>
+
+**D.** "As well as Hebrew" has to be measured to be kept, so it becomes a gate with numbers per language. Machine translation of Hebrew pages is not tested service in Arabic, and a Hebrew-first launch or an Arabic disclaimer is exactly the unequal service he warned about.
+
+</details>
+
+### Question 5
+
+The works committee chair asks you to promise in writing that no 106 agent will lose their job because of the assistant. What do you answer?
+
+- **A.** Give the promise, since the assistant is only meant to help agents.
+- **B.** Say the test measures answers, not people, and ask the director-general to write to him.
+- **C.** Explain that the 2019 agreement only requires informing the committee, not its consent.
+- **D.** Decline to discuss staffing, since the pilot has not started yet.
+
+<details><summary>Answer</summary>
+
+**B.** Commitments on positions belong to the director-general and HR, not to the project lead; you can commit to how the test works. Refusing to discuss it or arguing the agreement's wording loses the consultation the agreement requires.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - [Municipalities Ordinance](https://he.wikisource.org/wiki/פקודת_העיריות), ss.197, 203; [Municipalities (Tenders) Regulations, 5748-1987](https://he.wikisource.org/wiki/תקנות_העיריות_(מכרזים)), regs 2, 3, 8. Hebrew Wikisource; confirm the current amounts with the treasurer.

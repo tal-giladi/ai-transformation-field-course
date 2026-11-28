@@ -216,6 +216,89 @@ Then the [eval report](../../templates/eval-report.md): verdict first (proceed t
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+Your first hybrid run scores 95.8% on returns decisions. The sponsor suggests setting the go threshold at 95% "since that's what we can do". What is wrong with that?
+
+- **A.** Nothing, as long as the threshold is written into the charter before shadow mode.
+- **B.** The threshold should be set by the model vendor, who knows what is achievable.
+- **C.** A threshold set after the result measures the result, not the need.
+- **D.** 95% is too low for any customer-facing system and should be at least 99%.
+
+<details><summary>Answer</summary>
+
+**C.** A threshold chosen to fit a result cannot fail, so it tells the steering group nothing. Thresholds come from what a wrong refund costs and from today's and the rules' baselines, dated before the run; the exact level is a judgement, but its timing is not.
+
+</details>
+
+### Question 2
+
+The rules-only baseline gets 79.6% of returns decisions right, and almost every miss is a ticket the keywords did not recognise. What does that tell you about the design?
+
+- **A.** Rules decide well once they know what the message is; the model's job is reading, not deciding.
+- **B.** Rules are not good enough, so the model should take over both reading and deciding.
+- **C.** More keywords would close the gap, so no model is needed for this pilot.
+- **D.** The labels must be wrong, since the rules follow the same policy as the labellers.
+
+<details><summary>Answer</summary>
+
+**A.** The confusion table shows the rules almost never pick the wrong decision for a ticket they read; they fail on paraphrases. That is the case for the hybrid: the model reads the message in four languages, the rules apply the policy and the fee. More keywords chase an endless tail of phrasings.
+
+</details>
+
+### Question 3
+
+The LLM-decides design writes excellent drafts but gets the fee right on only 85% of tickets where one is due. What do you do?
+
+- **A.** Add worked fee examples to the prompt until the fee accuracy passes the threshold.
+- **B.** Accept it, since agents check every draft before it is sent anyway.
+- **C.** Drop the fee from the draft so the agent always works it out by hand.
+- **D.** Compute the fee with a rule and have the model write the draft around it.
+
+<details><summary>Answer</summary>
+
+**D.** Arithmetic and eligibility rules are what deterministic code does reliably; a better prompt narrows the error but never closes it, and leaning on the reviewer to catch money errors is how review stops being a check. Dropping the fee throws away the part that saves agents the most time.
+
+</details>
+
+### Question 4
+
+Raters accepted 81% of drafts at a median of 1.1 minutes each. In the time model, at 2.0 review minutes the pilot loses money. What do you write in the report?
+
+- **A.** Review takes 1.1 minutes, so the pilot pays back in eight months as modelled.
+- **B.** 1.1 minutes is rating time at a desk, directional only; G7 is measured by a timer in shadow mode.
+- **C.** Review time cannot be known before go-live, so the time model is left out of the report.
+- **D.** Review will be under 2 minutes because agents will get faster with practice.
+
+<details><summary>Answer</summary>
+
+**B.** A rater at a desk reading one draft is not an agent reviewing between calls at peak, so the offline figure is a direction, not a measurement. Labelling it and naming how production will measure it keeps the model honest without discarding it or promising a learning curve nobody measured.
+
+</details>
+
+### Question 5
+
+On 28 January policy v2 is still waiting for the CFO's signature. The pilot meets every offline threshold. What does your charter say happens on 1 February?
+
+- **A.** The pilot goes live, since the offline evidence is strong and the policy will follow soon.
+- **B.** The pilot goes live in shadow mode only, with drafts based on the current returns page.
+- **C.** The pilot does not go live; its stop rule makes publication of v2 a condition.
+- **D.** The pilot goes live for exchanges and order status only, which do not depend on the policy.
+
+<details><summary>Answer</summary>
+
+**C.** Drafts that follow a policy customers, agents and the website do not yet use create a fifth answer. The stop rule exists so the dependency cannot be waved through; a narrower start might be argued later, but only as a written change agreed by the steering group, not on the day.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - Anthropic, [Claude pricing](https://claude.com/pricing) (list prices and batch discount, checked 2 November 2026); Bank of Israel, [representative rate](https://boi.org.il/PublicApi/GetExchangeRate?key=USD) (₪3.136, 2 November 2026). Check your own provider's page and date it.

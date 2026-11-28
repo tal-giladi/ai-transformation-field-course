@@ -185,6 +185,74 @@ For each task ask four questions. Can you write: the **steps**, an **owner** for
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+The time sheets put about 6,990 hours in the "email" bucket over six months, and the helpdesk holds 2,529 tickets for the same period. A colleague proposes 2.8 hours per ticket as the baseline for the business case. What do you say?
+
+- **A.** Use it, but round it down to two hours to stay conservative in front of finance.
+- **B.** Use it only for Russian and Arabic tickets, which take agents the longest to write.
+- **C.** Reject the time sheets entirely, since coarse buckets cannot tell you anything useful.
+- **D.** Reject the division: the bucket holds other written work, so find where it goes and time it.
+
+<details><summary>Answer</summary>
+
+**D.** An absurd number from a division means the numerator and denominator do not describe the same work. Here the bucket also holds WhatsApp, chasing logistics and re-contacts; per-item time needs observation or a time study, and the gap itself points to the missing channel.
+
+</details>
+
+### Question 2
+
+The handbook says every damage claim is reviewed by QA within 48 hours. The org chart has no QA role, the claims log has no QA column, and the median time to a decision is 8 days. A vendor offers an AI that "suggests claim decisions". Where does this task stand?
+
+- **A.** Not yet a candidate: map the decision step and start recording outcomes first.
+- **B.** A strong candidate, because an AI suggestion would replace the missing QA step.
+- **C.** A candidate only if the vendor can show accuracy above 90% at another retailer.
+- **D.** Out of scope, because damage claims belong to finance and not to customer service.
+
+<details><summary>Answer</summary>
+
+**A.** A process you cannot walk on paper — steps, owner per step, trigger, volume, and here an outcome record — is not yet a candidate. Automating it would amplify an undefined decision; the next action is mapping it and recording outcomes.
+
+</details>
+
+### Question 3
+
+You want to sit beside two agents for an hour each to see how replies are written. What belongs in the observation protocol you agree beforehand?
+
+- **A.** A screen recording, so you can time each step precisely afterwards.
+- **B.** Purpose stated, consent with the right to stop, no customer details, and a read-back.
+- **C.** A stopwatch per item, shared with the manager to compare the two agents' speed.
+- **D.** Observation without telling the agents in advance, so they behave as usual.
+
+<details><summary>Answer</summary>
+
+**B.** Observation is a form of monitoring: transparency and proportionality keep it acceptable and keep the trust you need later. Recording screens, comparing individuals or hiding the purpose all cost more than they give.
+
+</details>
+
+### Question 4
+
+One agent sends the "where is my order" macro as the handbook says; the senior agent skips it and checks the logistics sheet. Both work the same queue. How do you record this in the task inventory?
+
+- **A.** Record only the handbook's version, because it is the approved process.
+- **B.** Record only the senior agent's version, because it gives the customer a better answer.
+- **C.** Record both as a paper-versus-practice finding, with the repeat contacts each produces.
+- **D.** Leave the task out until the manager decides which version is correct.
+
+<details><summary>Answer</summary>
+
+**C.** Variation between people doing the same task is itself a finding. Writing both with their consequences — the macro creates repeat contacts — shows where the official process fails and what the best workers already do instead.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - law.co.il, [Monitoring employees' email severely restricted](https://www.law.co.il/en/articles/2011/04/25/monitoring-employees-email-severely-restricted/) — *Isakov Inbar*, National Labour Court, 8 February 2011: transparency of monitoring policy, less invasive means first (a secondary summary; the judgment is in Hebrew).

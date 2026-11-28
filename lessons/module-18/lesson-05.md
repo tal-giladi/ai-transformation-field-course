@@ -152,6 +152,89 @@ Version every master and date it. After each engagement, update the "when it fai
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+You have room for three portfolio pieces. Which selection best shows a prospective client what you can do?
+
+- **A.** Your three highest rubric scores, whatever kind of engagement they were.
+- **B.** A recommend-against that held, a pilot with an eval, and a governance-heavy engagement.
+- **C.** Three pilots with the best accuracy figures, to show technical depth.
+- **D.** The three engagements with the largest organizations, to look established.
+
+<details><summary>Answer</summary>
+
+**B.** Range shows judgment: saying "not yet" well, building and measuring something, and handling authority or governance. Top scores, three similar pilots or big names show less about how you decide.
+
+</details>
+
+### Question 2
+
+A recruiter asks whether the Kinneret Plastics engagement in your portfolio was a client. What should the piece itself already say?
+
+- **A.** Nothing; you will explain it in the interview if anyone asks.
+- **B.** "Confidential client", since the organization is fictional and cannot object.
+- **C.** "Manufacturing client, 600 people", to keep the focus on the work.
+- **D.** That it is a training engagement on a synthetic organization with fictional data.
+
+<details><summary>Answer</summary>
+
+**D.** Course engagements are labelled as training work every time. Leaving it ambiguous, or presenting a fictional organization as a client, is dishonest and easy to discover; the label does not weaken a piece that shows a data room, a pilot and a decision record.
+
+</details>
+
+### Question 3
+
+Your anonymised real-engagement piece says "a 300-person logistics company in Ashdod; the CFO insisted on a three-year payback". What is still wrong with it?
+
+- **A.** Sector, size and city together identify the company, and "the CFO" is one person.
+- **B.** Nothing, as long as the company's name is not mentioned anywhere.
+- **C.** Only the payback period, which is a confidential financial figure.
+- **D.** The piece should name the company, since anonymity reduces credibility.
+
+<details><summary>Answer</summary>
+
+**A.** Combinations re-identify organizations, and a role in a small organization is a person. Change the identifying details, describe positions without pointing at one person, and get written sign-off before anyone sees it.
+
+</details>
+
+### Question 4
+
+You open your readiness-assessment master before a new engagement. Which header line is most valuable to have written after your last engagement?
+
+- **A.** The date you first downloaded the template from the course.
+- **B.** A list of every organization where you used it, with their sizes.
+- **C.** When it failed, and what you now always add because of it.
+- **D.** The rubric score you received the last time you used it.
+
+<details><summary>Answer</summary>
+
+**C.** The kit's value is what you learned using it: where it failed and what you add now. A download date, a list of clients or a past score does not change how you will use the tool next time.
+
+</details>
+
+### Question 5
+
+Your one-page offer lists a four-week "AI readiness diagnostic". What makes it easier for a client to buy?
+
+- **A.** A guarantee that the diagnostic will find at least three AI use cases.
+- **B.** Phases the client can stop after, the kit it uses, and what you route to others.
+- **C.** A single fixed price with no phases, so the client has one decision to make.
+- **D.** A promise to cover legal and security questions so the client needs nobody else.
+
+<details><summary>Answer</summary>
+
+**B.** Phases with exits limit the client's risk, the kit shows what they will get, and a named boundary (counsel, DPO, security, procurement) shows you know where your advice stops. Guarantees of use cases and promises to cover law invite the wrong engagement.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - IBM, [Enterprise AI Transformation and Consulting certificate](https://www.coursera.org/professional-certificates/ibm-enterprise-ai-transformation-and-consulting): a professional deliverable per course (named, not re-taught).

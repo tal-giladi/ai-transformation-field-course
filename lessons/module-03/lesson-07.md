@@ -217,6 +217,89 @@ Walk Ronit through the model one to one before it goes anywhere. Start with the 
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+A drafting pilot frees about 109 agent-hours a month. The sponsor's deck shows this as ₪170,000 a year of savings. The CFO counts headcount savings only with a named plan. How do you show it?
+
+- **A.** As cash, since the hours are measured and valued at the team's loaded cost.
+- **B.** As capacity, not cash, unless a named budget line changes with an owner and a date.
+- **C.** As cash in the high scenario and capacity in the low one, to show both views.
+- **D.** Leave it out of the case entirely, since capacity has no value to finance.
+
+<details><summary>Answer</summary>
+
+**B.** Freed hours are real but change no budget until someone owns a plan for them. Showing them as capacity keeps the case honest; a specific line such as the seasonal temps can then move from capacity to cash with its owner and date.
+
+</details>
+
+### Question 2
+
+The deck claims both "agents save 8 minutes per draft" (₪319,500) and "two fewer agents from April" (₪431,400). What do you do with the second claim?
+
+- **A.** Keep it in the expected case, since normal attrition will remove two roles anyway.
+- **B.** Halve it, since only one agent is likely to leave during the first year of the pilot.
+- **C.** Net it to zero: it counts the first claim's hours a second time, as salaries.
+- **D.** Move it to the high scenario, labelled as assumed, so the board can see the upside.
+
+<details><summary>Answer</summary>
+
+**C.** Time saved and salaries saved are the same hours. Count them once, after netting the review and rework; the second claim adds nothing, in any scenario.
+
+</details>
+
+### Question 3
+
+"Where is my order?" contacts fell about 40% after a daily delay-email job went live, the same month the drafting pilot started. The pilot's case claims the drop. What is the right treatment?
+
+- **A.** Remove it from the pilot's case: without the pilot the drop would be the same.
+- **B.** Split it equally between the two projects, since both started in the same month.
+- **C.** Keep it in the pilot's case, since the pilot's drafts also answer those contacts.
+- **D.** Keep it but label it directional rather than measured.
+
+<details><summary>Answer</summary>
+
+**A.** The credible counterfactual is what happens without the project. The drop comes from the delay-email job, so it belongs in that job's case; claiming it here inflates the pilot.
+
+</details>
+
+### Question 4
+
+In the model, which change would hurt the pilot's net value the most?
+
+- **A.** Token prices doubling at the model provider.
+- **B.** The exchange rate moving from ₪3.70 to ₪3.90 per US$.
+- **C.** Running cost for licences and hosting rising by 10%.
+- **D.** Review time per draft rising from 2 to 4 minutes.
+
+<details><summary>Answer</summary>
+
+**D.** Tokens are about ₪96 a month in this model, so price and exchange-rate moves barely register. Review minutes apply to every draft: at about 4.4 minutes the pilot is worth nothing.
+
+</details>
+
+### Question 5
+
+The CFO wants the first stage of a ₪120,000 build under ₪50,000. Which gate condition belongs at the end of stage 1?
+
+- **A.** "Stage 2 starts on 1 April, as agreed with the sponsor in the approved project plan."
+- **B.** "80% of drafts accepted on 400 real messages; median review at most 2.5 minutes."
+- **C.** "The support team reports in a short survey that the drafts are helpful and easy to use."
+- **D.** "The vendor confirms in writing that the model meets its published accuracy benchmark."
+
+<details><summary>Answer</summary>
+
+**B.** A gate is a yes/no condition on evidence that tests the assumptions the case rests on, measured on the organization's own data. A date, a satisfaction impression or a vendor benchmark tests none of them.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - IBM, [Enterprise AI Transformation and Consulting certificate](https://www.coursera.org/professional-certificates/ibm-enterprise-ai-transformation-and-consulting), course 5 "AI Business Cases and ROI Models" (net the claim, the customer's share, gate placement as a cost line, discounting, staged investment; named, not re-taught).

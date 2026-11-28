@@ -6,7 +6,7 @@ Ten scenario questions on taking one AI use case from an approved business case 
 
 ## Questions
 
-Answer all ten on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
 
 ### Question 1
 

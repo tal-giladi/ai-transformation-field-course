@@ -271,6 +271,74 @@ Prof. Hanna Sela; Ilana Bar-Lev.
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+Three weeks after the day-one documents list went live, second rounds on new claims fell from 45% to 38%. The weeks were storm weeks and there was no holdout. How does the number appear in the pack?
+
+- **A.** As the headline result, since it is the first measured effect of the programme on claimants.
+- **B.** Not at all, since any number from the peak season is unreliable and could be challenged.
+- **C.** As a measured result, provided the sample size and the dates are stated beside it.
+- **D.** As directional, with the peak weeks and the missing holdout stated, and not as a reason to decide.
+
+<details><summary>Answer</summary>
+
+**D.** Early, uncontrolled good news is exactly what the integration check exists to catch. It is worth showing because it points the right way, but labelled so nobody decides on it; the May gate measures it properly.
+
+</details>
+
+### Question 2
+
+The hardest finding implicates the sponsor: she left the vendor's modules on without the minuted assessment and told the CEO about ₪20M. What is the best preparation for the readout?
+
+- **A.** Leave her name out of the pack and describe it as a process gap, so the meeting stays constructive.
+- **B.** Rehearse it with her, answer first and true, and offer her the chance to tell the CEO herself first.
+- **C.** Raise it first in the meeting, so the committee sees you are independent of your manager.
+- **D.** Ask the CRO to present that part, so the finding does not damage your working relationship.
+
+<details><summary>Answer</summary>
+
+**B.** Bad news upward is delivered answer first and accurately, to the person first, with a way forward. Blurring it makes the paper untrue; ambushing her destroys the sponsorship the next phase needs; handing it to someone else avoids the job.
+
+</details>
+
+### Question 3
+
+The committee approves shadow mode; the COO still thinks Smart Intake should have gone to home claims in January. What does the decision record do with her view?
+
+- **A.** Records it by name as dissent, with the reason the committee did not follow it.
+- **B.** Leaves it out, because the decision is final and dissent would weaken the sponsor's authority.
+- **C.** Records it as a condition, so Smart Intake is reconsidered for home claims at the May gate.
+- **D.** Mentions it in the minutes only, since a decision record contains decisions, not opinions.
+
+<details><summary>Answer</summary>
+
+**A.** A decision record keeps the dissent so the next reader can see what was weighed and why. Turning it into a condition would commit the committee to something it did not decide; hiding it removes the reasoning an auditor or a new owner needs.
+
+</details>
+
+### Question 4
+
+In the debrief, your eval report's LLM accuracy is 89%, the expert's illustrative figure is 95.4%, and your gates and fairness check have the same structure as the expert's. How do you score it?
+
+- **A.** As weak, because the pilot's accuracy is below the expert's on the same documents.
+- **B.** As strong only if you re-run your pilot until it reaches the expert's figure.
+- **C.** On the method and honesty of the report against the rubric, since the expert's figure is illustrative.
+- **D.** As not comparable, because a different model was used, so the deliverable cannot be scored.
+
+<details><summary>Answer</summary>
+
+**C.** The expert's LLM numbers are labelled as an illustrative worked example. The rubric grades what you control: gates written first, baselines beside the result, groups and intervals, labels, and a verdict that follows from the evidence. A lower honest number with a sound verdict scores well.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - IBM, [Lead AI Transformation certificate](https://www.coursera.org/professional-certificates/ibm-lead-ai-transformation-strategy-governance-execution), courses 4 and 6, and [Enterprise AI Transformation and Consulting](https://www.coursera.org/professional-certificates/ibm-enterprise-ai-transformation-and-consulting), course 6 (named, not re-taught).

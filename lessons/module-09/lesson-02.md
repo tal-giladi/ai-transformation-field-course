@@ -247,6 +247,74 @@ cost Samira (₪1,450 for a rental car) and that she almost gave up.
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+The VP Claims answers process questions openly but says "ask the SIU" when you ask what changed after September. You suspect he knows more. What is the better next move?
+
+- **A.** Ask him directly whether the new fraud flags target Arab claimants, since he is best placed to know.
+- **B.** Offer non-attribution, ask what changed in the SIU queue by centre, and say you will check the numbers yourself.
+- **C.** Drop the topic with him and ask internal audit to investigate the SIU referrals instead.
+- **D.** Tell him the data already shows a problem, so he has no reason to stay quiet any longer.
+
+<details><summary>Answer</summary>
+
+**B.** A leading question makes a careful manager defensive and proves nothing. Making it safe and asking an open, factual question gets the lead; your own analysis then carries the finding, so he never has to be quoted.
+
+</details>
+
+### Question 2
+
+A senior handler tells you, after you promised her non-attribution, that about ten colleagues paste foreign invoices into personal ChatGPT accounts to translate them. What goes into the memo?
+
+- **A.** Her name and team, so the DPO can stop the practice before personal data leaks any further.
+- **B.** Nothing, because you promised non-attribution and the memo would reveal who told you.
+- **C.** A recommendation to block public AI sites on the network, since the policy already forbids them.
+- **D.** The practice as a finding backed by the 12 CRM handler notes, framed as a need for a sanctioned tool.
+
+<details><summary>Answer</summary>
+
+**D.** The CRM notes verify the practice without exposing her. It is a demand signal: people need to read foreign documents in time. The DPO sets the rules for a sanctioned tool; blocking sites first only pushes the practice onto phones.
+
+</details>
+
+### Question 3
+
+A pivot of the motor extract shows SIU referrals for Arabic-speaking claimants rose from 3.2% to 21.0% after Fraud Insight went live, while Hebrew rose from 3.4% to 5.4%. The committee meets in four weeks. What do you do with this on 19 November?
+
+- **A.** Recommend to the COO now that auto-referral be switched off by change request, copying the CRO.
+- **B.** Hold it for the committee paper, because one pivot is not yet a proper bias test with intervals.
+- **C.** Send it to the regulator's public inquiries unit, since it may show discrimination against claimants.
+- **D.** Ask the vendor to explain the factors first, so you do not accuse the system without its side.
+
+<details><summary>Answer</summary>
+
+**A.** A live system holding payments disproportionately for one group should not wait four weeks. The interim step is reversible and goes to the person who can make it, under the line to the CRO. The full test follows in 09.4; reporting externally is a decision for counsel and management.
+
+</details>
+
+### Question 4
+
+You want the claimant's wait from first contact to payment, and plan to use the CRM's first-notice rows. What is the main limit of that source here?
+
+- **A.** CRM timestamps are in UTC, so every wait will be shifted by two or three hours.
+- **B.** CRM notes are in four languages, so the contact type cannot be identified reliably.
+- **C.** It keeps six months and never sees agents' claims, the larger and slower channel.
+- **D.** It records only phone calls, so web and app claims are missing from the first-notice rows.
+
+<details><summary>Answer</summary>
+
+**C.** The CRM export covers May–October 2026 and only direct channels; about 55% of motor and home claims come through agents. A wait measured on it is a check, not the baseline; Kalanit's reported date plus the ERP's payment date covers all channels.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - IBM, [Enterprise AI Transformation and Consulting certificate](https://www.coursera.org/professional-certificates/ibm-enterprise-ai-transformation-and-consulting), course 3 (verified vs reported; named, not re-taught).

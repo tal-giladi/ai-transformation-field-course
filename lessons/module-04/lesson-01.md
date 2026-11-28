@@ -206,6 +206,89 @@ AI literacy is the companion to the policy, not a substitute. The EU AI Act's Ar
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+The CEO asks you to list the approved AI tools by name inside the acceptable-use policy, "so nobody can say they didn't know". What do you propose instead?
+
+- **A.** Name every tool in the policy and re-approve the whole policy each time a tool changes.
+- **B.** Leave tools out entirely and let each department head decide what is acceptable.
+- **C.** Point the policy to an approved list that IT maintains, so tools change without a re-signature.
+- **D.** Name only the banned tools in the policy, since approved tools are obvious to staff.
+
+<details><summary>Answer</summary>
+
+**C.** The policy should be short and stable while the tool list changes monthly. Pointing to a maintained list keeps one source of truth without making every new tool a management signature.
+
+</details>
+
+### Question 2
+
+A draft rule says "Use AI responsibly and check outputs carefully." Six customer replies were sent with the chatbot's own preamble. How do you rewrite the rule?
+
+- **A.** Add that staff who send unchecked AI text will face disciplinary action.
+- **B.** List the checks: names, order numbers, dates and prices against the system of record.
+- **C.** Require every AI-drafted reply to be approved by the team lead before sending.
+- **D.** Ban AI drafting of customer replies until a pilot with formal review exists.
+
+<details><summary>Answer</summary>
+
+**B.** A rule binds when it says what to do. Naming the concrete checks (against Priority, Deskly or StoreHub, not against the draft) is what changes behaviour; threats, extra approvals or a ban do not fix the gap the census showed.
+
+</details>
+
+### Question 3
+
+Staff ask whether the company reads their AI prompts. What should the policy's logging section say to stay within Israeli limits on monitoring employees?
+
+- **A.** That all AI use is monitored, so nobody should put anything private or personal into any of the tools.
+- **B.** Nothing specific, since the 2021 IT policy already says internet use is logged.
+- **C.** That managers may review any employee's prompts and history whenever they suspect misuse of the tools.
+- **D.** What is collected and why, reported by team, with content read only in approved investigations.
+
+<details><summary>Answer</summary>
+
+**D.** The Isakov tests ask for legitimacy, proportionality and transparency. Saying exactly what is logged, why, how it is reported and what is not done meets them; blanket or vague monitoring statements, or discretionary manager access, do not.
+
+</details>
+
+### Question 4
+
+The census found support agents using a free translation extension because Russian and Arabic replies take too long. Your draft policy bans unapproved extensions. What must ship with it?
+
+- **A.** An approved translation tool, or a firm date for one, so the need has a legal route.
+- **B.** A list of the agents who installed the extension, so IT can follow up individually.
+- **C.** A technical block on all translation websites at the proxy, to make the ban effective.
+- **D.** A training session on writing Russian and Arabic replies without any tools.
+
+<details><summary>Answer</summary>
+
+**A.** A ban without an alternative moves use to personal phones, outside every log. The census proved a real need, so the policy must come with an approved route; naming people breaks the amnesty.
+
+</details>
+
+### Question 5
+
+The Privacy Protection Authority's April 2025 guidance on AI recommends internal policies for generative AI. How should you describe its status to the COO in November 2026?
+
+- **A.** As binding regulation in force since Amendment 13, with fines for any company without a policy.
+- **B.** As a draft the regulator published for comment, showing what it expects; not yet final.
+- **C.** As withdrawn guidance that was replaced by the EU AI Act's literacy obligation.
+- **D.** As guidance that applies only to public bodies and data traders under the DPO rules.
+
+<details><summary>Answer</summary>
+
+**B.** When checked, the PPA's AI guidance was still a draft. It is still the clearest statement of what the regulator expects to see, so it is worth following, but it should not be presented as binding law.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - EBN Law, [Draft guidance from the Israeli Privacy Protection Authority on AI systems](https://www.ebnlaw.co.il/media-center/draft-guidance-from-the-israeli-privacy-protection-authority/) and Pearl Cohen, [Israel: New Draft Guidelines on the Application of Privacy Law to AI](https://www.pearlcohen.com/israel-new-draft-guidelines-on-the-application-of-privacy-law-to-ai/) — the PPA's draft (April 2025; still a draft on 2 November 2026) recommends internal generative-AI use policies.

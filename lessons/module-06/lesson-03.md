@@ -147,6 +147,74 @@ Champions are a launch structure. At gate 1 decide: rotate (Tigist and Yana take
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+In week 3 Samir asks the champions to send him, every Thursday, the names of colleagues who are "not really using the drafts". What do you do?
+
+- **A.** Agree, but only for people who have been low for more than two weeks.
+- **B.** Point to the playbook: champions never report people; offer team figures.
+- **C.** Agree, since the manager is responsible for adoption and needs the detail.
+- **D.** Ask the champions to decide among themselves whether to share the names.
+
+<details><summary>Answer</summary>
+
+**B.** A champion seen as the manager's eyes stops hearing problems, and the issues log dries up. The limit should be written before anyone asks; the manager gets team and week figures.
+
+</details>
+
+### Question 2
+
+The issues log has 14 entries after three weeks, and none has a decision yet. Agents now say "there is no point logging things". What is the fix?
+
+- **A.** Add a reward for the agent who logs the most issues each week.
+- **B.** Let champions fix the prompts directly so issues close faster.
+- **C.** Decide every issue within two huddles and send the team what changed and why.
+- **D.** Stop the log and collect feedback in a monthly anonymous survey instead.
+
+<details><summary>Answer</summary>
+
+**C.** People report when reporting changes something. A decision per issue, even "not now, because", and a short message back to the team close the loop.
+
+</details>
+
+### Question 3
+
+Olga is the Russian champion, senior agent, flag clearer, Russian checker and test-set labeller. What is the main risk, and what do you plan?
+
+- **A.** A single point of failure; name a back-up for each role and check her hours every two weeks.
+- **B.** That others feel left out; rotate the champion role to someone new every week.
+- **C.** That she favours Russian issues; give each language a fixed quota of fixes per huddle.
+- **D.** That she becomes too enthusiastic; ask Samir to moderate her messages to the team.
+
+<details><summary>Answer</summary>
+
+**A.** One person holding six roles stops all six when she is away. Back-ups per role and a regular look at her load keep the network from depending on her alone.
+
+</details>
+
+### Question 4
+
+Office hours are well attended. The pilot lead suggests recording attendance by name "to see who needs more help". What do you recommend?
+
+- **A.** Record names, but share them only with the champions, not the manager.
+- **B.** Record names for the first month only, then switch to anonymous counts.
+- **C.** Record names, since attendance is a positive signal and nobody will mind.
+- **D.** Record topics, not names; a register keeps away the people who need help most.
+
+<details><summary>Answer</summary>
+
+**D.** Topics tell you what to fix. A register turns a help desk into a check, and the people who most need help are the ones who stop coming.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - IBM, [Lead AI Transformation certificate](https://www.coursera.org/professional-certificates/ibm-lead-ai-transformation-strategy-governance-execution), course 5 (resistance as information; reinforcement); IBM, [Enterprise AI Transformation and Consulting certificate](https://www.coursera.org/professional-certificates/ibm-enterprise-ai-transformation-and-consulting), course 3 (reinforcement after launch as part of readiness). Named, not re-taught.

@@ -174,6 +174,89 @@ The full version is `labs/module-17/expert/04-turnaround-plan-and-pressure-test.
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+The CEO wants the platform kept; two directors want all AI switched off. You have not yet finished the inventory. What do you send both principals first?
+
+- **A.** Your recommendation for the platform, so the debate can start early.
+- **B.** A list of the systems, so each of them can say what they would keep.
+- **C.** Nothing until the inventory is complete, to avoid partial conclusions.
+- **D.** The dated audit rules, applied per system and region, before the list.
+
+<details><summary>Answer</summary>
+
+**D.** Rules fixed before anyone sees the list make each later decision follow evidence, not a side. A recommendation or a show of preferences first invites a debate about the platform as a whole, which is the question the rules are designed to avoid.
+
+</details>
+
+### Question 2
+
+The inherited deck's "Next" slide plans the driver score and in-cab cameras for the Rotterdam drivers in Q3. Nobody has cancelled it. How does it go into your pressure-test log?
+
+- **A.** As a wrong assumption: remove it, with the EU questions routed to EU counsel.
+- **B.** As a fragile dependency: keep it, triggered on the works committee's agreement.
+- **C.** Not at all: it is in the future and the audit covers what runs today.
+- **D.** As a risk to accept, since Europe has no works committee under the Israeli agreement.
+
+<details><summary>Answer</summary>
+
+**A.** Monitoring workers with AI is on the EU AI Act's high-risk list and raises GDPR and the same grievance, so the plan is wrong today, not merely fragile. An uncancelled plan is still somebody's plan; remove it in writing and let EU counsel give the legal reading.
+
+</details>
+
+### Question 3
+
+The South's route seats can only be removed at the 1 October anniversary. How does your audit write that "stop"?
+
+- **A.** Stop from July, with the saving shown in the July cost line.
+- **B.** Keep until October, since stopping now saves nothing.
+- **C.** Stop: notice by 1 July, saving from 1 October.
+- **D.** Stop, and ask the vendor to waive fees until October.
+
+<details><summary>Answer</summary>
+
+**C.** Each action carries the contract step and the date it takes effect, so the board does not expect savings that start three months later. Keeping the seats in use is wrong when nobody uses them, and a waiver is a negotiation, not something to book.
+
+</details>
+
+### Question 4
+
+The works committee's March letter is still unanswered. What is the first step of your trust-repair plan with the committee?
+
+- **A.** A meeting to present the new route-planning vision to all of them.
+- **B.** Switch off the score everywhere; answer the letter in writing.
+- **C.** A survey of drivers on what they think of the route app.
+- **D.** A message explaining that the cameras were only a pilot.
+
+<details><summary>Answer</summary>
+
+**B.** Trust comes back when the audience sees one promise kept before it is asked for anything; the committee's first demand was to stop the score and get a written answer. A vision, a survey or an explanation asks for something first and confirms the letter.
+
+</details>
+
+### Question 5
+
+The register says "licensed agent reviews every declaration". How do you record that control in the control test?
+
+- **A.** Effective, because the review step is in the documented procedure.
+- **B.** Effective, because agents caught 23 of the 70 mismatches.
+- **C.** Not tested, because only customs staff can judge customs work.
+- **D.** Paper only: a 19-second median review and 7% errors on re-check.
+
+<details><summary>Answer</summary>
+
+**D.** A control is earned by evidence that it works, not by a written procedure. Catching a third of the mismatches shows some review happens but leaves 47 submitted; the timing and the re-checked sample show the step does not do what the register claims.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - Histadrut, [AIG Israel workers' committee declare labour dispute over AI](https://global.histadrut.org.il/news/aig-israel-workers-committee-declare-labour-dispute-over-ai/) (August 2026): a works committee demanding that AI be regulated through the collective agreement.

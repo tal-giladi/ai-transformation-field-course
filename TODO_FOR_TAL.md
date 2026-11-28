@@ -26,4 +26,4 @@ Open (no rush):
 
 ## Quizzes (2026-11-28)
 - Module quiz pages now show the questions: `python curriculum/render_quizzes.py` copies each `assessments/module-NN-quiz.quiz.yaml` into its `.md` between QUIZ markers. Re-run after editing any quiz YAML.
-- Open: the per-lesson quizzes (`lessons/module-NN/lesson-MM.quiz.yaml`) are still not shown anywhere on the site.
+- Lesson pages now also show their quizzes (same script, "Check yourself" section before References).

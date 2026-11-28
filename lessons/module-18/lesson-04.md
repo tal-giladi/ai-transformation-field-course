@@ -173,6 +173,89 @@ A filled example for a fictional workplace: Galil Freight, a 300-person logistic
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+You can already open the customer-service ticket system as part of your job. Your manager says "sure, go ahead" in the corridor when you mention a course project. What do you do before using the tickets?
+
+- **A.** Start, since you have both system access and your manager's verbal agreement.
+- **B.** Export a small sample to your laptop first to see whether the data is worth it.
+- **C.** Ask a colleague in IT whether there is any technical reason not to export it.
+- **D.** Get a signed letter from someone with authority, and the DPO's written answer on the data.
+
+<details><summary>Answer</summary>
+
+**D.** Access is not permission, and a corridor "sure" names no conditions. The permission letter sets scope, limits and who can stop it; the DPO answers whether this use of the data is permitted. Exporting a sample first is already using the data.
+
+</details>
+
+### Question 2
+
+Your data plan says the ticket export will be "anonymised by removing names and e-mail addresses". The free-text field stays. What is wrong with that?
+
+- **A.** Nothing; removing direct identifiers is what anonymisation means.
+- **B.** People can be re-identified from what they wrote, so it is not anonymous yet.
+- **C.** Only the e-mail addresses needed removing; names are not personal data.
+- **D.** Anonymised data is still personal data under every law, so the step is pointless.
+
+<details><summary>Answer</summary>
+
+**B.** Data is anonymous only where re-identification is not reasonably possible; free text, rare combinations and small groups identify people. Remove or summarise the text, or keep the analysis inside approved systems under the DPO's conditions.
+
+</details>
+
+### Question 3
+
+During an interview a colleague tells you, off the record, that her team pastes customers' ID numbers into a personal AI chat account to fill forms faster. What do you do?
+
+- **A.** Follow your urgent-finding rule the same day, and protect her as far as you can.
+- **B.** Keep it confidential, since you promised non-attribution for the research.
+- **C.** Include it in your final findings memo, with her name, so it is credible.
+- **D.** Ask her to stop quietly and leave it out of everything you write.
+
+<details><summary>Answer</summary>
+
+**A.** Non-attribution protects the person, not an ongoing exposure of personal data. Report the practice the same day through the route in your charter, without naming her if you can avoid it; silence or a private word lets the exposure continue.
+
+</details>
+
+### Question 4
+
+Which of these may you take out of the organization for your portfolio without further approval?
+
+- **A.** Screenshots of the dashboard you built, with the numbers blurred.
+- **B.** The vendor's price quote, since the vendor is not your employer.
+- **C.** Your own checklists and method notes with nothing organization-specific in them.
+- **D.** The prompts you used, which contain only internal procedure text.
+
+<details><summary>Answer</summary>
+
+**C.** Your own method, free of organization content, is yours. Screenshots, a vendor's quote and prompts with internal text all carry the organization's information; they stay, or leave only with written approval.
+
+</details>
+
+### Question 5
+
+The go/no-go shows there is no DPO, no privacy lead and no counsel you can ask. Your manager is keen. What is the right route?
+
+- **A.** Proceed carefully and decide the data questions yourself using this lesson.
+- **B.** Proceed on synthetic data you generate from memory of the real system.
+- **C.** Ask the AI tool you use whether the analysis is lawful, and keep its answer.
+- **D.** Do not run it as a real engagement; build the portfolio piece from the capstone.
+
+<details><summary>Answer</summary>
+
+**D.** Without someone who can answer data-protection questions for the organization, you would be deciding lawfulness yourself. The capstone route gives you a portfolio piece without the risk; a model's opinion or your memory of real data is not a substitute.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - [Privacy Protection Law, 5741-1981](https://he.wikisource.org/wiki/חוק_הגנת_הפרטיות): s. 2(8)–(9), s. 3 (information of special sensitivity), s. 11 (notice duty). Hebrew Wikisource; check the current version with counsel.

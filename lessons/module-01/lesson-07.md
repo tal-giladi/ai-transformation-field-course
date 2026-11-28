@@ -214,6 +214,89 @@ To pick the three, rank the rows by **who is affected outside the company** (app
 
 </details>
 
+<!-- QUIZ:START (generated from .quiz.yaml) -->
+
+## Check yourself
+
+Answer every question on paper or in a note before opening any answer. Then open each **Answer** to check yourself and count your score.
+
+### Question 1
+
+A purchasing add-on is sold as "AI-powered smart reorder". Its settings show minimum and maximum stock levels from 13-week average sales, safety weeks per country and a seasonality factor that buyers type in each January. How do you record it?
+
+- **A.** As AI, because the vendor markets it as AI and buyers approve most of its suggestions.
+- **B.** As excluded under the counting rule, with the reason, and listed as an automated decision.
+- **C.** Leave it off the inventory entirely, since rules engines are irrelevant to AI governance.
+- **D.** As "to verify", until the vendor confirms in writing whether it uses machine learning.
+
+<details><summary>Answer</summary>
+
+**B.** Every output follows from formulas and numbers people chose, so it is not AI under the rule. You still record it with the reason, so nobody re-checks it, and note that it shapes purchasing decisions. The configuration already answers the question; no vendor letter is needed.
+
+</details>
+
+### Question 2
+
+IT's software list says the HR system has no AI features. The vendor's release notes from March say an AI candidate-ranking feature is on by default. What is your first concrete step?
+
+- **A.** Switch the feature off in the admin settings today, before more applicants are affected.
+- **B.** Trust IT's list, since it is the company's official record of its software.
+- **C.** Ask the HR manager how candidates are screened now; export applicants and scores before changes.
+- **D.** Report the vendor to the privacy regulator for enabling an AI feature by default.
+
+<details><summary>Answer</summary>
+
+**C.** Check how the work is actually done and preserve what the feature decided before anyone changes a setting; then the HR manager and counsel decide. Switching off first can lose the evidence needed to review who was hidden.
+
+</details>
+
+### Question 3
+
+Support agents use free ChatGPT and a translation extension to draft replies. Who should be the business owner of these rows in the AI inventory?
+
+- **A.** The IT manager, because all software and browser extensions fall under IT.
+- **B.** The AI programme lead, because the inventory is the programme's document.
+- **C.** The vendors, because they decide how the tools process the data sent to them.
+- **D.** The customer service manager, whose team decided to use them and sends the data.
+
+<details><summary>Answer</summary>
+
+**D.** The department that uses a tool owns the decision to use it and the data it sends. IT owns infrastructure; making IT the owner of every tool hides the business decision and overloads one person.
+
+</details>
+
+### Question 4
+
+Counsel asks you to "just add a legal-duties column to your AI inventory so we have one document". Why keep the legal register separate?
+
+- **A.** Different readers and granularity: merged, counsel reads unknowns and borderline tools vanish.
+- **B.** Legal registers must by law be kept in a file separate from any operational inventory.
+- **C.** The inventory contains personal data and so cannot be shared with counsel at all.
+- **D.** Legal duties change too often to be tracked in a spreadsheet the programme maintains.
+
+<details><summary>Answer</summary>
+
+**A.** The inventory lists everything found, including excluded and unknown rows; the legal register lists systems with duties and evidence they are met. Linked by ID they serve both readers; merged, each gets worse.
+
+</details>
+
+### Question 5
+
+Which row is the most useful sentence to add for an AI feature already in use?
+
+- **A.** "Vendor states the model is accurate and widely used by similar firms."
+- **B.** "Feature enabled; considered low risk because it only makes suggestions."
+- **C.** "Hides applicants scoring under 40 from recruiters; no human check designed."
+- **D.** "AI capability: advanced; maturity level 3 of 5 for the HR department overall."
+
+<details><summary>Answer</summary>
+
+**C.** Naming the decision the AI shapes, who is affected and who checks it turns a software list into a governance tool. Vendor claims and maturity scores belong elsewhere, and "only suggestions" is a claim that the hidden-applicant filter contradicts.
+
+</details>
+
+<!-- QUIZ:END -->
+
 ## References
 
 - EU AI Act, [Recital 12](https://artificialintelligenceact.eu/recital/12/); European Commission, [guidelines on the AI system definition](https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-ai-system-definition-facilitate-first-ai-acts-rules-application) (6 February 2025).
