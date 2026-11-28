@@ -5,9 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AI Transformation in the Field</title>
   <link rel="stylesheet" href="vendor/vue.css">
+  <link rel="stylesheet" href="assets/site/course.css">
 </head>
 <body>
   <div id="app">Loading…</div>
+  <script src="vendor/js-yaml.min.js"></script>
+  <script src="assets/site/course.js"></script>
   <script>
     window.$docsify = {
       name: "AI Transformation in the Field",
@@ -18,7 +21,8 @@
       auto2top: true,
       relativePath: true,
       search: { depth: 3, placeholder: "Search" },
-      mermaidConfig: { querySelector: ".mermaid" }
+      mermaidConfig: { querySelector: ".mermaid" },
+      plugins: [window.CourseShellPlugin]
     };
   </script>
   <script src="vendor/docsify.min.js"></script>

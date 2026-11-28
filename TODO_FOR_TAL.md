@@ -24,6 +24,7 @@ Open (no rush):
 - A stray empty folder `C:\TALGIL~2` (with `placeholder.txt`) was created by mistake while writing module 18; delete it by hand.
 - Optional extras not built: engagement-specific simulation presets (proposed in each module's notes inbox) and three small templates (deployment verdict, AI register entry, operating-model design).
 
-## Quizzes (2026-11-28)
-- Module quiz pages now show the questions: `python curriculum/render_quizzes.py` copies each `assessments/module-NN-quiz.quiz.yaml` into its `.md` between QUIZ markers. Re-run after editing any quiz YAML.
-- Lesson pages now also show their quizzes (same script, "Check yourself" section before References).
+## Quizzes and progress on the site (2026-11-28)
+- The site now builds each quiz from its `.quiz.yaml` with radio buttons and Submit, and lessons have "Mark lesson complete", sidebar ticks and a progress/resume box on Home (`assets/site/course.js`, adapted from ai-native-org). Progress is saved in the browser only.
+- The pages carry no quiz text, so the Academy import shows each quiz once. Academy dry run: 0 problems.
+- Run the site locally: `python -m http.server 8093`, then open http://localhost:8093.
