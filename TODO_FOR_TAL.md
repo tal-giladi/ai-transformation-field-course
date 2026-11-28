@@ -23,3 +23,7 @@ Open (no rush):
 - Engagement 16 (Open Hands) is about families of disabled children: skim the parent persona and the 16.6 debrief for tone.
 - A stray empty folder `C:\TALGIL~2` (with `placeholder.txt`) was created by mistake while writing module 18; delete it by hand.
 - Optional extras not built: engagement-specific simulation presets (proposed in each module's notes inbox) and three small templates (deployment verdict, AI register entry, operating-model design).
+
+## Quizzes (2026-11-28)
+- Module quiz pages now show the questions: `python curriculum/render_quizzes.py` copies each `assessments/module-NN-quiz.quiz.yaml` into its `.md` between QUIZ markers. Re-run after editing any quiz YAML.
+- Open: the per-lesson quizzes (`lessons/module-NN/lesson-MM.quiz.yaml`) are still not shown anywhere on the site.
